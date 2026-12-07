@@ -1,0 +1,264 @@
+{
+ "V1_framing_claims": {
+  "pages": "1-8, 26, 27, 33-35, 46-53",
+  "concerns": [
+   {
+    "id": "A01",
+    "severity": "major",
+    "location": "Table 1 (p8), S5 row",
+    "issue": "'Transf.+CoT: No (TC⁰)' is wrong as worded. The TC⁰ upper bound applies to fixed-depth Transformers without CoT (the paper's own p27 says so) and is conditional on TC⁰ ≠ NC¹. With CoT a Transformer can simulate the S5 automaton (Merrill & Sabharwal 2024, not cited)."
+   },
+   {
+    "id": "A02",
+    "severity": "major",
+    "location": "§2.7 (p8)",
+    "issue": "The Four-Way Separation Thesis is unformalized. 'Separation' is undefined, and there is no joint theorem or joint experiment; each axis is shown on a different toy system. 'Single variational field equation' ignores the non-variational components (latches, Rodrigues writes, Protocol 1B, Algorithm 2, curricula, Revolve, estimators)."
+   },
+   {
+    "id": "A06",
+    "severity": "major",
+    "location": "§7.2 wall 3; §2.4; Thm 4.8",
+    "issue": "The NP-hardness of the Haar-SO(4) Higgs glass and the scaling ΔF ∼ L^θ are asserted, not proved, and Barahona-type results are not cited. Fifteen relaxations on one 8×8 instance cannot test it. Only the trivial fact that a linear-preconditioned descent flow cannot cross barriers is proved."
+   },
+   {
+    "id": "A07",
+    "severity": "major",
+    "location": "Table 12 row 9; Thm 5.15 / Remark 5.16 (p34)",
+    "issue": "The '100% EBT/MSE blur' baseline is an MSE or quasi-convex predictor that outputs the mean by construction, not a trained Energy-Based Transformer. Calling it EBT is a strawman."
+   },
+   {
+    "id": "A08",
+    "severity": "major",
+    "location": "§7.1 (pp46–47); whole paper",
+    "issue": "No code, seeds or data are released. 'Independently cross-audited' is unspecified (by whom, how). None of the ledger numbers can be reproduced."
+   },
+   {
+    "id": "F27",
+    "severity": "major",
+    "location": "Table 8 vs Table 1 (pp. 8, 34–35)",
+    "issue": "Direct inconsistencies. TRM size extrapolation is 'Fixed grid' in Table 1 but 'Yes' in Table 8. S5 tracking for AKOrN, CTM and EBT is 'Unproven' in Table 1 but 'Fails' in Table 8. ATLAS is dropped."
+   }
+  ]
+ },
+ "V2_foundations": {
+  "pages": "9-14, 54-57",
+  "concerns": [
+   {
+    "id": "B09",
+    "severity": "major",
+    "location": "Definition 3.3, eq. (3.3); Theorem 3.7",
+    "issue": "Vertical edges are ill-typed. Head counts K_m(z), K_c(z) change with depth, so fibres at z and z+1 differ, yet U_ij ∈ G_z for every edge. Only Thm 3.7's two-slot SO(d_h)^{K_z} vertical links address this, for generic heads. The paper never says how sig/mem/comp map onto scaling and wavelet slots, or how E_YM, E_disc, E_anchor, gates and G(U) act on two-slot links and inter-layer plaquettes. §5 uses d_z = K_z d_h (one head type). Blocks unambiguous implementation."
+   },
+   {
+    "id": "B10",
+    "severity": "major",
+    "location": "Theorem 3.9, eq. (3.22); Appendix A.5",
+    "issue": "Sign error. With the stated conventions (Frobenius metric, D = ∂ + A, F_μν = ∂_μA_ν − ∂_νA_μ + [A_μ, A_ν]), the L²-gradient of the energy is −g^{-2}ΣD_νF_νμ + (c²w_0/2)((Dφ)φ^T − φ(Dφ)^T). (3.22) puts the opposite sign on both terms (and a factor 2 on the current), so as printed it is an anti-dissipative backward Yang–Mills heat flow, contradicting Thm 3.4. I verified this with an Abelian sympy check and directly from the discrete flow (3.12)."
+   },
+   {
+    "id": "B11",
+    "severity": "major",
+    "location": "Theorem 3.9 / Appendix A.5",
+    "issue": "Relative a-scaling is not derived. With per-site fields, c²_lat = c²_phys/a² and β = g^{-2}a^{-1}, the Wilson-staple link force is O(a²) while the matter-current force is O(a^{-1}), so the YM term is suppressed by a³. 'Factor ½ absorbed into η_U' cannot fix a relative coefficient. The theorem also concerns a uniform cubic lattice, not K (Remark 3.10), so it does not characterise the architecture's own continuum limit."
+   }
+  ]
+ },
+ "V3_memory_lock_chain": {
+  "pages": "14-17, 27-28, 32-33, 39-40, 57-60, 67-68, 72-73, 78",
+  "concerns": [
+   {
+    "id": "A03",
+    "severity": "major",
+    "location": "Abstract; Contribution 2; Thm 3.14 (p16)",
+    "issue": "The coupled ℓ4 lock threshold ε_mem < 1/2 is called 'exact' and proven, but the oblique-direction trapping condition (3.27) is stated in the body as 'an open analytical problem'. It is verified only numerically on SO(6)."
+   },
+   {
+    "id": "C12",
+    "severity": "major",
+    "location": "Thm 3.14(3), eq. (3.27), p. 16; A.7(3)",
+    "issue": "The extension of the ε_mem < 1/2 lock to general (oblique, multi-plane) orientations rests on an unproven inequality (3.27), which the paper calls an open problem. The evidence is random sampling (10,000 directions), which cannot certify an infimum, and covers SO(6) only. My adversarial BFGS search on SO(6) supports it (minimum attained on coordinate planes), but nothing is shown for other d_m."
+   },
+   {
+    "id": "C13",
+    "severity": "major",
+    "location": "Thm 3.15 hypothesis and proof A.8, pp. 16–17, 59",
+    "issue": "The decisive hypothesis is assumed: the maximum principal angle contracts at least at the coordinate-plane rate everywhere in {d_max < θ* < π/4}, which implies this set lies in the basin. The cited certification by Thm 3.14(3) does not provide it: that result is a Frobenius ball of radius π/(4√2) (≤ 22.5° in a single plane), gives no rate, and is only numerical. 'Infinite-horizon non-accumulation' is therefore conditional. My 2,456 numerical trials found no violation."
+   },
+   {
+    "id": "E22",
+    "severity": "major",
+    "location": "Theorem 5.2(c); Appendix B.1 (pp. 27–28, 67–68)",
+    "issue": "The constant-precision proof has gaps. (1) The stated condition C_k·ε < (1−ρ)(θ_basin − δ) does not keep writes inside the basin; the requirement is δ_write + C_k·ε < (1−ρ)·θ_basin (ρ = 0.9, δ = 0.5, Cε = 0.01 gives fixed point 4.6 rad). (2) There is no uniform ρ_reg < 1 up to π/4: the exact tan-law map has ratio → 1 and slope 1/γ > 1 near π/4. (3) The general-direction π/4 basin is declared an open problem in Theorem 3.14(4). Theorem 3.15's condition (3.29) should be invoked instead."
+   },
+   {
+    "id": "G33",
+    "severity": "major",
+    "location": "Thm 6.8 proof sketch (p. 40) and C.7 Part 2 (p. 78)",
+    "issue": "The sketch claims 'strict convexity of E_disc^mem inside the π/4 geodesic ball', which is false. Along a coordinate-plane geodesic V(θ) = (μ/4)sin²2θ, so V'' = 2μcos4θ < 0 for θ ∈ (π/8, π/4); I checked this numerically. The appendix instead relies on the 'π/4 contraction basin established in Section 3'. §3 proves that basin only along coordinate planes, and Thm 3.14 Part 4 calls the oblique/multi-plane case an open problem. The 'uniform O(1) error for arbitrarily long streams' therefore rests on an unproven assumption. It also omits Thm 3.15's regeneration-time condition (3.29)."
+   },
+   {
+    "id": "F29",
+    "severity": "major",
+    "location": "Theorem 5.14(iv) proof (B.5 p. 72)",
+    "issue": "'Unconditional' lock is overstated. The max-principle step assumes the Slot-1 residual vanishes, which requires Slot-1 parents to have no mass or horizontal strain. Hypotheses allow α^mem ≥ 0, and Thm 3.7(3) has coarse horizontal links for both slots. My toy counterexample exceeds the bound by 5–8%. The underdamped case uses an undefined F_CH^lock sublevel set. The result inherits Thm 3.14's coordinate-plane-only lock, with (3.27) open."
+   }
+  ]
+ },
+ "V4_routing_protocol": {
+  "pages": "19-22, 28-29, 62-64, 68",
+  "concerns": [
+   {
+    "id": "D15",
+    "severity": "major",
+    "location": "Thm 4.3(3); Algorithm 1 lines 4–5; A.16 covering graph; Prop. 4.4(i); Thm 5.4",
+    "issue": "The UNSAT certificate is sound only for walks that never re-enter s and never pass through t (t is absorbing and v ≠ s is enforced). Counterexample: t adjacent only to s, a cycle at s with holonomy h ≠ I, and g_req = U_ts h. Protocol 1B returns UNSAT with no overflow, yet the walk s→cycle→s→t is valid. The paper presents the protocol as solving unrestricted-walk G-STCON. SAT answers remain sound."
+   },
+   {
+    "id": "D16",
+    "severity": "major",
+    "location": "Thm 4.3(3) 'zero decoy contamination'; Algorithm 1 Phase 2",
+    "issue": "Phase 2 opens the edge set of the traced walk. Under walk semantics the shortest valid walk may be non-simple (the simple-path version is NP-complete). The opened subgraph then contains wrong-holonomy sub-walks, so the continuous dynamics run on it afterwards are frustrated. Exactness holds for the pointer chain, not for the gate pattern."
+   },
+   {
+    "id": "D17",
+    "severity": "major",
+    "location": "Thm 4.2 Parts 3–4; A.15; Thm 5.4 / Table 6 Regime 1",
+    "issue": "(4.5) depends on the self-consistent equilibrium w̃*(μ_w), with logit w̃* = logit w̃₀ − Δw·c²Δ²/(2L²μ_w), so it is implicit. The explicit annealing bound substitutes the prior w̃₀; the statement thus differs from the proof, and it is about 3× off in my test (0.122 vs 0.037 for corridor C). The ordering parameter is Δ²/L², not length: e.g. L = 9 with Δ² = 14 out-strains L = 8 with Δ² = 6. The analysis assumes λ = 0, the post-bifurcation one-edge collapse is not proved, and the instability is non-monotone in strain. The paper's own 'Honest Limitation' (a metastable 2-cut on shared-vertex loops) contradicts the claim in Thm 5.4 / Table 6 that Mechanism 1A solves every Regime-1 instance."
+   }
+  ]
+ },
+ "V5_multigrid_speedups": {
+  "pages": "1, 22-26, 44-49, 64-66, 80-82",
+  "concerns": [
+   {
+    "id": "A05",
+    "severity": "major",
+    "location": "Abstract (ii); Contribution 3; p25 Mode I; Table 12 row 6; §7.2 wall 3 vs Table 4 (p26)",
+    "issue": "The headline π-flux AG-MG range '100×–143.6× … all the way to L=64' is contradicted by Table 4's own uniform π-flux L=32 entry of 84.0× (ρ_W=0.625). Table 12's '100.2×' floor is the scrambled-flux value. Thm 4.8 itself quotes 66–143×."
+   },
+   {
+    "id": "D14",
+    "severity": "major",
+    "location": "Table 4 (ρ_Stat and ρ_1-Slot columns); Thm 4.5(3); Abstract; Table 12; §6.4",
+    "issue": "On π-flux at L ≥ 16, the static and 1-slot contraction factors (0.949–0.980) imply 3.6–9.3× per-cycle speedups. This contradicts the paper's '1.0×', '1.1×' and 'zero speedup'. It also violates a lower bound that holds for any prolongator of block rank d_h: the ground space has block Gram (4/L²)I, so some ground vector has capture ≤ 1/2, and Xu–Zikatanov then gives ρ_2G ≥ 1 − 8ωμ_crit = 0.9888. My exact asymptotic computation gives ρ = ρ_bare = 0.99441 for both static and converged 1-slot coarse spaces. Averages over 10 or 30 cycles give 0.63–0.85, so the table most likely reports finite-cycle averages. The measurement protocol is not specified."
+   },
+   {
+    "id": "D18",
+    "severity": "major",
+    "location": "Abstract; Remark 4.7; Table 4; Thm 4.8(2); Algorithm 2 line 12; Table 13 Gate 1",
+    "issue": "'100×–143.6× scale-independent speedup' compares one cycle with 4 bare sweeps, and the baseline is L-independent by construction: λ_min(A_0) = μ_crit = 0.01 is fixed and ξ = 10, so L ≥ 32 is not critical at scale L. The speedup is not work-normalized. Dof only halve at the first coarsening, and coarse rows carry dense 8×8 blocks (40 nonzeros), so a W-cycle costs about 5.3–15.6 W_0, not < 2W_0; work-normalized speedups are about 5–16×. The quoted range leaves out Table 4 rows at 84.0× (uniform π, L = 32) and 71.5× (scrambled flat, L = 64). Uniform π at L = 32 fails the paper's own Gate 1 (≥ 100×)."
+   },
+   {
+    "id": "H36",
+    "severity": "major",
+    "location": "Thm 6.14 Part 3 / C.12 (pp. 45, 82); Table 11",
+    "issue": "The warm-start bound is claimed 'independent of system volume L²', but this requires an L-uniform spectral gap Δ_gap at λ_lo. For π-flux, the paper's own dispersion (Thm 4.5, Remark 4.7) puts the first excited level of A at δ+(2π/L)²/√2: 0.446, 0.204, 0.119, 0.080 for L=8, 12, 16, 20. That level crosses λ_lo=0.12 near L=16 and tends to δ as L grows. The only warm-start test (L=12) lies in the gapped regime. The main-text bound O(ln(ε_U/ε_tol)) silently drops Δ_gap. Over-QR speedups also decline with L (139.7→108.7→67.4×)."
+   }
+  ]
+ },
+ "V6_complexity": {
+  "pages": "27-31, 47-48, 66-71",
+  "concerns": [
+   {
+    "id": "A04",
+    "severity": "major",
+    "location": "Abstract (i); Contribution 4; §7.2 wall 2; App B.2 (p68)",
+    "issue": "The PSPACE-completeness of 'scaling S_k' rests on Jerrum (1985), which covers only bounded-length generator sequences with a binary length bound. Unbounded single-vertex reachability is subgroup membership, which is in P (Schreier–Sims). The claim is unqualified in the abstract and §7.2."
+   },
+   {
+    "id": "E19",
+    "severity": "major",
+    "location": "Proposition 5.3(i); Table 5 row B2 (pp. 27–28; Appendix B.2)",
+    "issue": "'Captures all of P' is an overclaim. Θ(n) cells × O(1) bits is O(n) space, so poly(n)-time operation yields DTISP(poly, n) ⊆ P ∩ DSPACE(n). Capturing P would require P ⊆ DSPACE(n), which is open (Book 1974 proved P ≠ DSPACE(n)). DSPACE(n) machines may also need 2^{Θ(n)} steps. The CA embedding via continuous dynamics plus latches is asserted, not constructed."
+   },
+   {
+    "id": "E20",
+    "severity": "major",
+    "location": "Proposition 5.3(ii); Table 5 row B1 directed claim (p. 28; Appendix B.2)",
+    "issue": "Directed reachability via chiral gyroscopic flux is unproven and conflicts with Theorem 5.6. Gyroscopic forces vanish at rest and do not move the equilibria of E. Under (5.2), the static symmetric strain of any settled excited neighbour switches every neighbour regardless of edge orientation, i.e. the device computes undirected reachability. Lossless reciprocity, 'forward amplification' under dL/dt ≤ 0, and the rejection time for negative instances are not addressed."
+   },
+   {
+    "id": "E21",
+    "severity": "major",
+    "location": "Theorem 5.7(ii) (p. 30)",
+    "issue": "2-variable XOR-SAT is labelled ⊕L-complete, but satisfiability is balance of a signed graph, i.e. undirected reachability in the double cover. The problem is therefore in L (L-complete in the Allender–Bauland–Immerman–Schnoor–Vollmer refinement of Schaefer). ⊕L-completeness belongs to general GF(2) linear systems; the stated label would imply ⊕L = L."
+   },
+   {
+    "id": "E24",
+    "severity": "major",
+    "location": "Theorem 5.10 / Table 7 (p. 31; Appendix B.4)",
+    "issue": "Lower bounds are treated as tight. Latencies are Ω cut bounds, but work is written Θ, and the 'wins by Ω(·)' factors divide attention's cost by a lower bound on 4D-CTF's cost, so the inequality points the wrong way. Only the p = 1 / 3D row has an achievability argument (Valiant routing). The guaranteed cortical gain on the 3D cube is Ω(N^{2/3}/d_h), not Ω(N^{11/12}/d_h). MH-FatRG columns have no upper bounds. The planar/treewidth row lists T = O(k log N) despite the proof's own O(N^{1/3}) dilation; a complete binary tree needs dilation Ω(N^{1/3}/log N) in a 3D mesh."
+   },
+   {
+    "id": "E25",
+    "severity": "major",
+    "location": "Definition 5.1 (p. 27)",
+    "issue": "The machine model is underspecified for complexity claims. No integrator, time step or rounding mode is given, so there is no deterministic b-bit transition function. The computational power of the O(1)-bit latches is unspecified, yet the proofs use them as arbitrary finite-state controllers. There is no uniformity condition for size-n families. Acceptance is three-valued, yet the table rows mix 'decides' with 'sound/UNKNOWN' semantics."
+   }
+  ]
+ },
+ "V7_language_cls_e5": {
+  "pages": "29-30, 32-35, 69, 71-73",
+  "concerns": [
+   {
+    "id": "F26",
+    "severity": "critical",
+    "location": "Theorem 5.18 / Table 8 (p. 34)",
+    "issue": "No proof anywhere: no sketch, no appendix entry, never cited elsewhere. The 'provable' bottlenecks are one-line assertions. The Transformer row relies on TC⁰ ≠ NC¹, an open conjecture printed as 'TC⁰ ⊊ NC¹'. TRM, AKOrN and CTM rows are feature absences, not lower bounds. The DeltaProduct row is a state-size counting argument: 4D-CTF state scales as L² while only parameters are matched. Its b = Ω(log N) is unproven, since exact integer transposition reflections need O(1) bits. No baseline or integrated E5 run exists; Gate 1 (Table 13) lists the comparison as future work, at matched FLOPs."
+   },
+   {
+    "id": "F28",
+    "severity": "major",
+    "location": "Theorem 5.15 (pp. 33–34; B.5 p. 72–73)",
+    "issue": "The math is correct but standard (Mexican hat; Bohr–van Leeuwen Gibbs invariance). The advertised calibrated multimodal sampling does not follow. p_data never enters the proof. The vacuum is a sphere or ±r_* u_min, not the modes u_m. A T→0 quench concentrates on global minima and loses the weights π_m. 'Mean = 0' presumes balanced modes. In the coupled field the origin is a saddle, not a maximum."
+   },
+   {
+    "id": "F30",
+    "severity": "major",
+    "location": "Theorem 5.12(iii) (p. 32; B.5 p. 71)",
+    "issue": "The proof is an abstract shift-register/pushdown algorithm. Exact chiral-gate shifts on the field are asserted, not derived. Unbounded depth needs an idealized external LIFO that F_CH does not model: read-only in RELAX, comp-only coupling, finite M_ep, no LIFO addressing, finite-precision keys. Gate 2 lists 'Dyck spill via F_CH' as future."
+   },
+   {
+    "id": "F31",
+    "severity": "major",
+    "location": "Proposition 5.13 (p. 32; B.5 p. 71)",
+    "issue": "GFRB's zero crosstalk is a tautology of orthogonal localist codes. The HRR comparison ignores storage: O(M²) entries vs O(M log(M/δ)). Ten entities need SO(11), outside the locked d_m ∈ {4,6,8}. The 'transitive relational QA' task and the HRR swap protocol are undefined. HRR error rates match a one-shot static-crosstalk model (my check), so the 250 swaps do not appear to drive them."
+   },
+   {
+    "id": "F32",
+    "severity": "major",
+    "location": "§5.4 NAG-Maze definition (p. 34)",
+    "issue": "Under-specified for implementation. Missing: maze/portal/gate generators, how stream tokens update gates, query distribution, k values, metrics, product-order convention, and whether 'path' means walk (NL) or simple path (NP-complete per Thm 5.4). E1–E4 are never defined anywhere. No integrated 45×45, 2,048-token E5 run of 4D-CTF is reported, and 'trained on L=15' is not demonstrated for 4D-CTF."
+   },
+   {
+    "id": "E23",
+    "severity": "major",
+    "location": "Theorem 5.6 proof; Appendix B.3 (p. 69)",
+    "issue": "The propagation and acyclicity proofs are sketches. The frozen-neighbour bound covers only [s_−, s_0]. Above s_0, unvisited neighbours pull down (F_4(0) = −1.484 < 0; frozen equilibrium ≈ −0.18), so 'drives s_i monotonically into s_+' is false in the proof's own model. Discrete-Nagumo propagation failure and inertia are not analysed. Acyclicity assumes, without proof, that crossing 0 requires an already-crossed neighbour and that crossed nodes never re-cross. The reader's simulations support the claims numerically."
+   }
+  ]
+ },
+ "V8_learning": {
+  "pages": "35-38, 41-42, 73-76, 79",
+  "concerns": [
+   {
+    "id": "G34",
+    "severity": "major",
+    "location": "Thm 6.2 R1 (p. 36, C.2 p. 74) feeding Thm 6.3 hypotheses",
+    "issue": "'Dimension-independent gauge-valley curvature λ_gauge' is a per-edge quantity. Long-wavelength gauge-compensated twists become soft modes whose global Hessian eigenvalue scales with the graph spectral gap. My 1D chain check (d=3, one pinned vertex) gives per-edge curvature exactly 0.5714, but global λ_min falls from 0.133 to 0.0004 as V goes from 2 to 64 (≈V^{-1.8}). The λ_min in Thm 6.3, the admissible |β| < λ_min/L_2, and R-GEP conditioning are therefore not size-independent. The paper never bounds the global gap."
+   },
+   {
+    "id": "G35",
+    "severity": "major",
+    "location": "Thm 6.2 Part 1 statement vs proof (p. 36, C.2)",
+    "issue": "The kernel formula (6.5) needs two hypotheses the statement omits. First, a simply connected complex (trivial H¹): the proof says so in parentheses, and nontrivial π₁ adds flat-holonomy moduli, which §3.3 itself uses for continuous memory. Second, β_comp > 0 on every plaquette (single-sector model); for sig/mem with β = 0, each edge would add C(d−1,2) kernel directions."
+   },
+   {
+    "id": "H37",
+    "severity": "major",
+    "location": "Thm 6.10 Parts 1–2 / C.9 (pp. 41–42, 79)",
+    "issue": "Hidden normalizability assumption. The gate logits q∈ℝ^{|E|} enter E only through bounded σ(q) terms, so e^{−E/T} is not integrable in q: the 'Gibbs density' is an improper invariant measure and Z(θ)=∞ unless q is confined or treated as a parameter. Part 2 needs Z<∞. Separately, 'low-variance multi-well learning' removes the β-variance wall but not the exponential cost T_mix∝e^{ΔE_b/T} of obtaining equilibrium samples. The estimator also carries a 1/T² prefactor and an effective-sample-size penalty."
+   }
+  ]
+ }
+}
