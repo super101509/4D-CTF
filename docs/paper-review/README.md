@@ -11,7 +11,7 @@
 |---|---|
 | [`verdicts-en.md`](verdicts-en.md) | 第二轮的完整裁决（英文）：每个问题修正后的表述、页码证据、计算结果，以及各组的额外发现。与其他材料冲突时以此为准。 |
 | [`scripts/`](scripts/) | 第二轮复核用到的独立验证脚本，按组 `V1`–`V8` 分目录。 |
-| [`first-round-concerns.md`](first-round-concerns.md) | 第一轮全部 158 个问题，按阅读者 A–H 排列。37 个已复核问题标有编号与裁决；其余 121 个标为"未复核"，只能当作线索。 |
+| [`first-round-concerns.md`](first-round-concerns.md) | 第一轮全部 158 个问题，按阅读者 A–H 排列。37 个已复核问题带全局编号 A01–H37 与裁决；其余 121 个用局部编号（如 A-m01），标注 *not adversarially verified*（未复核），只能当作线索。 |
 | [`first-round-structured.json`](first-round-structured.json) | 第一轮 8 个阅读代理的结构化输出，字段包括 `items`（逐条目摘要）、`key_equations`、`notation`、`numerical_claims`、`concerns`、`cross_links`。适合程序化查找，例如实现时检索公式和符号。 |
 | [`reader-notes/`](reader-notes/) | 第一轮 8 份逐节英文长笔记（共约 680 KB），对论文内容的复述最为详尽。其中提出的问题若与 `verdicts-en.md` 冲突，以后者为准。 |
 | [`reader-scripts/`](reader-scripts/) | 第一轮阅读代理写的核验脚本。 |
@@ -40,10 +40,10 @@
 |---|---|---|
 | Protocol 1B 给出错误 UNSAT；非简单见证路径会打开含错误和乐的门（§7.4(c)） | `scripts/V4_routing_protocol/d15_d16_examples.py`、`d15_d16_random.py`、`d16_random_gate.py` | $K_m=2/4/120$ 均输出 UNSAT，而无限制 BFS 找到 `[0, 2, 3, 0, 1]`（即 $s\to a\to b\to s\to t$）；"棒棒糖"图打开的子图中有长度 2、4、$M=1/3$ 的错误游走 |
 | 式 (3.22) 两项符号皆反（§7.4(a)） | `scripts/V2_foundations/b10_sympy_continuum.py` | 论文 YM 项与精确梯度之比在全部 9 个分量上都是 −1.0000000 |
-| 按 Thm 3.9 的标度，YM 项随 $a^3$ 消失（§7.4(a)） | `scripts/V2_foundations/b10_b11_lattice.py` | Wilson 力与物质流之比的指数约 2.99 |
+| 按 Thm 3.9 的标度，YM 项随 $a^3$ 消失（§7.4(a)） | `scripts/V2_foundations/b10_b11_lattice.py` | Wilson 力与物质流之比随 $a$ 的全局拟合指数约 2.92，$N=32\to64$ 的局部指数约 2.99，趋近 3 |
 | (3.27) 紧且很可能为真（§7.3） | `scripts/V3_memory_lock_chain/check_327.py`、`check_327_bigd.py`、`check_327_local.py`、`check_327_random.py` | 最小值恰为 $1/(2\sqrt2)=0.35355339$，在坐标平面取到；随机抽样最小值约 0.40，远离下确界 |
 | B.1(c) 的递推条件有误（§7.3） | `scripts/V3_memory_lock_chain/check_E22.py` | 满足论文条件，第二次写入后角度却达 0.96 > π/4；$\pi/4$ 附近斜率为 $1/\gamma$ |
-| Thm 6.8 的"严格凸"不成立（§7.3） | `scripts/V3_memory_lock_chain/check_G33.py` | $\theta>\pi/8$ 后 $V''<0$；Frobenius 距离 $\pi/4$ 处最小 Hessian 特征值为 −0.606 |
+| Thm 6.8 证明梗概中的"严格凸"不成立（§7.3） | `scripts/V3_memory_lock_chain/check_G33.py` | $\theta>\pi/8$ 后 $V''<0$；Frobenius 距离 $\pi/4$ 处最小 Hessian 特征值为 −0.606 |
 | Thm 5.14(iv) 的反例（§7.3） | `scripts/V3_memory_lock_chain/check_F29_verifyB.py` 等 `check_F29_*` | 稳定平衡（Hessian 正定）下 $\max\lVert\phi^{\rm mem}\rVert/r_{\rm bound}=1.0176$ |
 | π 通量静态 / 1 槽 $\rho=\rho_{\rm bare}$；2 槽列可复现（§7.4(e)） | `scripts/V5_multigrid_speedups/d14_twogrid.py` | static / 1-slot 的 $\rho_{TG}=0.994412$（1.00×）；2-slot 为 0.3971 / 0.4489 |
 | W-cycle 的实际功（§7.4(e)） | `scripts/V5_multigrid_speedups/d18_work.py` | 均匀 π 通量约 6.7–10.9 $W_0$，乱化约 3.3–5.0 $W_0$（论文称 $<2W_0$） |

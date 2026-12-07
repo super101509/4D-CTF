@@ -1,6 +1,7 @@
+import os
 import numpy as np
 from scipy.optimize import minimize
-exec(open('check_F29_scan.py').read().split("best = (0, None)")[0])   # reuse helper definitions only
+exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'check_F29_scan.py')).read().split("best = (0, None)")[0])   # reuse helper definitions only
 lam, r0, c2w, wc = 4.0, 1.0, 2.0, 10.0
 F = 1.0
 fA = F*np.array([1.0, 1.0, -1.0, 1.0]); fB = F*np.array([-1.0, 1.0, 1.0, -1.0])

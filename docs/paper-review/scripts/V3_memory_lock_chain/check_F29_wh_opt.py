@@ -1,6 +1,7 @@
+import os
 import numpy as np, itertools
 from scipy.optimize import minimize
-exec(open('check_F29_wh.py').read().split("lam, r0, c2w, wc = 20.0")[0])
+exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'check_F29_wh.py')).read().split("lam, r0, c2w, wc = 20.0")[0])
 def solve(prm, wh, fA, fB):
     lam, r0, c2w, wc = prm; rb = rbound(lam, r0)
     z0 = np.concatenate([rb*np.sign(fA), [0.5, 0.0], rb*np.sign(fB), [0.5, 0.0]])
