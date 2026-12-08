@@ -1,0 +1,41 @@
+certified: s_in <= 0.968339183303; gamma > 0 on (0, 0.987786784956]
+
+=== (A) Theorem 2.15 table, independent re-implementation ===
+v2.0 schedule                     : K = 147;  d_F when the exit gate fires <= 0.49358479
+v2.0, shell 3 = 0.035             : K = 147;  d_F when the exit gate fires <= 0.49358479
+3-shell                           : K = 33;  d_F when the exit gate fires <= 0.49358479
+constant h = 0.0113               : K = 46;  d_F when the exit gate fires <= 0.49358479
+3-shell from s_acc                : K = 12;  d_F when the exit gate fires <= 0.49358479
+v2.0 from s_acc                   : K = 37;  d_F when the exit gate fires <= 0.49358479
+3-shell, target 0.01              : K = 38;  d_F when the exit gate fires <= 0.071112773
+3-shell from s_acc, target 0.01   : K = 26;  d_F when the exit gate fires <= 0.071112773
+[Conj 2.16] v2.0 schedule         : K = 97;  d_F when the exit gate fires <= 0.49358479
+[Conj 2.16] h = 0.045             : K = 10;  d_F when the exit gate fires <= 0.49358479
+3-shell, m = 2 NS iterations      : K = 33;  d_F when the exit gate fires <= 0.49358479
+
+=== (B) per-step implementation budget beta ===
+3-shell                         : beta=1e-6: K=33, d_F<=0.49358479 (theta_max<=19.99721 deg); beta=1e-5: K=34, d_F<=0.49358522 (theta_max<=19.99723 deg); beta=2e-5: K=34, d_F<=0.49364269 (theta_max<=19.99956 deg); beta=6e-5: K=35, d_F<=0.4938726 (theta_max<=20.00887 deg)
+3-shell from s_acc              : beta=1e-6: K=12, d_F<=0.49358479 (theta_max<=19.99721 deg); beta=1e-5: K=12, d_F<=0.49358479 (theta_max<=19.99721 deg); beta=2e-5: K=12, d_F<=0.49364224 (theta_max<=19.99954 deg); beta=6e-5: K=12, d_F<=0.49387203 (theta_max<=20.00885 deg)
+v2.0 schedule                   : beta=1e-6: K=147, d_F<=0.49358479 (theta_max<=19.99721 deg); beta=1e-5: K=149, d_F<=0.49358479 (theta_max<=19.99721 deg); beta=2e-5: K=150, d_F<=0.49364224 (theta_max<=19.99954 deg); beta=6e-5: K=156, d_F<=0.49387202 (theta_max<=20.00885 deg)
+v2.0 from s_acc                 : beta=1e-6: K=37, d_F<=0.49358479 (theta_max<=19.99721 deg); beta=1e-5: K=37, d_F<=0.49358479 (theta_max<=19.99721 deg); beta=2e-5: K=37, d_F<=0.49364224 (theta_max<=19.99954 deg); beta=6e-5: K=37, d_F<=0.49387202 (theta_max<=20.00885 deg)
+3-shell, target 0.01            : beta=1e-6: K=38, d_F<=0.071112773 (theta_max<=2.88108 deg); beta=1e-5: K=39, d_F<=0.071114852 (theta_max<=2.88116 deg); beta=2e-5: K=39, d_F<=0.071397604 (theta_max<=2.89262 deg); beta=6e-5: K=40, d_F<=0.072517859 (theta_max<=2.93801 deg)
+3-shell from s_acc, target 0.01 : beta=1e-6: K=26, d_F<=0.071112773 (theta_max<=2.88108 deg); beta=1e-5: K=26, d_F<=0.071112775 (theta_max<=2.88108 deg); beta=2e-5: K=26, d_F<=0.071395385 (theta_max<=2.89253 deg); beta=6e-5: K=26, d_F<=0.07251506 (theta_max<=2.93789 deg)
+
+=== (C) beta thresholds (3-shell from s_in unless stated; grid 1e-7) ===
+3-shell count stays 33 for beta <= 7.500e-06; exit bound gives theta_max < 20 deg for beta <= 2.190e-05; some certificate (<= 400 steps) for beta <= 1.224e-04
+v2.0 schedule: count stays 147 for beta <= 1.200e-06; some certificate for beta <= 3.030e-04
+(each value is the largest point of the 1e-7 grid with the property; the next grid point fails)
+
+=== (D) sharp reading (eta = 1 - sqrt(1-delta)) versus loose reading (eta = delta) of eps4: constants and counts ===
+[sharp] eps4(16,1e-5) = 8.00008e-5; s_out <= 0.49358479 (theta_max <= 19.99721 deg); s_exit = 0.4543787; s_acc = 0.69276259; delta_adm >= 0.1991778; undetectable threshold = 1.2532466
+[sharp] counts: v2.0 147, 3-shell 33, 3-shell/s_acc 12, v2.0/s_acc 37, 3-shell/0.01 38, 3-shell/s_acc/0.01 26
+[loose] eps4(16,1e-5) = 0.0001600012; s_out <= 0.49364224 (theta_max <= 19.99954 deg); s_exit = 0.45433468; s_acc = 0.69270484; delta_adm >= 0.1990626; undetectable threshold = 1.2533907
+[loose] counts: v2.0 147, 3-shell 33, 3-shell/s_acc 12, v2.0/s_acc 37, 3-shell/0.01 38, 3-shell/s_acc/0.01 26
+
+=== (E) larger dimensions, delta_inv = 1e-5 (sharp eps4) ===
+sin^2(40 deg) - 0.413 = 0.00017591117;  largest d with eps4(d,1e-5) below it: 77 (eps4(77) = 0.000175501, eps4(78) = 0.000176637)
+d =    16: eps4 = 8.00008e-5; exit d_F <= 0.49358479 (theta_max <= 19.9972 deg); counts 3-shell 33, v2.0 147, 3-shell from s_acc(d) = 0.6927626: 12
+d =    64: eps4 = 0.000160002; exit d_F <= 0.49364224 (theta_max <= 19.9995 deg); counts 3-shell 33, v2.0 147, 3-shell from s_acc(d) = 0.6927048: 12
+d =    77: eps4 = 0.000175501; exit d_F <= 0.49365337 (theta_max <= 20.0000 deg); counts 3-shell 33, v2.0 147, 3-shell from s_acc(d) = 0.6926937: 12
+d =   256: eps4 = 0.000320003; exit d_F <= 0.49375712 (theta_max <= 20.0042 deg); counts 3-shell 33, v2.0 147, 3-shell from s_acc(d) = 0.6925893: 12
+d =  1024: eps4 = 0.000640006; exit d_F <= 0.49398686 (theta_max <= 20.0135 deg); counts 3-shell 33, v2.0 147, 3-shell from s_acc(d) = 0.6923583: 12

@@ -1,0 +1,24 @@
+d_m = 6
+   rho(S5) = diag(P_sigma, sgn) in B6+            spectrum {-1/6, 0, 1/6, 1/3, 1/2} ; max = 1/2 = 0.5000 ; gap (0.5000, 1.0000)
+   1+ + 1- + 4- (other monomial SO(6) embedding)  spectrum {-1/3, 0, 1/6, 1/3, 1/2} ; max = 1/2 = 0.5000 ; gap (0.5000, 1.0000)
+   tau = 0.75 : margins 0.2500 (below) / 0.2500 (above)
+d_m = 8
+   rho(S5) < rho(S7) < B8+                        spectrum {1/8, 1/4, 3/8, 1/2, 5/8} ; max = 5/8 = 0.6250 ; gap (0.6250, 1.0000)
+   rho(S7) < B8+ (all 5040 elements)              spectrum {-1/8, 0, 1/8, 1/4, 3/8, 1/2, 5/8} ; max = 5/8 = 0.6250 ; gap (0.6250, 1.0000)
+   3*1+ + 1- + 4+ (irrep-adapted basis)           spectrum {1/8, 1/4, 3/8, 1/2, 5/8} ; max = 5/8 = 0.6250 ; gap (0.6250, 1.0000)
+   1+ + 1+ + 1+ + 1- + 4-                         spectrum {0, 1/4, 3/8, 1/2, 5/8} ; max = 5/8 = 0.6250 ; gap (0.6250, 1.0000)
+   1+ + 1- + 1- + 1- + 4+                         spectrum {-3/8, -1/4, 0, 3/8, 1/2, 5/8} ; max = 5/8 = 0.6250 ; gap (0.6250, 1.0000)
+   1+ + 1- + 1- + 1- + 4-                         spectrum {-1/2, -1/4, -1/8, 3/8, 1/2, 5/8} ; max = 5/8 = 0.6250 ; gap (0.6250, 1.0000)
+   1+ + 1+ + 1- + 5-                              spectrum {0, 1/4, 3/8, 1/2} ; max = 1/2 = 0.5000 ; gap (0.5000, 1.0000)
+   1+ + 1- + 1- + 5+                              spectrum {-1/4, 0, 1/4, 3/8, 1/2} ; max = 1/2 = 0.5000 ; gap (0.5000, 1.0000)
+   whole crystal B8+: max_{P != I} tr(P)/8 = 6/8 = 0.75 (attained by a 90-deg coordinate-plane rotation, det=+1, tr=6); B6+: 4/6 = 0.667
+      exhaustive B4+ : max tr over P != I = 2 = d - 2
+      exhaustive B5+ : max tr over P != I = 3 = d - 2
+      exhaustive B6+ : max tr over P != I = 4 = d - 2
+   diag(P5(sigma), I3)  [det = sgn, not in SO(8)] spectrum {3/8, 1/2, 5/8, 3/4} ; max = 3/4 = 0.7500 ; gap (0.7500, 1.0000)
+   tau^(8) = 0.875 : margins 0.2500 (below, to max over distinct pointers) / 0.1250 (above)
+   midpoint of the true gap = 0.8125
+d_m = 16 (rho(S5) < rho(S15) < B16+ = 11*1+ + 1- + 4+)
+   11*1+ + 1- + 4+                                spectrum {9/16, 5/8, 11/16, 3/4, 13/16} ; max = 13/16 = 0.8125 ; gap (0.8125, 1.0000)
+   general: rho(S_{d-1}) < B_d^+ (and S5 inside it): max M = (d-3)/d (3-cycles), so the gap is (1 - 3/d, 1); ||P-Q||_F^2 = 2d(1-M) >= 6 for distinct pointers at every d; gap midpoint tau_d = 1 - 3/(2d): d=6 -> 0.7500, d=8 -> 0.8125, d=16 -> 0.9062
+   character of 3*1+ + 1- + 4+ by class {'e': 8, '(12)': 4, '(12)(34)': 4, '(123)': 5, '(123)(45)': 1, '(1234)': 2, '(12345)': 3} -> max over non-identity = 5 (3-cycles)

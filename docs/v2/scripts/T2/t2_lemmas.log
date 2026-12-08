@@ -1,0 +1,50 @@
+=== L1 sign of the T2 generator ===
+max ||Q A + h grad E||_F over 200 samples = 1.53e-17;  FD dE/dt = -h||grad E||^2 confirmed
+
+=== L2 gradient-norm bounds ===
+20000 samples (d=2..16, Haar + near-identity): max ||gradE||^2/(mu^2 D4) = 0.499997; max ||gradE||^2/(mu^2 D4/2) = 0.999994; max ||gradE||/(mu s) = 0.999985
+  d=3: adversarial (s in [0.02,1.4]) sup ||gradE||^2/(mu^2 D4/2) = 0.99955007;  sup ||gradE||/(mu s) = 0.99970003
+  d=4: adversarial (s in [0.02,1.4]) sup ||gradE||^2/(mu^2 D4/2) = 0.99970003;  sup ||gradE||/(mu s) = 0.99980001
+  d=6: adversarial (s in [0.02,1.4]) sup ||gradE||^2/(mu^2 D4/2) = 0.99978253;  sup ||gradE||/(mu s) = 0.99985138
+  d=8: adversarial (s in [0.02,1.4]) sup ||gradE||^2/(mu^2 D4/2) = 0.99971052;  sup ||gradE||/(mu s) = 0.99986595
+  coordinate plane, s = 1e-2: ||gradE||^2/(mu^2 D4/2) = 0.99980001333297778286
+  coordinate plane, s = 1e-4: ||gradE||^2/(mu^2 D4/2) = 0.99999998000000013333
+  coordinate plane, s = 1e-6: ||gradE||^2/(mu^2 D4/2) = 0.999999999998
+
+=== L3 Hess E <= mu Id (all of SO(d)) ===
+FD check of d2E formula: 2.33415847 vs 2.33415857
+20000 random (Q, unit Om): max d2E/mu = 1.000000  (<= 1)
+  d=3: adversarial max d2E/mu = 1.0000000000
+  d=4: adversarial max d2E/mu = 1.0000000000
+  d=6: adversarial max d2E/mu = 0.9881712299
+
+=== L4 Hess F <= Id, F = (1/2) d_F(.,I)^2 ===
+3000 random (Q with rotation angles < pi, unit Om): max d2F = 1.000001 (<= 1 up to FD error)
+Lie-formula check at a point with angles up to ~2.3 rad: <Psi(ad_X)Y,Y> = 0.84362941, FD = 0.84362923
+  d=3: adversarial max d2F = 1.000000
+  d=4: adversarial max d2F = 1.000000
+  d=5: adversarial max d2F = 1.000000
+
+=== L5 T2(A) facts ===
+scalar: max |psi(th)-th| / (|th|^3/6) on [-50,50] = 1.000000; psi'(th) max = 1.207107 = (1+sqrt2)/2 = 1.207107
+20000 samples ||A||_F in [0.02,1.6]: Gram identity err 9.5e-16; max ||D2-A||/(||A||^3/12) = 0.999940; max d_op/(||A||^4/16) = 1.000000; max d_F/(||A||^4/(8 sqrt2)) = 1.000000; [D2,A] = 1.4e-14
+  d=3: adversarial max ||D2(A)-A||/(||A||^3/12) = 0.99998501
+  d=4: adversarial max ||D2(A)-A||/(||A||^3/12) = 0.99998501
+  d=6: adversarial max ||D2(A)-A||/(||A||^3/12) = 0.99963936
+
+=== L6 polar equivariance and Newton-Schulz ===
+5000 samples: ||polar(QM)-Q polar(M)|| <= 1.1e-14; NS polar change (sigma<sqrt3) <= 1.8e-14; NS Gram identity err <= 1.7e-15
+counterexample sigma = 1.8 > sqrt3: det polar(Y) = +1, det polar(R_NS(Y)) = -1  (polar factor flipped)
+
+=== L7 polar perturbation bound ===
+20000 samples: max d_F(polar(M+E),polar(M)) / bound = 0.923571
+
+=== L8 exp is 1-Lipschitz ===
+random + adversarial: max d_F(exp A, exp B)/||A-B||_F = 1.00000000 (<= 1)
+
+=== L9 generator Lipschitz bound ===
+20000 samples: max lhs / (4 M^3 ||X-Q||_F) = 0.240705
+
+=== L10 eps4 transfer bound ===
+20000 samples: max |D4(X)-D4(Q)| / eps4(d, delta_perp(X)) = 0.999943
+eps4(16, 1e-5) = 8.000080e-05;  eps4(8, 1e-5) = 5.656911e-05;  eps4(6, 1e-5) = 4.899028e-05

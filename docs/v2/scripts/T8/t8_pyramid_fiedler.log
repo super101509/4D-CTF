@@ -1,0 +1,104 @@
+=== (A) mass-matched metric, alpha_tau = 0: Theorem 8.16 ===
+  columns: L Z | lambda_2 | lower 2eta/(Z(Z-1)) | depth-mode upper 2eta(1-cos(pi/Z)) | lambda_2 Z^2 | ratio lambda_2/lower, upper/lambda_2 | depth fraction of Fiedler vector | lambda_max (Gershgorin bound 2(4+2eta))
+  -- eta = 0.5, free base --
+  L=   8 Z= 4 | 0.2928932188 | 0.083333 | 0.2928932188 |  4.6863 |  3.515,  1.000 | depth 1.0000 | lam_max 8.1956 (<= 10.0)  (|lambda_1|=3.2e-17, 0.0s)
+  L=  16 Z= 5 | 0.1909830056 | 0.050000 | 0.1909830056 |  4.7746 |  3.820,  1.000 | depth 1.0000 | lam_max 8.7532 (<= 10.0)  (|lambda_1|=2.6e-17, 0.0s)
+  L=  32 Z= 6 | 0.1166216087 | 0.033333 | 0.1339745962 |  4.1984 |  3.499,  1.149 | depth 0.0000 | lam_max 8.9787 (<= 10.0)  (|lambda_1|=6.2e-17, 0.0s)
+  L=  64 Z= 7 | 0.0714236514 | 0.023810 | 0.0990311321 |  3.4998 |  3.000,  1.387 | depth 0.0000 | lam_max 9.0358 (<= 10.0)  (|lambda_1|=1.1e-16, 0.1s)
+  L= 128 Z= 8 | 0.0474234171 | 0.017857 | 0.0761204675 |  3.0351 |  2.656,  1.605 | depth 0.0000 | lam_max 9.0501 (<= 10.0)  (|lambda_1|=3.5e-17, 0.8s)
+  L= 256 Z= 9 | 0.0335156069 | 0.013889 | 0.0603073792 |  2.7148 |  2.413,  1.799 | depth 0.0000 | lam_max skipped(L>128) (<= 10.0)  (|lambda_1|=8.9e-17, 5.2s)
+  -- eta = 0.5, periodic base --
+  L=   8 Z= 4 | 0.2928932188 | 0.083333 | 0.2928932188 |  4.6863 |  3.515,  1.000 | depth 1.0000 | lam_max 9.0549 (<= 10.0)  (|lambda_1|=4.6e-17, 0.0s)
+  L=  16 Z= 5 | 0.1909830056 | 0.050000 | 0.1909830056 |  4.7746 |  3.820,  1.000 | depth 1.0000 | lam_max 9.0622 (<= 10.0)  (|lambda_1|=1.1e-17, 0.0s)
+  L=  32 Z= 6 | 0.1339745962 | 0.033333 | 0.1339745962 |  4.8231 |  4.019,  1.000 | depth 1.0000 | lam_max 9.0623 (<= 10.0)  (|lambda_1|=1.3e-16, 0.0s)
+  L=  64 Z= 7 | 0.0990311321 | 0.023810 | 0.0990311321 |  4.8525 |  4.159,  1.000 | depth 1.0000 | lam_max 9.0623 (<= 10.0)  (|lambda_1|=1.1e-16, 0.1s)
+  L= 128 Z= 8 | 0.0714107356 | 0.017857 | 0.0761204675 |  4.5703 |  3.999,  1.066 | depth 0.0000 | lam_max 9.0623 (<= 10.0)  (|lambda_1|=8.8e-17, 1.1s)
+  L= 256 Z= 9 | 0.0474170731 | 0.013889 | 0.0603073792 |  3.8408 |  3.414,  1.272 | depth 0.0000 | lam_max skipped(L>128) (<= 10.0)  (|lambda_1|=1.4e-16, 8.7s)
+  -- eta = 1.0, free base --
+  L=   8 Z= 4 | 0.5857864376 | 0.166667 | 0.5857864376 |  9.3726 |  3.515,  1.000 | depth 1.0000 | lam_max 9.0640 (<= 12.0)  (|lambda_1|=1.8e-16, 0.0s)
+  L=  16 Z= 5 | 0.3125224457 | 0.100000 | 0.3819660113 |  7.8131 |  3.125,  1.222 | depth 0.0000 | lam_max 9.8962 (<= 12.0)  (|lambda_1|=6.0e-17, 0.0s)
+  L=  32 Z= 6 | 0.1824438791 | 0.066667 | 0.2679491924 |  6.5680 |  2.737,  1.469 | depth 0.0000 | lam_max 10.1177 (<= 12.0)  (|lambda_1|=1.7e-17, 0.0s)
+  L=  64 Z= 7 | 0.1165204756 | 0.047619 | 0.1980622642 |  5.7095 |  2.447,  1.700 | depth 0.0000 | lam_max 10.1738 (<= 12.0)  (|lambda_1|=2.3e-16, 0.1s)
+  L= 128 Z= 8 | 0.0798912016 | 0.035714 | 0.1522409350 |  5.1130 |  2.237,  1.906 | depth 0.0000 | lam_max 10.2256 (<= 12.0)  (|lambda_1|=1.2e-16, 0.9s)
+  L= 256 Z= 9 | 0.0578615066 | 0.027778 | 0.1206147584 |  4.6868 |  2.083,  2.085 | depth 0.0000 | lam_max skipped(L>128) (<= 12.0)  (|lambda_1|=1.5e-16, 6.3s)
+  -- eta = 1.0, periodic base --
+  L=   8 Z= 4 | 0.5857864376 | 0.166667 | 0.5857864376 |  9.3726 |  3.515,  1.000 | depth 1.0000 | lam_max 10.1926 (<= 12.0)  (|lambda_1|=1.6e-16, 0.0s)
+  L=  16 Z= 5 | 0.3819660113 | 0.100000 | 0.3819660113 |  9.5492 |  3.820,  1.000 | depth 1.0000 | lam_max 10.2441 (<= 12.0)  (|lambda_1|=2.3e-16, 0.0s)
+  L=  32 Z= 6 | 0.2679491924 | 0.066667 | 0.2679491924 |  9.6462 |  4.019,  1.000 | depth 1.0000 | lam_max 10.2461 (<= 12.0)  (|lambda_1|=2.8e-16, 0.0s)
+  L=  64 Z= 7 | 0.1819504698 | 0.047619 | 0.1980622642 |  8.9156 |  3.821,  1.089 | depth 0.0000 | lam_max 10.2462 (<= 12.0)  (|lambda_1|=4.6e-17, 0.1s)
+  L= 128 Z= 8 | 0.1162996712 | 0.035714 | 0.1522409350 |  7.4432 |  3.256,  1.309 | depth 0.0000 | lam_max 10.2462 (<= 12.0)  (|lambda_1|=1.4e-16, 1.5s)
+  L= 256 Z= 9 | 0.0797751960 | 0.027778 | 0.1206147584 |  6.4618 |  2.872,  1.512 | depth 0.0000 | lam_max skipped(L>128) (<= 12.0)  (|lambda_1|=2.3e-16, 8.6s)
+  -- eta = 0.25, free base --
+  L=   8 Z= 4 | 0.1464466094 | 0.041667 | 0.1464466094 |  2.3431 |  3.515,  1.000 | depth 1.0000 | lam_max 7.9455 (<= 9.0)  (|lambda_1|=1.0e-16, 0.0s)
+  L=  16 Z= 5 | 0.0954915028 | 0.025000 | 0.0954915028 |  2.3873 |  3.820,  1.000 | depth 1.0000 | lam_max 8.2110 (<= 9.0)  (|lambda_1|=2.0e-16, 0.0s)
+  L=  32 Z= 6 | 0.0669872981 | 0.016667 | 0.0669872981 |  2.4115 |  4.019,  1.000 | depth 1.0000 | lam_max 8.4380 (<= 9.0)  (|lambda_1|=6.1e-17, 0.0s)
+  L=  64 Z= 7 | 0.0448604770 | 0.011905 | 0.0495155660 |  2.1982 |  3.768,  1.104 | depth 0.0000 | lam_max 8.4954 (<= 9.0)  (|lambda_1|=4.2e-17, 0.1s)
+  L= 128 Z= 8 | 0.0286924830 | 0.008929 | 0.0380602337 |  1.8363 |  3.214,  1.326 | depth 0.0000 | lam_max 8.5098 (<= 9.0)  (|lambda_1|=5.3e-17, 0.9s)
+  -- eta = 2.0, free base --
+  L=   8 Z= 4 | 0.8709981689 | 0.333333 | 1.1715728753 | 13.9360 |  2.613,  1.345 | depth 0.0000 | lam_max 11.5344 (<= 16.0)  (|lambda_1|=4.8e-16, 0.0s)
+  L=  16 Z= 5 | 0.4827304735 | 0.200000 | 0.7639320225 | 12.0683 |  2.414,  1.583 | depth 0.0000 | lam_max 12.3191 (<= 16.0)  (|lambda_1|=3.7e-17, 0.0s)
+  L=  32 Z= 6 | 0.2948260137 | 0.133333 | 0.5358983849 | 10.6137 |  2.211,  1.818 | depth 0.0000 | lam_max 12.6399 (<= 16.0)  (|lambda_1|=2.6e-16, 0.0s)
+  L=  64 Z= 7 | 0.1950349797 | 0.095238 | 0.3961245284 |  9.5567 |  2.048,  2.031 | depth 0.0000 | lam_max 12.8350 (<= 16.0)  (|lambda_1|=2.6e-16, 0.1s)
+  L= 128 Z= 8 | 0.1373627293 | 0.071429 | 0.3044818700 |  8.7912 |  1.923,  2.217 | depth 0.0000 | lam_max 12.8849 (<= 16.0)  (|lambda_1|=2.6e-16, 0.9s)
+  minimum over all runs: lambda_2/lower = 1.9231 (>= 1 required), upper/lambda_2 = 1.0000 (>= 1 required)
+  eta pi^2/4 = 1.2337 (eta = 0.5), 2.4674 (eta = 1): conjectured limit of lambda_2 Z^2 (free base)
+
+=== (B) alpha_tau != 0, eta = 0.5, w0 = tau0 = 1: Theorem 8.16 (ii)-(iii) ===
+  -- alpha_tau = +0.1000, free base --
+  L=   8 Z=4: lambda_2 = 2.16681e-01 | lower (eta/S) 7.21019e-02 | analytic upper 4.09060e-01 | depth-mode 2.16681e-01 | ok=True | depth fraction 1.000 | lambda_2 L^(2a/ln2) = 0.3948
+  L=  16 Z=5: lambda_2 = 1.27691e-01 | lower (eta/S) 4.00963e-02 | analytic upper 3.14993e-01 | depth-mode 1.27691e-01 | ok=True | depth fraction 1.000 | lambda_2 L^(2a/ln2) = 0.2842
+  L=  32 Z=6: lambda_2 = 8.09356e-02 | lower (eta/S) 2.47147e-02 | analytic upper 2.48365e-01 | depth-mode 8.09356e-02 | ok=True | depth fraction 1.000 | lambda_2 L^(2a/ln2) = 0.2200
+  L=  64 Z=7: lambda_2 = 5.40343e-02 | lower (eta/S) 1.62813e-02 | analytic upper 1.98311e-01 | depth-mode 5.40343e-02 | ok=True | depth fraction 1.000 | lambda_2 L^(2a/ln2) = 0.1794
+  L= 128 Z=8: lambda_2 = 3.66912e-02 | lower (eta/S) 1.12336e-02 | analytic upper 1.59532e-01 | depth-mode 3.74932e-02 | ok=True | depth fraction 0.000 | lambda_2 L^(2a/ln2) = 0.1488
+  L= 256 Z=9: lambda_2 = 2.42512e-02 | lower (eta/S) 8.01747e-03 | analytic upper 1.28952e-01 | depth-mode 2.67977e-02 | ok=True | depth fraction 0.000 | lambda_2 L^(2a/ln2) = 0.1201
+  local log-log slope (L = 64..256) = -0.578; prediction -2 alpha/ln 2 = -0.289
+  -- alpha_tau = +0.2500, free base --
+  L=   8 Z=4: lambda_2 = 1.36494e-01 | lower (eta/S) 5.54587e-02 | analytic upper 2.04727e-01 | depth-mode 1.36494e-01 | ok=True | depth fraction 1.000 | lambda_2 L^(2a/ln2) = 0.6117
+  L=  16 Z=5: lambda_2 = 6.82322e-02 | lower (eta/S) 2.65049e-02 | analytic upper 1.18436e-01 | depth-mode 6.82322e-02 | ok=True | depth fraction 1.000 | lambda_2 L^(2a/ln2) = 0.5042
+  L=  32 Z=6: lambda_2 = 3.64603e-02 | lower (eta/S) 1.38496e-02 | analytic upper 7.00486e-02 | depth-mode 3.64603e-02 | ok=True | depth fraction 1.000 | lambda_2 L^(2a/ln2) = 0.4442
+  L=  64 Z=7: lambda_2 = 2.03525e-02 | lower (eta/S) 7.63098e-03 | analytic upper 4.18886e-02 | depth-mode 2.03525e-02 | ok=True | depth fraction 1.000 | lambda_2 L^(2a/ln2) = 0.4088
+  L= 128 Z=8: lambda_2 = 1.16948e-02 | lower (eta/S) 4.34676e-03 | analytic upper 2.51985e-02 | depth-mode 1.16948e-02 | ok=True | depth fraction 1.000 | lambda_2 L^(2a/ln2) = 0.3873
+  L= 256 Z=9: lambda_2 = 6.85027e-03 | lower (eta/S) 2.52973e-03 | analytic upper 1.52095e-02 | depth-mode 6.85027e-03 | ok=True | depth fraction 1.000 | lambda_2 L^(2a/ln2) = 0.3740
+  local log-log slope (L = 64..256) = -0.785; prediction -2 alpha/ln 2 = -0.721
+  -- alpha_tau = +0.5000, free base --
+  L=   8 Z=4: lambda_2 = 5.93910e-02 | lower (eta/S) 3.15943e-02 | analytic upper 6.99088e-02 | depth-mode 5.93910e-02 | ok=True | depth fraction 1.000 | lambda_2 L^(2a/ln2) = 1.1929
+  L=  16 Z=5: lambda_2 = 2.06987e-02 | lower (eta/S) 1.06341e-02 | analytic upper 2.51871e-02 | depth-mode 2.06987e-02 | ok=True | depth fraction 1.000 | lambda_2 L^(2a/ln2) = 1.1301
+  L=  32 Z=6: lambda_2 = 7.45224e-03 | lower (eta/S) 3.76479e-03 | analytic upper 9.19709e-03 | depth-mode 7.45224e-03 | ok=True | depth fraction 1.000 | lambda_2 L^(2a/ln2) = 1.1060
+  L=  64 Z=7: lambda_2 = 2.71886e-03 | lower (eta/S) 1.36235e-03 | analytic upper 3.37427e-03 | depth-mode 2.71886e-03 | ok=True | depth fraction 1.000 | lambda_2 L^(2a/ln2) = 1.0969
+  L= 128 Z=8: lambda_2 = 9.97087e-04 | lower (eta/S) 4.97687e-04 | analytic upper 1.24009e-03 | depth-mode 9.97087e-04 | ok=True | depth fraction 1.000 | lambda_2 L^(2a/ln2) = 1.0934
+  L= 256 Z=9: lambda_2 = 3.66381e-04 | lower (eta/S) 1.82554e-04 | analytic upper 4.56038e-04 | depth-mode 3.66381e-04 | ok=True | depth fraction 1.000 | lambda_2 L^(2a/ln2) = 1.0922
+  local log-log slope (L = 64..256) = -1.446; prediction -2 alpha/ln 2 = -1.443
+  -- alpha_tau = -0.2500, free base --
+  L=   8 Z=4: lambda_2 = 4.56830e-01 | lower (eta/S) 1.09148e-01 | analytic upper 2.83333e+00 | depth-mode 6.11726e-01 | ok=True | depth fraction 0.000 | lambda_2 (Z-1) = 1.3705, half-split quotient 1.01747
+  L=  16 Z=5: lambda_2 = 2.42147e-01 | lower (eta/S) 7.37628e-02 | analytic upper 1.62500e+00 | depth-mode 5.04172e-01 | ok=True | depth fraction 0.000 | lambda_2 (Z-1) = 0.9686, half-split quotient 0.71264
+  L=  32 Z=6: lambda_2 = 1.45694e-01 | lower (eta/S) 5.48766e-02 | analytic upper 1.06000e+00 | depth-mode 4.44177e-01 | ok=True | depth fraction 0.000 | lambda_2 (Z-1) = 0.7285, half-split quotient 0.51545
+  L=  64 Z=7: lambda_2 = 9.73157e-02 | lower (eta/S) 4.33790e-02 | analytic upper 7.50000e-01 | depth-mode 4.08791e-01 | ok=True | depth fraction 0.000 | lambda_2 (Z-1) = 0.5839, half-split quotient 0.38329
+  L= 128 Z=8: lambda_2 = 7.04646e-02 | lower (eta/S) 3.57371e-02 | analytic upper 5.61224e-01 | depth-mode 3.87279e-01 | ok=True | depth fraction 0.000 | lambda_2 (Z-1) = 0.4933, half-split quotient 0.29233
+  L= 256 Z=9: lambda_2 = 5.41912e-02 | lower (eta/S) 3.03287e-02 | analytic upper 4.37500e-01 | depth-mode 3.74012e-01 | ok=True | depth fraction 0.000 | lambda_2 (Z-1) = 0.4335, half-split quotient 0.22828
+  local log-log slope (L = 64..256) = -0.422; prediction Theta(1/log L): asymptotic slope 0, local slope -1/ln L
+  -- alpha_tau = -0.6931, free base --
+  L=   8 Z=4: lambda_2 = 4.79406e-01 | lower (eta/S) 1.40351e-01 | analytic upper 2.83333e+00 | depth-mode 1.87908e+00 | ok=True | depth fraction 0.000 | lambda_2 (Z-1) = 1.4382, half-split quotient 1.19255
+  L=  16 Z=5: lambda_2 = 2.70260e-01 | lower (eta/S) 1.02236e-01 | analytic upper 1.62500e+00 | depth-mode 1.84768e+00 | ok=True | depth fraction 0.000 | lambda_2 (Z-1) = 1.0810, half-split quotient 0.89114
+  L=  32 Z=6: lambda_2 = 1.73787e-01 | lower (eta/S) 8.03515e-02 | analytic upper 1.06000e+00 | depth-mode 1.83964e+00 | ok=True | depth fraction 0.000 | lambda_2 (Z-1) = 0.8689, half-split quotient 0.67924
+  L=  64 Z=7: lambda_2 = 1.23434e-01 | lower (eta/S) 6.61755e-02 | analytic upper 7.50000e-01 | depth-mode 1.83760e+00 | ok=True | depth fraction 0.000 | lambda_2 (Z-1) = 0.7406, half-split quotient 0.52699
+  L= 128 Z=8: lambda_2 = 9.42445e-02 | lower (eta/S) 5.62498e-02 | analytic upper 5.61224e-01 | depth-mode 1.83709e+00 | ok=True | depth fraction 0.000 | lambda_2 (Z-1) = 0.6597, half-split quotient 0.41613
+  L= 256 Z=9: lambda_2 = 7.57647e-02 | lower (eta/S) 4.89130e-02 | analytic upper 4.37500e-01 | depth-mode 1.83697e+00 | ok=True | depth fraction 0.000 | lambda_2 (Z-1) = 0.6061, half-split quotient 0.33441
+  local log-log slope (L = 64..256) = -0.352; prediction Theta(1/log L): asymptotic slope 0, local slope -1/ln L
+  -- alpha_tau = -0.2500, periodic base --
+  L=   8 Z=4: lambda_2 = 6.11726e-01 | lower (eta/S) 1.09148e-01 | analytic upper 5.50000e+00 | depth-mode 6.11726e-01 | ok=True | depth fraction 1.000 | lambda_2 (Z-1) = 1.8352, half-split quotient 1.73817
+  L=  16 Z=5: lambda_2 = 4.56485e-01 | lower (eta/S) 7.37628e-02 | analytic upper 3.12500e+00 | depth-mode 5.04172e-01 | ok=True | depth fraction 0.000 | lambda_2 (Z-1) = 1.8259, half-split quotient 1.25251
+  L=  32 Z=6: lambda_2 = 2.42073e-01 | lower (eta/S) 5.48766e-02 | analytic upper 2.02000e+00 | depth-mode 4.44177e-01 | ok=True | depth fraction 0.000 | lambda_2 (Z-1) = 1.2104, half-split quotient 0.91565
+  L=  64 Z=7: lambda_2 = 1.45669e-01 | lower (eta/S) 4.33790e-02 | analytic upper 1.41667e+00 | depth-mode 4.08791e-01 | ok=True | depth fraction 0.000 | lambda_2 (Z-1) = 0.8740, half-split quotient 0.68280
+  L= 128 Z=8: lambda_2 = 9.73046e-02 | lower (eta/S) 3.57371e-02 | analytic upper 1.05102e+00 | depth-mode 3.87279e-01 | ok=True | depth fraction 0.000 | lambda_2 (Z-1) = 0.6811, half-split quotient 0.52011
+  L= 256 Z=9: lambda_2 = 7.04586e-02 | lower (eta/S) 3.03287e-02 | analytic upper 8.12500e-01 | depth-mode 3.74012e-01 | ok=True | depth fraction 0.000 | lambda_2 (Z-1) = 0.5637, half-split quotient 0.40469
+  local log-log slope (L = 64..256) = -0.524; prediction Theta(1/log L): asymptotic slope 0, local slope -1/ln L
+
+=== (C) unweighted metric M = I (mass_matched=False, same weights), eta = 0.5 ===
+  free     L=   8: lambda_2(K) = 0.479406 (alpha=-ln2 run: 0.479406, |M - I| = 4.4e-16); lower 3 eta/(4(Z-1)) = 0.125000; lambda_max(K) = 80.2 = 1.2537 L^2; condition number lambda_max/lambda_2 = 1.674e+02
+  free     L=  32: lambda_2(K) = 0.173787 (alpha=-ln2 run: 0.173787, |M - I| = 4.4e-16); lower 3 eta/(4(Z-1)) = 0.075000; lambda_max(K) = 1283.8 = 1.2537 L^2; condition number lambda_max/lambda_2 = 7.387e+03
+  free     L= 128: lambda_2(K) = 0.094245 (alpha=-ln2 run: 0.094245, |M - I| = 6.7e-16); lower 3 eta/(4(Z-1)) = 0.053571; lambda_max(K) = 20540.5 = 1.2537 L^2; condition number lambda_max/lambda_2 = 2.179e+05
+  free     L= 256: lambda_2(K) = 0.075765 (alpha=-ln2 run: 0.075765, |M - I| = 6.7e-16); lower 3 eta/(4(Z-1)) = 0.046875; lambda_max(K) = 82162.1 = 1.2537 L^2; condition number lambda_max/lambda_2 = 1.084e+06
+  periodic L=   8: lambda_2(K) = 1.005292 (alpha=-ln2 run: 1.005292, |M - I| = 4.4e-16); lower 3 eta/(4(Z-1)) = 0.125000; lambda_max(K) = 80.3 = 1.2541 L^2; condition number lambda_max/lambda_2 = 7.984e+01
+  periodic L=  32: lambda_2(K) = 0.270200 (alpha=-ln2 run: 0.270200, |M - I| = 4.4e-16); lower 3 eta/(4(Z-1)) = 0.075000; lambda_max(K) = 1284.2 = 1.2541 L^2; condition number lambda_max/lambda_2 = 4.753e+03
+  periodic L= 128: lambda_2(K) = 0.123423 (alpha=-ln2 run: 0.123423, |M - I| = 6.7e-16); lower 3 eta/(4(Z-1)) = 0.053571; lambda_max(K) = 20548.0 = 1.2541 L^2; condition number lambda_max/lambda_2 = 1.665e+05
+  periodic L= 256: lambda_2(K) = 0.094238 (alpha=-ln2 run: 0.094238, |M - I| = 6.7e-16); lower 3 eta/(4(Z-1)) = 0.046875; lambda_max(K) = 82191.9 = 1.2541 L^2; condition number lambda_max/lambda_2 = 8.722e+05

@@ -1,0 +1,30 @@
+All printed numbers use directed rounding: upper bounds rounded up, lower bounds (margins) rounded down.
+interval constants: s_in <= 0.968339184;  gamma > 0 certified on (0, 0.987786784]
+v2.0 schedule (0.0025x241, 0.020x58, 0.045x10)  : certified exit by step 147; S at exit <= 0.453402; margin in the exit test >= 1.853e-03; max_k S_k <= 0.968340
+                                                  max_(k<=K) Gram-defect bound <= 1.0000e-05; d_F when the exit gate fires <= 0.4935848
+v2.0 schedule, shell 3 = 0.035x9                : certified exit by step 147; S at exit <= 0.453402; margin in the exit test >= 1.853e-03; max_k S_k <= 0.968340
+                                                  max_(k<=K) Gram-defect bound <= 1.0000e-05; d_F when the exit gate fires <= 0.4935848
+3-shell (0.007x10, 0.015x14, 0.045x9)           : certified exit by step 33; S at exit <= 0.434806; margin in the exit test >= 3.488e-02; max_k S_k <= 0.968340
+                                                  max_(k<=K) Gram-defect bound <= 1.0000e-05; d_F when the exit gate fires <= 0.4935848
+constant h = 0.0113                             : certified exit by step 46; S at exit <= 0.452558; margin in the exit test >= 3.383e-03; max_k S_k <= 0.968340
+                                                  max_(k<=K) Gram-defect bound <= 1.0000e-05; d_F when the exit gate fires <= 0.4935848
+3-shell from s_acc = 0.692763                   : certified exit by step 12; S at exit <= 0.436263; margin in the exit test >= 3.234e-02; max_k S_k <= 0.692763
+                                                  max_(k<=K) Gram-defect bound <= 1.0000e-05; d_F when the exit gate fires <= 0.4935848
+v2.0 schedule from s_acc = 0.692763             : certified exit by step 37; S at exit <= 0.447829; margin in the exit test >= 1.189e-02; max_k S_k <= 0.692763
+                                                  max_(k<=K) Gram-defect bound <= 1.0000e-05; d_F when the exit gate fires <= 0.4935848
+3-shell, write-ready target Delta4 <= 0.01      : certified exit by step 38; S at exit <= 0.069201; margin in the exit test >= 4.224e-04; max_k S_k <= 0.968340
+                                                  max_(k<=K) Gram-defect bound <= 1.0000e-05; d_F when the exit gate fires <= 0.0711128
+3-shell from s_acc, target Delta4 <= 0.01       : certified exit by step 26; S at exit <= 0.047279; margin in the exit test >= 5.529e-03; max_k S_k <= 0.692763
+                                                  max_(k<=K) Gram-defect bound <= 1.0000e-05; d_F when the exit gate fires <= 0.0711128
+[conjecture 2.16] v2.0 schedule                 : certified exit by step 97; S at exit <= 0.448763; margin in the exit test >= 1.022e-02; max_k S_k <= 0.968340
+                                                  max_(k<=K) Gram-defect bound <= 1.0000e-05; d_F when the exit gate fires <= 0.4935848
+[conjecture 2.16] constant h = 0.045            : certified exit by step 10; S at exit <= 0.439704; margin in the exit test >= 2.632e-02; max_k S_k <= 0.968340
+                                                  max_(k<=K) Gram-defect bound <= 1.0000e-05; d_F when the exit gate fires <= 0.4935848
+3-shell with per-step budget beta = 1e-6: certified exit by step 33 (margin >= 3.051e-02); max Gram-defect bound <= 1.0000e-05; d_F when the exit gate fires <= 0.4935848
+3-shell with per-step budget beta = 1e-5: certified exit by step 34 (margin >= 1.565e-01); max Gram-defect bound <= 1.0074e-05; d_F when the exit gate fires <= 0.4935853
+3-shell with per-step budget beta = 6e-5: certified exit by step 35 (margin >= 4.599e-02); max Gram-defect bound <= 6.0104e-05; d_F when the exit gate fires <= 0.4938727
+3-shell from s_acc with per-step budget beta = 1e-6: certified exit by step 12 (margin >= 3.230e-02); max Gram-defect bound <= 1.0000e-05; d_F when the exit gate fires <= 0.4935848
+3-shell from s_acc with per-step budget beta = 1e-5: certified exit by step 12 (margin >= 3.192e-02); max Gram-defect bound <= 1.0001e-05; d_F when the exit gate fires <= 0.4935848
+v2.0 schedule from s_in with per-step budget beta = 1e-6: certified exit by step 147 (margin >= 3.125e-04); max Gram-defect bound <= 1.0000e-05; d_F when the exit gate fires <= 0.4935848
+v2.0 schedule from s_acc with per-step budget beta = 1e-6: certified exit by step 37 (margin >= 1.178e-02); max Gram-defect bound <= 1.0000e-05; d_F when the exit gate fires <= 0.4935848
+reference: s_out = s_fwd(0.413 + eps4(16, 1e-5)) <= 0.4935848

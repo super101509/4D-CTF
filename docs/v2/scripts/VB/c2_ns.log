@@ -1,0 +1,18 @@
+=== identity (symbolic, generic 3x3 Y) ===
+R^T R - I + E^2(3I-E)/4 == 0: True
+=== identity (numeric) and bounds ===
+max rel identity residual 9.44e-16; max delta_perp,+ / ((3+delta_2)/4 delta_perp^2) = 0.999929135; sharper max delta_perp,+/(delta_2(3+delta_2)/4 delta_perp) = 0.999993577
+adversarial (eigenvalues e_i of E, any sign/size) sup ratio = 1.000000000000 at e = [-0.690103]; equality iff E has one nonzero eigenvalue e<=0 (|3-e| = 3+|e|)
+=== det sign / polar factor preservation ===
+sigma in (0,sqrt3): max |polar(R_NS(Y)) - polar(Y)| = 7.27e-15; det sign preserved in all trials: True
+scalar map f(s)=s(3-s^2)/2: f(sqrt3)=3.85e-16, f(2)=-1, f(sqrt5)=-2.236068, f(-sqrt5)=2.236068, f(2.5)=-4.062
+  one singular value 1.7321: det(Y)=+1.7321 det(R_NS)=-2.6347e-16, min sv(R)=2.429e-16, ||polar(R)-polar(Y)||_max=0.925
+  one singular value 1.9000: det(Y)=+1.9000 det(R_NS)=-5.7950e-01, min sv(R)=5.795e-01, ||polar(R)-polar(Y)||_max=1.312
+  one singular value 2.1000: det(Y)=+2.1000 det(R_NS)=-1.4805e+00, min sv(R)=1.000e+00, ||polar(R)-polar(Y)||_max=0.852
+  one singular value 2.3000: det(Y)=+2.3000 det(R_NS)=-2.6335e+00, min sv(R)=1.000e+00, ||polar(R)-polar(Y)||_max=1.279
+  NS scalar iteration from 1.800000: after 30 its -> -1
+  NS scalar iteration from 2.200000: after 30 its -> +1
+  NS scalar iteration from 2.236068: after 30 its -> +1
+  NS scalar iteration from 2.300000: after 5 its -> -8.19534e+14
+  two singular values above sqrt3: sign det Y=+1, sign det R=+1, ||polar(R)-polar(Y)||_F=2.828
+  sigma<sqrt3 <=> e=sigma^2-1<2; a sufficient spectral condition is delta_2(Y) < 2 (e.g. delta_perp < 2).

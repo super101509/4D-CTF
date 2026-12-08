@@ -1,0 +1,11 @@
+d= 6 m=1: GEMMs per step = 5 (formula 3+2m = 5); max |counted - reference| = 0.0e+00; flops ~ 5 x 2d^3 = 2160
+d= 6 m=2: GEMMs per step = 7 (formula 3+2m = 7); max |counted - reference| = 0.0e+00; flops ~ 7 x 2d^3 = 3024
+d= 6 m=3: GEMMs per step = 9 (formula 3+2m = 9); max |counted - reference| = 0.0e+00; flops ~ 9 x 2d^3 = 3888
+d= 8 m=1: GEMMs per step = 5 (formula 3+2m = 5); max |counted - reference| = 0.0e+00; flops ~ 5 x 2d^3 = 5120
+d= 8 m=2: GEMMs per step = 7 (formula 3+2m = 7); max |counted - reference| = 0.0e+00; flops ~ 7 x 2d^3 = 7168
+d= 8 m=3: GEMMs per step = 9 (formula 3+2m = 9); max |counted - reference| = 0.0e+00; flops ~ 9 x 2d^3 = 9216
+d=16 m=1: GEMMs per step = 5 (formula 3+2m = 5); max |counted - reference| = 0.0e+00; flops ~ 5 x 2d^3 = 40960
+d=16 m=2: GEMMs per step = 7 (formula 3+2m = 7); max |counted - reference| = 0.0e+00; flops ~ 7 x 2d^3 = 57344
+d=16 m=3: GEMMs per step = 9 (formula 3+2m = 9); max |counted - reference| = 0.0e+00; flops ~ 9 x 2d^3 = 73728
+Per-step monitoring: Delta4(X) needs no GEMM (elementwise); delta_perp(X)=||X^T X - I||_F needs 1 extra GEMM (X_{k+1}^T X_{k+1} is not otherwise formed); det(X)>0 needs an LU (entry gate only).
+Alternative expansion Y = X + XA + (XA)A/2 would cost 2 GEMMs instead of A^2 (1) + X*T2 (1): same count.

@@ -1,0 +1,14 @@
+=== spoofing examples ===
+scale spoof (8/7)^(1/4) diag(R45, I4): det=1.2218, dperp=0.169125 (=sqrt6((8/7)^(1/2)-1)=0.169125), Delta4(X)=0.285714 (=2/7=0.285714), eps4=5.15e-05; gates (det,dperp,Delta4) = (np.True_, np.False_, np.True_); polar factor: Delta4(Q)=1.000000, phi=45.000 deg (basin boundary/saddle)
+reflection spoof diag(-1,1,...,1): det=-1, dperp=0.0e+00, Delta4=0.0e+00; gates = (np.False_, np.True_, np.True_); X in B_d^- (no real log, not in SO(d))
+necessity of each gate: without det -> X2 passes; without dperp -> X1 passes; without Delta4 -> any rotation (e.g. 45-deg plane) passes: (np.True_, np.True_, np.False_)
+=== sufficiency: maximise d_F(polar X, nearest B^+) over gate-passing X ===
+d= 3: max d_F(polar X, B^+) over gate-passing X found = 0.968041449 (bound 0.968339183); Delta4(X)=0.959965, dperp=9.0e-06, angles(deg) [39.219 39.219  0.   ]   [20s]
+d= 4: max d_F(polar X, B^+) over gate-passing X found = 0.967704183 (bound 0.968339183); Delta4(X)=0.959960, dperp=9.0e-06, angles(deg) [39.206 39.206  0.068  0.068]   [38s]
+d= 6: max d_F(polar X, B^+) over gate-passing X found = 0.958420879 (bound 0.968339183); Delta4(X)=0.959951, dperp=9.0e-06, angles(deg) [38.778 38.778  1.975  1.975]   [73s]
+d= 8: max d_F(polar X, B^+) over gate-passing X found = 0.952886876 (bound 0.968339183); Delta4(X)=0.959943, dperp=9.0e-06, angles(deg) [38.512 38.512  2.472  2.472]   [107s]
+d=16: max d_F(polar X, B^+) over gate-passing X found = 0.920957922 (bound 0.968339183); Delta4(X)=0.959920, dperp=9.0e-06, angles(deg) [36.973 36.973  3.482  3.482]   [117s]
+overall max d_F among gate-passing X: 0.968041449 <= 0.968339183: True
+=== targeted spoof families (all must be rejected or lie inside the basin) ===
+8000 targeted candidates; gate-passing with polar factor outside d_F<=0.968339 of B^+: 0
+[118s]

@@ -1,0 +1,31 @@
+=== (1) gate radii and admissible write noise ===
+r_in  = sqrt(0.960/2)                = 0.692820  (entry gate passes for EVERY direction if d_F <= r_in)
+tau_exit=0.413   : r_out = asin(sqrt(tau))/sqrt2 = 0.493527;  delta_w,adm = r_in - r_out = 0.199293  (single-plane angle 8.074 deg)
+tau_exit=0.1     : r_out = asin(sqrt(tau))/sqrt2 = 0.227512;  delta_w,adm = r_in - r_out = 0.465308  (single-plane angle 18.852 deg)
+tau_exit=0.01    : r_out = asin(sqrt(tau))/sqrt2 = 0.070829;  delta_w,adm = r_in - r_out = 0.621991  (single-plane angle 25.199 deg)
+tau_exit=0.0001  : r_out = asin(sqrt(tau))/sqrt2 = 0.007071;  delta_w,adm = r_in - r_out = 0.685749  (single-plane angle 27.783 deg)
+tau_exit=1e-06   : r_out = asin(sqrt(tau))/sqrt2 = 0.000707;  delta_w,adm = r_in - r_out = 0.692113  (single-plane angle 28.040 deg)
+exit 0.413: phi <= 19.9949 deg; entry 0.960: phi <= 39.2315 deg, d_F <= 0.968339
+basin half-distance sqrt2*pi/4 = 1.110721; decode radius 1/sqrt2 = 0.707107
+
+=== (2) Delta4 sandwich on SO(d): sin^2(2phi) <= Delta4 <= 2 d_F^2 (phi = d_F/sqrt2 <= pi/4) ===
+random: 12000 samples, min(Delta4 - sin^2 2phi) = -1.887e-15 (>=0 expected), max Delta4/(2 d_F^2) = 1.000000 (<=1 expected)
+adversarial (Nelder-Mead, d=4,6,8): min(Delta4 - sin^2 2phi) = -3.608e-16;  max Delta4/(2 d_F^2) = 0.999712
+
+=== (3) decoding lemma: ||X - P||_F < 1/sqrt2 => argmax decode = P ===
+random perturbations with ||X-P||_F < 1/sqrt2: exact decode 40000/40000
+  adversarial column perturbation r=0.7: decode exact = True
+  adversarial column perturbation r=0.7071: decode exact = True
+  adversarial column perturbation r=0.7072: decode exact = False
+  adversarial column perturbation r=0.75: decode exact = False
+  plane rotation 44.9 deg: ||R-I||_F = 1.0801, d_F = 1.1083, decode exact = True
+  plane rotation 45.1 deg: ||R-I||_F = 1.0847, d_F = 1.1132, decode exact = False
+
+=== (4) sizes and distances ===
+d=6: |B_d^+| = 2^(d-1) d! = 23040
+d=8: |B_d^+| = 2^(d-1) d! = 5160960
+min geodesic distance between distinct points of B_4^+ (= that of B_d^+, attained by a 90-deg plane rotation) = 2.221441 = sqrt2*pi/2 = 2.221441
+
+=== (5) orthogonal noise: E in SO(d) with max plane angle theta_max < pi/4  =>  decode(P E) = P ===
+random multi-plane rotations with theta_max < 45 deg: exact decode 20000/20000 (of which ||E - I||_F >= 1/sqrt2, i.e. outside the general radius: 19992)
+orthogonal decode radius in geodesic distance: pi/(2 sqrt2) = 1.110721 (d_F >= sqrt2 theta_max; tie at a 45-deg single-plane rotation)

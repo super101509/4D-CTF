@@ -1,0 +1,38 @@
+=== counts (open boundary) ===
+ L      p  V_Omega   (4N-1)/3   4N/3     maxdeg  degree histogram
+   2    1        5        5.0       5.3      4  {3: 4, 4: 1}
+   4    2       21       21.0      21.3      7  {3: 4, 4: 9, 5: 4, 7: 4}
+   8    3       85       85.0      85.3      9  {3: 4, 4: 25, 5: 36, 7: 8, 8: 8, 9: 4}
+  16    4      341      341.0     341.3      9  {3: 4, 4: 57, 5: 196, 7: 12, 8: 32, 9: 40}
+  32    5     1365     1365.0    1365.3      9  {3: 4, 4: 121, 5: 900, 7: 16, 8: 88, 9: 236}
+  64    6     5461     5461.0    5461.3      9  {3: 4, 4: 249, 5: 3844, 7: 20, 8: 208, 9: 1136}
+ 128    7    21845    21845.0   21845.3      9  {3: 4, 4: 505, 5: 15876, 7: 24, 8: 456, 9: 4980}
+ 256    8    87381    87381.0   87381.3      9  {3: 4, 4: 1017, 5: 64516, 7: 28, 8: 960, 9: 20856}
+
+=== periodic horizontal grids: max degree ===
+L=4: maxdeg=7  hist={4: 1, 5: 16, 7: 4}
+L=8: maxdeg=9  hist={4: 1, 5: 64, 7: 4, 9: 16}
+L=16: maxdeg=9  hist={4: 1, 5: 256, 7: 4, 9: 80}
+L=32: maxdeg=9  hist={4: 1, 5: 1024, 7: 4, 9: 336}
+
+=== MH-FatRG state / storage (d_h = 8, K_0 = 1 -> d_0 = 8) ===
+ L    state/(N d0)  2-2^-p    Uh/(2N d0 dh) Uv/(2N d0 dh)  Utot/(2N d0 dh)  4-4/L   [open-boundary exact edge counts]
+   4    1.750000  1.750000      1.500000     1.500000        3.000000   3.0000   open: 2.500000
+   8    1.875000  1.875000      1.750000     1.750000        3.500000   3.5000   open: 3.125000
+  16    1.937500  1.937500      1.875000     1.875000        3.750000   3.7500   open: 3.500000
+  64    1.984375  1.984375      1.968750     1.968750        3.937500   3.9375   open: 3.843750
+ 256    1.996094  1.996094      1.992188     1.992188        3.984375   3.9844   open: 3.953125
+
+=== bisection bandwidth: straight dyadic cut vs heuristics (edge weight = d_z, vertical = d_z) ===
+L=  8 periodic=False: straight cut =    32 (sides 43/42); formula L*log2L*(1 or 2) = 24; KL(random starts) best = 35; KL(from straight) = 32; spectral = 50, spectral+KL = 32
+L=  8 periodic=True : straight cut =    48 (sides 43/42); formula L*log2L*(1 or 2) = 48; KL(random starts) best = 48; KL(from straight) = 48; spectral = 85, spectral+KL = 48
+L= 16 periodic=False: straight cut =    80 (sides 171/170); formula L*log2L*(1 or 2) = 64; KL(random starts) best = 83; KL(from straight) = 80; spectral = 126, spectral+KL = 80
+L= 16 periodic=True : straight cut =   128 (sides 171/170); formula L*log2L*(1 or 2) = 128; KL(random starts) best = 128; KL(from straight) = 128; spectral = 200, spectral+KL = 128
+L= 32 periodic=False: straight cut =   192 (sides 683/682); formula L*log2L*(1 or 2) = 160; KL(random starts) best = 192; KL(from straight) = 192; spectral = 298, spectral+KL = 192
+L= 32 periodic=True : straight cut =   320 (sides 683/682); formula L*log2L*(1 or 2) = 320; KL(random starts) best = 320; KL(from straight) = 320; spectral = 536, spectral+KL = 320
+
+=== constant-d pyramid (d_z = d_0) for comparison: straight cut = sum_z l_z = 2L-2 ===
+L=8: const-d cut = 14 = 2L-2 = 14; MH-FatRG cut = 24; ratio = 1.714
+L=16: const-d cut = 30 = 2L-2 = 30; MH-FatRG cut = 64; ratio = 2.133
+L=32: const-d cut = 62 = 2L-2 = 62; MH-FatRG cut = 160; ratio = 2.581
+L=256: const-d cut = 510 = 2L-2 = 510; MH-FatRG cut = 2048; ratio = 4.016

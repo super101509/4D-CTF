@@ -1,0 +1,28 @@
+==============================================================================
+Part 1: single and double Cayley maps
+   d= 4: R = diag(-1,-1,1,..): det(R+I) = 0.0 -> not in the image of a single Cayley map
+        rotation by pi - 1e-02: ||C^{-1}(R)||_2 = 2.000e+02
+        rotation by pi - 1e-04: ||C^{-1}(R)||_2 = 2.000e+04
+        rotation by pi - 1e-06: ||C^{-1}(R)||_2 = 2.000e+06
+        double Cayley C(A)C(A) = R on 380 test rotations (incl. eigenvalue -1 of every even multiplicity): max error 4.2e-15, max ||A||_2 = 1.000000 (<= 1)
+   d= 6: R = diag(-1,-1,1,..): det(R+I) = 0.0 -> not in the image of a single Cayley map
+        rotation by pi - 1e-02: ||C^{-1}(R)||_2 = 2.000e+02
+        rotation by pi - 1e-04: ||C^{-1}(R)||_2 = 2.000e+04
+        rotation by pi - 1e-06: ||C^{-1}(R)||_2 = 2.000e+06
+        double Cayley C(A)C(A) = R on 420 test rotations (incl. eigenvalue -1 of every even multiplicity): max error 3.8e-15, max ||A||_2 = 1.000000 (<= 1)
+   d= 8: R = diag(-1,-1,1,..): det(R+I) = 0.0 -> not in the image of a single Cayley map
+        rotation by pi - 1e-02: ||C^{-1}(R)||_2 = 2.000e+02
+        rotation by pi - 1e-04: ||C^{-1}(R)||_2 = 2.000e+04
+        rotation by pi - 1e-06: ||C^{-1}(R)||_2 = 2.000e+06
+        double Cayley C(A)C(A) = R on 460 test rotations (incl. eigenvalue -1 of every even multiplicity): max error 5.3e-13, max ||A||_2 = 1.000000 (<= 1)
+   d=16: R = diag(-1,-1,1,..): det(R+I) = 0.0 -> not in the image of a single Cayley map
+        rotation by pi - 1e-02: ||C^{-1}(R)||_2 = 2.000e+02
+        rotation by pi - 1e-04: ||C^{-1}(R)||_2 = 2.000e+04
+        rotation by pi - 1e-06: ||C^{-1}(R)||_2 = 2.000e+06
+        double Cayley C(A)C(A) = R on 620 test rotations (incl. eigenvalue -1 of every even multiplicity): max error 2.4e-13, max ||A||_2 = 1.000000 (<= 1)
+==============================================================================
+Part 2: readiness gate (reading: single probe v_init, 1-of-5 label g(0))
+   ideal rho: S1_tok_exact = 120/120, min sigma_min = 1.000, homomorphism defect = 0.0e+00
+   (a) R'_g = rho(g) Z_g, Z_g random in Stab(v) n SO(4+ block): S1_tok_exact = 120/120, min sigma_min = 1.000 -> Ready = True ; homomorphism defect max||R'_gh - R'_g R'_h||_2 = 2.000
+   (b) parity-flipped family (30 odd elements composed with a det+1 map fixing v): S1_tok_exact = 120/120, min sigma_min = 1.000 -> Ready = True ; elements whose det(Q4^T R Q4) sign mislabels parity: 30 ; homomorphism defect 2.000
+   guarantee check: sigma_min(M_n) >= 0.5 and ||E||_2 < 0.5 => sign det(M_n + Q4^T E Q4) unchanged; min over 2000 random E of sign(det M)det(M+dM) = 0.4247 (> 0)

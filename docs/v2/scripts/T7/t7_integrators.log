@@ -1,0 +1,63 @@
+=== I0: residual identity  L' - L = -h vb.Gam.vb + h vb.r  for ARBITRARY vb (not only solutions) ===
+  max relative mismatch over h in {0.01,0.1,1,3,10}: 1.4e-16
+=== I1: monotonicity of L_n on the full system (J=0), start L0 = 296.8096, T_end = 30 ===
+  (#increases counts L_{n+1} - L_n > 1e-12 max(1,|L_n|); 'raw' counts every L_{n+1} > L_n)
+  DG-Lie(exp)  h= 0.05: steps  600, #increases 0 (raw 0), max rel. increase 0.0e+00, L_end 12.49887838; per step: grads   13.1, energies   26.1, FD-Hessians 0.00, solves 0.0, halvings 0, identity fallbacks 0; 5.2 ms/step
+  DG-Lie(exp)  h= 0.25: steps  120, #increases 0 (raw 0), max rel. increase 0.0e+00, L_end 12.69089306; per step: grads   58.7, energies  109.4, FD-Hessians 0.04, solves 0.3, halvings 0, identity fallbacks 0; 19.9 ms/step
+  DG-Lie(exp)  h= 1.00: steps   30, #increases 0 (raw 0), max rel. increase 0.0e+00, L_end 19.54293812; per step: grads  207.5, energies   46.4, FD-Hessians 1.90, solves 15.9, halvings 0, identity fallbacks 0; 34.2 ms/step
+  DG-Lie(exp)  h= 4.00: steps    8, #increases 0 (raw 0), max rel. increase 0.0e+00, L_end 29.84465696; per step: grads  779.4, energies  176.9, FD-Hessians 7.12, solves 67.6, halvings 13, identity fallbacks 0; 134.9 ms/step
+  DG-Lie(T2+NS, m=1, gate=None) h=0.25: ambient L #incr 0 (max 0.0e+00); polar-projected L #incr 0 (max 0.0e+00); max |U^T U - I|_max = 2.4e-05; |L_end(ambient) - L_end(polar)| = 3.6e-15
+  DG-Lie(T2+NS, m=1, gate=None) h=1.00: ambient L #incr 0 (max 0.0e+00); polar-projected L #incr 0 (max 0.0e+00); max |U^T U - I|_max = 8.1e-01; |L_end(ambient) - L_end(polar)| = 2.2e-11
+  DG-Lie(T2+NS, m=2, gate=None) h=0.25: ambient L #incr 0 (max 0.0e+00); polar-projected L #incr 0 (max 0.0e+00); max |U^T U - I|_max = 4.5e-10; |L_end(ambient) - L_end(polar)| = 1.8e-15
+  DG-Lie(T2+NS, m=2, gate=None) h=1.00: ambient L #incr 0 (max 0.0e+00); polar-projected L #incr 0 (max 0.0e+00); max |U^T U - I|_max = 6.5e-01; |L_end(ambient) - L_end(polar)| = 7.1e-15
+  DG-Lie(T2+NS, m=1, gate=1e-10) h=0.25: ambient L #incr 0 (max 0.0e+00); polar-projected L #incr 0 (max 0.0e+00); max |U^T U - I|_max = 6.6e-11; |L_end(ambient) - L_end(polar)| = 0.0e+00
+  DG-Lie(T2+NS, m=1, gate=1e-10) h=1.00: ambient L #incr 0 (max 0.0e+00); polar-projected L #incr 0 (max 0.0e+00); max |U^T U - I|_max = 9.7e-11; |L_end(ambient) - L_end(polar)| = 2.3e-11
+  DG-Lie(T2+NS, m=2, gate=1e-10) h=0.25: ambient L #incr 0 (max 0.0e+00); polar-projected L #incr 0 (max 0.0e+00); max |U^T U - I|_max = 1.1e-12; |L_end(ambient) - L_end(polar)| = 1.8e-15
+  DG-Lie(T2+NS, m=2, gate=1e-10) h=1.00: ambient L #incr 0 (max 0.0e+00); polar-projected L #incr 0 (max 0.0e+00); max |U^T U - I|_max = 5.2e-11; |L_end(ambient) - L_end(polar)| = 3.6e-15
+  explicit bound: nu_min = 0.100, sampled l_M = 35.2767 -> h* = min(nu/l_M, 1/sqrt(2 l_M)) = 0.00283
+  RDKD explicit h=0.00283 ( 1 h*): steps 10583, #increases 0, max rel. increase 0.0e+00, L_end 12.23855602; grads/step 2.0; 1.51 ms/step
+  RDKD explicit h=0.01134 ( 4 h*): steps  2646, #increases 0, max rel. increase 0.0e+00, L_end 11.62064501; grads/step 2.0; 1.46 ms/step
+  RDKD explicit h=0.04536 (16 h*): steps   661, #increases 0, max rel. increase 0.0e+00, L_end 7.82054813; grads/step 2.0; 1.55 ms/step
+  RDKD explicit h=0.18142 (64 h*): steps   165, #increases 1, max rel. increase 3.9e-02, L_end 8.97997677; grads/step 2.0; 1.46 ms/step
+  STR-C (v1.1, global Cayley) h=0.05: #increases   0 of 600, max rel. increase 0.0e+00, L_end 12.4851; solves/step 2.0; 2.24 ms/step
+  STR-C (v1.1, global Cayley) h=0.10: #increases   0 of 300, max rel. increase 0.0e+00, L_end 12.502; solves/step 2.0; 2.88 ms/step
+  STR-C (v1.1, global Cayley) h=0.20: #increases   0 of 150, max rel. increase 0.0e+00, L_end 12.4301; solves/step 2.0; 2.14 ms/step
+  STR-C (v1.1, global Cayley) h=0.40: #increases   0 of 75, max rel. increase 0.0e+00, L_end 10.5918; solves/step 2.0; 2.06 ms/step
+  STR-C (v1.1, global Cayley) h=0.80: #increases   2 of 2, max rel. increase 5.2e+08, L_end 3.50427e+13; solves/step 2.0; 2.16 ms/step
+  STR-X (symmetric edge-split) h=0.05: #increases   0 of 600, max rel. increase 0.0e+00, L_end 12.4893; solves/step 0.0; 4.54 ms/step
+  STR-X (symmetric edge-split) h=0.10: #increases   0 of 300, max rel. increase 0.0e+00, L_end 12.526; solves/step 0.0; 4.60 ms/step
+  STR-X (symmetric edge-split) h=0.20: #increases   0 of 150, max rel. increase 0.0e+00, L_end 12.4028; solves/step 0.0; 4.36 ms/step
+  STR-X (symmetric edge-split) h=0.40: #increases   0 of 75, max rel. increase 0.0e+00, L_end 10.7134; solves/step 0.0; 4.36 ms/step
+  STR-X (symmetric edge-split) h=0.80: #increases   2 of 2, max rel. increase 3.2e+08, L_end 2.11282e+13; solves/step 0.0; 4.47 ms/step
+=== I1b: mechanical part only (q, U frozen, Gam > 0): monotonicity of K + E ===
+  DG    #increases: h=0.01: 0/3000 (max 0.0e+00); h=0.05: 0/600 (max 0.0e+00); h=0.1: 0/300 (max 0.0e+00); h=0.2: 0/150 (max 0.0e+00); h=0.3: 0/100 (max 0.0e+00)
+  STR-C #increases: h=0.01: 0/3000 (max 0.0e+00); h=0.05: 0/600 (max 0.0e+00); h=0.1: 0/300 (max 0.0e+00); h=0.2: 0/150 (max 0.0e+00); h=0.3: 0/100 (max 0.0e+00)
+  STR-X #increases: h=0.01: 0/3000 (max 0.0e+00); h=0.05: 0/600 (max 0.0e+00); h=0.1: 0/300 (max 0.0e+00); h=0.2: 0/150 (max 0.0e+00); h=0.3: 0/100 (max 0.0e+00)
+  RDKD  #increases: h=0.01: 0/3000 (max 0.0e+00); h=0.05: 0/600 (max 0.0e+00); h=0.1: 1/300 (max 1.2e-03); h=0.2: 37/84 (max 2.1e+10); h=0.3: 9/9 (max 1.7e+05)
+=== I1c: adversarial near-linear single-mode start (stiffest M-normalised mode, v = 0), q and U frozen ===
+  gyro scale 1.0, omega_max^2 = 7.200, nu = gamma/m in [0.10, 0.30]:
+    DG h=0.05: 0/400 (max -1.2e-06)
+    DG h=0.1: 0/200 (max -3.0e-06)
+    DG h=0.2: 0/100 (max -5.7e-06)
+    STR-C h=0.05: 0/400 (max -1.4e-06)
+    STR-C h=0.1: 0/200 (max -2.8e-06)
+    STR-C h=0.2: 0/100 (max -5.1e-06)
+    STR-X h=0.05: 0/400 (max -1.4e-06)
+    STR-X h=0.1: 0/200 (max -2.8e-06)
+    STR-X h=0.2: 0/100 (max -5.3e-06)
+  gyro scale 0.0, omega_max^2 = 7.200, nu = gamma/m in [0.10, 0.30]:
+    DG h=0.05: 0/400 (max -5.4e-10)
+    DG h=0.1: 0/200 (max -1.6e-09)
+    DG h=0.2: 0/100 (max -3.0e-07)
+    STR-C h=0.05: 0/400 (max -3.6e-09)
+    STR-C h=0.1: 0/200 (max -1.6e-08)
+    STR-C h=0.2: 10/100 (max 9.2e-06)
+    STR-X h=0.05: 0/400 (max -3.6e-09)
+    STR-X h=0.1: 0/200 (max -1.6e-08)
+    STR-X h=0.2: 10/100 (max 9.2e-06)
+=== I2: energy-error order on the conservative mechanical part (Gam = 0, q and U frozen), T = 1 ===
+  DG (Gonzalez + midpoint gyro)       : max|H-H0| at h=0.02/0.01/0.005 = 1.67e-10 / 4.26e-13 / 9.52e-12; observed order 8.61, -4.48
+  STR-C (Verlet + Cayley)             : max|H-H0| at h=0.02/0.01/0.005 = 2.13e-02 / 5.32e-03 / 1.33e-03; observed order 2.00, 2.00
+  STR-X (Verlet + sym. edge rot.)     : max|H-H0| at h=0.02/0.01/0.005 = 2.13e-02 / 5.32e-03 / 1.33e-03; observed order 2.00, 2.00
+  Lie RKD (rot, kick, drift)          : max|H-H0| at h=0.02/0.01/0.005 = 7.01e-01 / 3.59e-01 / 1.82e-01; observed order 0.96, 0.98
+runtime 132.7 s

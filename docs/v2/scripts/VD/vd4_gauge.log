@@ -1,0 +1,45 @@
+=== (a) B_d^+ x B_d^+ invariance ===
+ d=3: max |f(PUQ^T) - f(U)| = 6.7e-16
+ d=4: max |f(PUQ^T) - f(U)| = 4.4e-16
+ d=6: max |f(PUQ^T) - f(U)| = 1.3e-15
+ d=8: max |f(PUQ^T) - f(U)| = 8.9e-16
+
+=== (b) continuous stabiliser dimension ===
+ d=2: dim so(d)^2 = 2, null-space dim = 1, smallest singular values = [7.954878 0.      ]
+      null vector: X = Y ? True
+ d=3: dim so(d)^2 = 6, null-space dim = 0, smallest singular values = [4.974074 4.319679 3.466252]
+ d=4: dim so(d)^2 = 12, null-space dim = 0, smallest singular values = [3.449888 2.86977  2.506369]
+ d=5: dim so(d)^2 = 20, null-space dim = 0, smallest singular values = [3.288203 2.962862 2.550508]
+ d=6: dim so(d)^2 = 30, null-space dim = 0, smallest singular values = [2.756034 2.638812 2.429828]
+ d=8: dim so(d)^2 = 56, null-space dim = 0, smallest singular values = [2.507584 2.373252 2.294968]
+
+=== (c) discrete candidates beyond B_d^+ (conjugation h U h^T) ===
+ Hadamard/2 (d=4): det = +1; max |f(hUh^T) - f(U)| over 500 Haar U = 2.122; maps 50 random B^+ to B^+: False
+ W(F4)-type left quaternion (d=4): det = +1; max |f(hUh^T) - f(U)| over 500 Haar U = 2.204; maps 50 random B^+ to B^+: False
+ Hadamard/sqrt8 (d=8): det = +1; max |f(hUh^T) - f(U)| over 500 Haar U = 1.743; maps 50 random B^+ to B^+: False
+ d=3: random search, 14/30 runs reach objective < 1e-12; all of them monomial (in B_d^+): True; min objective among non-monomial runs = 4.632e+00
+ d=4: random search, 9/30 runs reach objective < 1e-12; all of them monomial (in B_d^+): True; min objective among non-monomial runs = 1.848e+00
+ d=5: random search, 9/30 runs reach objective < 1e-12; all of them monomial (in B_d^+): True; min objective among non-monomial runs = 1.346e+00
+
+=== (d) 45-degree coordinate-plane rotation ===
+ d=3: S4 = f(I) = 3 -> f(R45) = 2.000000; E_disc/mu = (d - f)/4 = 0.250000
+ d=4: S4 = f(I) = 4 -> f(R45) = 3.000000; E_disc/mu = (d - f)/4 = 0.250000
+ d=6: S4 = f(I) = 6 -> f(R45) = 5.000000; E_disc/mu = (d - f)/4 = 0.250000
+ d=8: S4 = f(I) = 8 -> f(R45) = 7.000000; E_disc/mu = (d - f)/4 = 0.250000
+ d=16: S4 = f(I) = 16 -> f(R45) = 15.000000; E_disc/mu = (d - f)/4 = 0.250000
+
+=== (e) Option B: U~ = F_i^T U F_j invariant under F_i -> g_i F_i, U -> g_i U g_j^T ===
+ max deviation = 1.2e-15
+
+=== (f) covariance of the on-site gyroscopic term: skew matrices commuting with all of SO(d) ===
+ d=2: dim{Omega skew : g Omega g^T = Omega for all g} = 1  (absolute tol 1e-9)
+ d=3: dim{Omega skew : g Omega g^T = Omega for all g} = 0  (absolute tol 1e-9)
+ d=4: dim{Omega skew : g Omega g^T = Omega for all g} = 0  (absolute tol 1e-9)
+ d=6: dim{Omega skew : g Omega g^T = Omega for all g} = 0  (absolute tol 1e-9)
+ d=8: dim{Omega skew : g Omega g^T = Omega for all g} = 0  (absolute tol 1e-9)
+
+=== (g) dissipation identity on a toy: triangle, d=3, E with non-gauge-invariant E_disc ===
+ skew G (as stated)    : L(0)=15.6351 L(T)=2.1185  max dL/dt = -0.2582  max|dL/dt - predicted| = 4.06e-06  (prediction = -sum_i Gamma_i|v_i|^2 - eta_U|grad_U E|^2)
+ symmetric kappa       : L(0)=15.6351 L(T)=160.3496  max dL/dt = +109.3407  max|dL/dt - predicted| = 1.96e+02  (prediction = -sum_i Gamma_i|v_i|^2 - eta_U|grad_U E|^2)
+ indefinite Gamma      : L(0)=15.6351 L(T)=143.0070  max dL/dt = +109.5709  max|dL/dt - predicted| = 4.57e-04  (prediction = -sum_i Gamma_i|v_i|^2 - eta_U|grad_U E|^2)
+ time-dependent mu     : L(0)=15.6351 L(T)=1.7604  max dL/dt = +0.5782  max|dL/dt - predicted| = 3.46e+00  (prediction = -sum_i Gamma_i|v_i|^2 - eta_U|grad_U E|^2)

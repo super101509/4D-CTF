@@ -1,0 +1,3 @@
+S5 in B6+: distinct-pointer resonance values [-0.166667, 0.0, 0.166667, 0.333333, 0.5]; max = 0.5 -> gap (0.5, 1)
+S5 in B8+ (3x1+ + 1- + 4+): distinct-pointer resonance values [0.125, 0.25, 0.375, 0.5, 0.625]; max = 0.625 -> gap (0.625, 1)
+S7 in B8+: distinct-pointer resonance values [-0.125, 0.0, 0.125, 0.25, 0.375, 0.5, 0.625]; max = 0.625 -> gap (0.625, 1)

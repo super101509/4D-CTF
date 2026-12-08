@@ -1,0 +1,84 @@
+=== Part 1: intermediate steps of Theorem 1.5 (random, 30000 samples, d = 2..14) ===
+  sigma_const      +7.772e-16  (max abs error)
+  sum_sigma2       +9.992e-16  (max abs error)
+  qbb_formula      +2.255e-15  (max abs error)
+  qbb_ge_cosmax    -4.441e-16  (min slack, must be >= 0)
+  alpha_le_phi     -2.612e-14  (min slack, must be >= 0)
+  alpha_le_ssigma  -7.040e-14  (min slack, must be >= 0)
+  T1_step          -3.886e-16  (min slack, must be >= 0)
+  T1_final         -3.608e-16  (min slack, must be >= 0)
+  T2_cs            +1.372e-16  (min slack, must be >= 0)
+  T2_final         +2.676e-16  (min slack, must be >= 0)
+  sin_concave      -1.443e-15  (min slack, must be >= 0)
+  R_minus_g        +1.071e-15  (min slack, must be >= 0)
+  [time 5.1s]
+
+=== Part 1b: adversarial minimisation of the two slacks (L-BFGS, FD gradient), d = 3..7 ===
+  d=3: phi=0.100: T1-slack +2.13e-09, T2-slack +9.38e-06; phi=0.377: T1-slack +9.85e-12, T2-slack +6.70e-03; phi=0.700: T1-slack +0.00e+00, T2-slack +1.22e-01; phi=1.200: T1-slack +0.00e+00, T2-slack +1.02e+00; phi=1.571: T1-slack +3.09e-15, T2-slack +1.70e+00
+  d=4: phi=0.100: T1-slack +1.56e-08, T2-slack +9.38e-06; phi=0.377: T1-slack +7.20e-12, T2-slack +6.70e-03; phi=0.700: T1-slack +3.79e-12, T2-slack +1.22e-01; phi=1.200: T1-slack +1.29e-12, T2-slack +9.16e-01; phi=1.571: T1-slack +3.55e-10, T2-slack +1.58e+00
+  d=5: phi=0.100: T1-slack +1.14e-07, T2-slack +9.38e-06; phi=0.377: T1-slack +2.57e-10, T2-slack +6.70e-03; phi=0.700: T1-slack +2.90e-10, T2-slack +1.22e-01; phi=1.200: T1-slack +1.34e-10, T2-slack +9.16e-01; phi=1.571: T1-slack +1.06e-09, T2-slack +1.57e+00
+  d=6: phi=0.100: T1-slack +4.00e-08, T2-slack +9.48e-06; phi=0.377: T1-slack +1.90e-11, T2-slack +6.70e-03; phi=0.700: T1-slack +1.23e-10, T2-slack +1.22e-01; phi=1.200: T1-slack +3.73e-11, T2-slack +9.16e-01; phi=1.571: T1-slack +5.24e-02, T2-slack +1.57e+00
+  d=7: phi=0.100: T1-slack +1.57e-06, T2-slack +1.03e-05; phi=0.377: T1-slack +4.45e-08, T2-slack +6.70e-03; phi=0.700: T1-slack +4.10e-09, T2-slack +1.22e-01; phi=1.200: T1-slack +6.19e-10, T2-slack +9.16e-01; phi=1.571: T1-slack +1.08e-08, T2-slack +1.48e+00
+  [time 7.4s]
+
+=== Part 2: shape of k(phi) = cos^3 sin - phi sin^2 and the chord bound (Lemma 1.6, Cor. 1.7) ===
+  max k'' on (0, pi/4]          = -1.256637e-04  (< 0)
+  max k on [pi/4, pi/2]         = -1.427131e-01  (< 0)
+  min [k(phi) - (k(phi_opt)/phi_opt) phi] on [0, phi_opt] = 0.000e+00  (>= 0)
+  argmax k = 0.37749377 (phi_opt = 0.37749012); zero crossing near 0.69847029
+  min over eps of (slope*eps - s_-(eps)) = 2.085e-05  (>= 0);  min of (s_-(eps) - eps/sqrt2) = 1.209e-13 (>= 0)
+  Gam(s) <= sqrt2 s on [0, s_opt]: max(Gam - sqrt2 s) = 0.000e+00 (<= 0)
+
+=== Part 3: torque and Hessian budgets of E_s = (kappa/2)||x - U y||^2 (Lemma 1.4) ===
+  max ||grad E_s||_F / (kappa|x||y|/sqrt2)       = 1.000000  (<= 1)
+  max |Hess E_s[UA,UA]| / (kappa|x||y|/2), |A|=1 = 0.999998  (<= 1)
+  equality example (x = U z, y _|_ z): ratio = 1.000000000000
+
+=== Part 4: Hessian lower bound H_lb (Proposition 1.9) ===
+  P1     min slack = +1.261e-06  (>= 0)
+  P1phi  min slack = +1.999e-06  (>= 0)
+  trUA2  min slack = +3.154e-07  (>= 0)
+  U3     min slack = +4.548e-17  (>= 0)
+  H      min slack = +1.121e-10  (>= 0)
+  adversarial minimisation of lambda_min(Hess E_disc(exp(s Om))) over unit Om (L-BFGS, FD gradient):
+    d      phi  min lambda_min  cos(4phi)  H_lb(phi)
+    3   0.1000        0.921061   0.921061   0.920773
+    3   0.2000        0.696707   0.696707   0.692179
+    3   0.3000        0.362358   0.362358   0.340082
+    3   0.3182        0.293663   0.293663   0.265656
+    3   0.3500        0.169967   0.169967   0.129460
+    4   0.1000        0.921061   0.921061   0.920773
+    4   0.2000        0.696707   0.696707   0.692179
+    4   0.3000        0.362358   0.362358   0.340082
+    4   0.3182        0.293663   0.293663   0.265656
+    4   0.3500        0.169967   0.169967   0.129460
+    5   0.1000        0.921061   0.921061   0.920773
+    5   0.2000        0.696707   0.696707   0.692179
+    5   0.3000        0.362358   0.362358   0.340082
+    5   0.3182        0.293663   0.293663   0.265656
+    5   0.3500        0.169967   0.169967   0.129460
+    6   0.1000        0.921061   0.921061   0.920773
+    6   0.2000        0.696707   0.696707   0.692179
+    6   0.3000        0.362358   0.362358   0.340082
+    6   0.3182        0.293663   0.293663   0.265656
+    6   0.3500        0.169967   0.169967   0.129460
+  [time 13.7s]
+
+=== Part 5: sectional curvature of (SO(d), <X,Y> = tr X^T Y) and ball convexity ===
+  d=3: max sectional curvature found = 0.125000  (text uses ||[X,Y]|| <= 2|X||Y|, i.e. K <= 1; Boettcher-Wenzel gives 1/2)
+  d=4: max sectional curvature found = 0.250000  (text uses ||[X,Y]|| <= 2|X||Y|, i.e. K <= 1; Boettcher-Wenzel gives 1/2)
+  d=5: max sectional curvature found = 0.250000  (text uses ||[X,Y]|| <= 2|X||Y|, i.e. K <= 1; Boettcher-Wenzel gives 1/2)
+  d=6: max sectional curvature found = 0.250000  (text uses ||[X,Y]|| <= 2|X||Y|, i.e. K <= 1; Boettcher-Wenzel gives 1/2)
+  max over 3000 random pairs in balls of radius <= 1 of [d(I, geodesic point) - max endpoint distance] = 1.887e-15 (<= 0)
+
+=== Part 6: spacing of B_d^+ (min d_F between distinct crystal points = pi/sqrt2) ===
+  d=2: min_(P in B_d^+, P != I) d_F(I,P) = 2.221441469079   (pi/sqrt2 = 2.221441469079)
+  d=3: min_(P in B_d^+, P != I) d_F(I,P) = 2.221441469079   (pi/sqrt2 = 2.221441469079)
+  d=4: min_(P in B_d^+, P != I) d_F(I,P) = 2.221441469079   (pi/sqrt2 = 2.221441469079)
+  d=5: min_(P in B_d^+, P != I) d_F(I,P) = 2.221441469079   (pi/sqrt2 = 2.221441469079)
+
+=== Part 7: partial results on the sharp conjecture (Proposition 1.22) ===
+  s^4 coefficient: max |numerical - formula| = 5.23e-07;  max Q4 over 3000 random unit Om = 1.333333 (<= 4/3 = 1.333333)
+  adversarial max Q4 (L-BFGS, d = 3,4,6,8) = 1.333333333333   coordinate plane: 1.333333333333
+  multi-coordinate-plane: min [sum t_k sin(4 phi t_k) - sin(4 phi)] = +0.00e+00 (>= 0); formula vs direct R at d=12: 0.0e+00
+[total time 20.1s]

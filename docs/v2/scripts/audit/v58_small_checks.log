@@ -1,0 +1,30 @@
+1) rho_W implied by quoted per-cycle speedups (ln rho_W / ln rho_bare):
+     84.0x -> rho_W = 0.6245
+     83.6x -> rho_W = 0.6259
+    143.6x -> rho_W = 0.4472
+    143.5x -> rho_W = 0.4475
+    100.2x -> rho_W = 0.5703
+    102.3x -> rho_W = 0.5637
+2) theta_peak = arccos(-1/c_U):
+   c_U=1.01: 171.93 deg
+   c_U=1.1: 155.38 deg
+   c_U=1.5: 131.81 deg
+   c_U=2.0: 120.00 deg
+   c_U=5.0: 101.54 deg
+   brute force c_U=1.1: argmax torque = 155.380 deg
+   brute force c_U=2.0: argmax torque = 120.000 deg
+3) log-sum-exp memory-term bounds: see v58_lse_bound.py (global multistart version)
+4) Higgs barrier with A = alpha I
+   V(0) - V_min = (alpha - lam)**2/(4*lam) ; equals lam/4 only if alpha = 0
+5) Gaussian closed form vs exact conditional for anharmonic coarse energy E(c)=a c^2/2 + l c^4/4, T=1
+   a=1.0, l=0.0: exact <c^2> = 1.00000; Gaussian (Hessian at min) closed form = 1.00000; rel. bias = -0.000%
+   a=1.0, l=0.05: exact <c^2> = 0.88871; Gaussian (Hessian at min) closed form = 1.00000; rel. bias = +12.523%
+   a=1.0, l=0.5: exact <c^2> = 0.57920; Gaussian (Hessian at min) closed form = 1.00000; rel. bias = +72.651%
+   a=0.01, l=0.05: exact <c^2> = 2.96945; Gaussian (Hessian at min) closed form = 100.00000; rel. bias = +3267.632%
+6) Psi_R-saturated quadratic: I(rho) = int_{|x|<rho} exp(-|Psi_R(x)-y|^2/(2T)) dx, d=2, R=1, T=0.1
+   rho=    1: I = 8.6261e-01, I/rho^2 = 8.6261e-01
+   rho=   10: I = 8.6762e+00, I/rho^2 = 8.6762e-02
+   rho=  100: I = 6.6201e+02, I/rho^2 = 6.6201e-02
+   rho= 1000: I = 6.5882e+04, I/rho^2 = 6.5882e-02
+7) S_15 -> SO(16): sigma -> P_sigma (+) sgn(sigma)
+   det +1 and orthogonal for 200 random permutations: True (faithful: P_sigma determines sigma)

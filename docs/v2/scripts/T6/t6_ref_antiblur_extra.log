@@ -1,0 +1,23 @@
+=== 1. adversarial test of the concentration bound (margin = log(bound/exact) must be >= 0)
+  1500 random cases: min log(bound/exact) = 1.2715 at (d, lam, alpha, T, r_b/r*) = (1, 0.0321, -0.0683, 1.47, 0.582), log P = -1.336, log bound = -0.065
+  d= 1: Nelder-Mead (6 restarts) min log(bound/exact) = 1.2446  -> bound/exact >= 3.472
+  d= 2: Nelder-Mead (6 restarts) min log(bound/exact) = 1.3633  -> bound/exact >= 3.909
+  d= 3: Nelder-Mead (6 restarts) min log(bound/exact) = 1.7114  -> bound/exact >= 5.537
+  d= 8: Nelder-Mead (6 restarts) min log(bound/exact) = 1.8398  -> bound/exact >= 6.296
+  d=32: Nelder-Mead (6 restarts) min log(bound/exact) = 1.8738  -> bound/exact >= 6.513
+  d=2, lam=4, alpha=0, r_b=1/2: T=1e-01  exact 3.942e-04  bound 9.972e-03  ratio 25.29
+  d=2, lam=4, alpha=0, r_b=1/2: T=1e-02  exact 1.388e-26  bound 3.256e-24  ratio 234.50
+  d=2, lam=4, alpha=0, r_b=1/2: T=1e-03  exact 6.086e-247  bound 1.416e-243  ratio 2326.45
+
+=== 2. anisotropic A: min V = a/2 - a^2/(4 lam), a = lambda_min(A) < lam ; barrier V(0) - min V = (lam - a)^2/(4 lam)
+  193 random (d, lam, A): max |numerical min - formula| = 8.5e-14
+
+=== 3. trained angular energy: true gradient-flow basins vs nearest-centre sectors
+  local minima at theta = [-1.5701e+00  2.0000e-04  1.5706e+00  3.1413e+00] (centres 0, pi/2, pi, -pi/2), energies [-1.1399 -1.4168 -1.3593 -1.2782]
+  local maxima (basin boundaries) at theta = [-2.2816 -0.9354  0.8163  2.3998] (nearest-centre boundaries at +-pi/4, +-3pi/4)
+  T=0.40: true basins [0.337  0.2816 0.2306 0.1508] | nearest-centre sectors [0.32   0.2809 0.2293 0.1698] | max diff 1.9e-02
+  T=0.20: true basins [0.4023 0.3    0.2    0.0977] | nearest-centre sectors [0.3933 0.3    0.2    0.1067] | max diff 9.0e-03
+  T=0.10: true basins [0.531  0.3012 0.1338 0.0341] | nearest-centre sectors [0.529  0.3014 0.134  0.0356] | max diff 2.0e-03
+  T=0.05: true basins [0.7219 0.2298 0.0454 0.0029] | nearest-centre sectors [0.7219 0.2298 0.0454 0.0029] | max diff 6.4e-05
+  T=0.01: true basins [0.9968 0.0032 0.     0.    ] | nearest-centre sectors [0.9968 0.0032 0.     0.    ] | max diff 4.3e-17
+  T -> 0: weights concentrate on the basin with the lowest minimum energy E_k (here the p = 0.4 well)

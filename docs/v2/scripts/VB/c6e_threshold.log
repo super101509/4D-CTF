@@ -1,0 +1,6 @@
+steps at 39.0, 39.1, 39.15, 39.2, 39.2315 deg: [87, 88, 88, 89, 89]
+88 -> 89 switch at theta0 = 39.15293 deg (Delta4 = 0.958918)
+d= 6: gate boundary Delta4 = 0.960 - 4.90e-05 -> theta0 = 39.2279 deg, steps = 89
+d= 8: gate boundary Delta4 = 0.960 - 5.66e-05 -> theta0 = 39.2274 deg, steps = 89
+d=16: gate boundary Delta4 = 0.960 - 8.00e-05 -> theta0 = 39.2257 deg, steps = 89
+theta0 = 39.15 deg: steps = 88

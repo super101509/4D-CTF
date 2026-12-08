@@ -1,0 +1,54 @@
+=== constants ===
+s_crit = 0.987786785 (phi_crit = 40.019425 deg); s_opt = 0.533851640; eps_prov = 0.489604960
+s_in = 0.968339, s_exit_conv = 0.454379, injectivity radius sqrt2*pi = 4.442883
+
+=== (1) first-variation formula ds/dt = -eta mu R ===
+300 random states (d in 3..12, s in [0.05,1.05]): max rel. |FD ds/dt + eta mu R| = 1.01e-10
+
+=== (3) explicit time bounds, mu = 8, eta = 1 ===
+entry 0.968339 -> exit-guarantee 0.454379    : T_cert = 0.345429  (eta mu T = 2.7634);  coord-plane exact = 0.234826; ratio 1.471
+entry -> forward exit radius 0.493585        : T_cert = 0.331027  (eta mu T = 2.6482);  coord-plane exact = 0.220581; ratio 1.501
+entry -> s_opt                               : T_cert = 0.316451  (eta mu T = 2.5316);  coord-plane exact = 0.206238; ratio 1.534
+0.9 -> 0.454379                              : T_cert = 0.212809  (eta mu T = 1.7025);  coord-plane exact = 0.183750; ratio 1.158
+0.454379 -> 1e-3                             : T_cert = 0.784268  (eta mu T = 6.2741);  coord-plane exact = 0.783950; ratio 1.000
+s_acc=0.69276 -> 0.454379                    : T_cert = 0.088869  (eta mu T = 0.7110);  coord-plane exact = 0.086047; ratio 1.033
+   share of T_cert(entry->0.454379) spent in s > 0.9: 0.384
+   share of T_cert(entry->0.454379) spent in s > 0.95: 0.166
+1-plane exact exit time (Delta4 0.96 -> 0.413): 0.220602  = 88.24 steps of h = 0.0025
+asymptotic: g(s/sqrt2)/s at s = 1e-1,1e-2,1e-3: [0.9867032762490765, 0.9998666703332764, 0.9999986666670334]
+g(s/sqrt2)/s monotone decreasing on (0, s_crit]: True; kappa(s_in) = 0.02928, kappa(0.6928) = 0.43854
+
+=== (2) comparison s(t) <= sigma(t) along exact flows (DOP853, eta = 1, mu = 8) ===
+81 flows (d = 4,6,8,16; Haar / multi-plane / coordinate-plane starts, s0 in [0.5, 0.968]):
+   max_t [s(t) - sigma(t)] = +0.000e+00   (<= 0: comparison holds)
+   coordinate plane from s_in: s(0.2206) = 0.4935 vs sigma = 0.7726; sigma reaches 0.454379 at t = 0.3454
+
+   adversarial: maximise s(t=0.1) over unit directions at s0 = s_in (d = 4, 6), Nelder-Mead
+   d=4: worst s(0.1) = 0.809201; coordinate plane = 0.809201; bound sigma(0.1) = 0.926548
+   d=6: worst s(0.1) = 0.806963; coordinate plane = 0.809201; bound sigma(0.1) = 0.926548
+
+=== (4) loaded flow: s' <= -(eta mu/sqrt2)(Gam(s) - eps) ===
+eps = 0.10: s_-(eps) = 0.071191 (<= 1.090373 eps = 0.109037), s_+(eps) = 0.937805; T(min(s_in,0.98 s_+) -> 1.05 s_-) <= 1.0084
+eps = 0.25: s_-(eps) = 0.185162 (<= 1.090373 eps = 0.272593), s_+(eps) = 0.850051; T(min(s_in,0.98 s_+) -> 1.05 s_-) <= 1.0104
+eps = 0.40: s_-(eps) = 0.328889 (<= 1.090373 eps = 0.436149), s_+(eps) = 0.727740; T(min(s_in,0.98 s_+) -> 1.05 s_-) <= 1.2738
+eps = 0.45: s_-(eps) = 0.399677 (<= 1.090373 eps = 0.490668), s_+(eps) = 0.663270; T(min(s_in,0.98 s_+) -> 1.05 s_-) <= 1.6011
+eps = 0.48: s_-(eps) = 0.468605 (<= 1.090373 eps = 0.523379), s_+(eps) = 0.597964; T(min(s_in,0.98 s_+) -> 1.05 s_-) <= 2.2528
+Gam'' max on [0, s_opt] = -1.5100e-03 (< 0: concave); s_opt/eps_prov = 1.090372
+exit gate reachable under load iff eps < Gam(0.454379) = 0.475424
+24 loaded flows (adversarial outward torque, eps in [0.05,0.45]): max [s(t) - sigma_eps(t)] = +0.000e+00
+
+=== explicit exponential envelope: s(t) <= K(s0) s0 exp(-eta mu t), K = exp(int_0^s0 (1/g - 1/s) ds) ===
+s0 = 0.493585: c(s0) = 0.187669, K(s0) = 1.206435
+s0 = 0.692763: c(s0) = 0.444414, K(s0) = 1.559576
+s0 = 0.968339: c(s0) = 2.161994, K(s0) = 8.688448
+s0 = 0.980000: c(s0) = 2.773765, K(s0) = 16.018830
+
+=== cross-checks with v2.0 constants ===
+s_opt/eps_prov = 1.0903722;  phi_opt = 21.6286 deg;  phi_crit = 40.019425 deg
+eps = 0.0125: s_-(eps) = 0.008840 (eps/sqrt2 = 0.008839), s_+(eps) = 0.981802
+eps = 0.0401: s_-(eps) = 0.028385 (eps/sqrt2 = 0.028355), s_+(eps) = 0.968340
+eps = 0.4296: s_-(eps) = 0.367589 (eps/sqrt2 = 0.303773), s_+(eps) = 0.692824
+Gam(s_in) = 0.040102;  Gam(s_acc = 0.692763) = 0.429647;  Gam(s_exit_conv) = 0.475424
+closed-form g'' vs FD: max abs diff = 8.41e-08; max g'' on (0, pi/4] = -2.263e-05 (< 0: Gam concave on the whole Voronoi radius)
+elementary pi/8 bound of v2.0 Sec. 4.1: Gam(sqrt2*pi/8) = 0.48853449;  max Gam = 0.48960496;  s_crit < pi/(2 sqrt2) = 1.110721
+theta_max at exit: s_out/sqrt2 = 19.9972 deg; s_out without eps4 = 0.493527; v2.0 value 0.493649 <-> Delta4 = 0.413169

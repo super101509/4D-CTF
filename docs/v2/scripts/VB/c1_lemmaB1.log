@@ -1,0 +1,54 @@
+=== (i) Gram identity, symbolic (generic 4x4 and 5x5 skew) ===
+n=4: T2^T T2 - I - A^4/4 == 0 symbolically: True
+n=5: T2^T T2 - I - A^4/4 == 0 symbolically: True
+=== (i) numeric: identity residual, PSD, det formula, det>=1 ===
+max rel. identity residual 4.39e-16; max rel |det T2 - prod_j(1+t_j^4/4)| 1.12e-13; min det T2 1.000000; min eig(A^4)/||A||_2^4 -4.55e-16
+=== (ii) delta bounds: ratios delta/(||A||_F^4 c) (must be <= 1) ===
+random max: delta_2/(||A||^4/16)=1.000000, delta_perp/(||A||^4/(8sqrt2))=1.000000, [alt: delta_perp/(||A||^4/16)=1.414214, delta_2/(||A||^4/(8sqrt2))=0.707107]
+adversarial max: 1.000000000, 1.000000000, [alt 1.414214, 0.707107]
+single plane (equality case): ['1.000000000000', '1.000000000000', '1.414213562373', '0.707106781187']
+=== (iii) cubic polar-angle distortion ===
+single-plane ratio |psi(t)-t|/(t^3/6) (60-digit mpmath), t in [1e-8,100]: max 1.0 at t=1.0e-08; all < 1: True; ratio at t=1e-8,1e-3,0.1,0.5,1,2,5: ['1.0', '0.9999997', '0.9969893276', '0.9190134838', '0.6428923068', '0.02583295185', '0.108889665']
+series check (psi-t - t^3/6 + t^5/20)/t^7 at t=1e-3: -0.017857136
+max |psi' - (1+t^2/2)/(1+t^4/4)| = 2.77e-10
+Delta2 eigen-construction vs logm(polar(T2)): max diff 3.66e-15
+random multi-plane (||A||_F >= ~0.03) max ratio ||Delta2-A||/(||A||^3/12) = 1.000000
+adversarial (mpmath, angles, k<=8 planes) sup ratio found = 1.0 at angles [0.] (sup=1 only as ||A||->0 in one plane)
+=== (iv) eps4 transport bound readings ===
+  M=maxabs          eta=exact           : max ratio LHS/RHS = 1.000000000 VIOLATED
+  M=maxabs          eta=delta/2         : max ratio LHS/RHS = 1.005025126 VIOLATED
+  M=maxabs          eta=1-sqrt(1-delta) : max ratio LHS/RHS = 0.999999634 
+  M=maxabs          eta=delta           : max ratio LHS/RHS = 0.502512563 
+  M=spec            eta=exact           : max ratio LHS/RHS = 1.000000000 VIOLATED
+  M=spec            eta=delta/2         : max ratio LHS/RHS = 1.005025126 VIOLATED
+  M=spec            eta=1-sqrt(1-delta) : max ratio LHS/RHS = 0.999999634 
+  M=spec            eta=delta           : max ratio LHS/RHS = 0.502512563 
+  M=max(maxabs,1)   eta=exact           : max ratio LHS/RHS = 1.000000000 VIOLATED
+  M=max(maxabs,1)   eta=delta/2         : max ratio LHS/RHS = 0.999999500 
+  M=max(maxabs,1)   eta=1-sqrt(1-delta) : max ratio LHS/RHS = 0.999998634 
+  M=max(maxabs,1)   eta=delta           : max ratio LHS/RHS = 0.499999750 
+  M=sqrt(1+delta)   eta=exact           : max ratio LHS/RHS = 0.999998902 
+  M=sqrt(1+delta)   eta=delta/2         : max ratio LHS/RHS = 0.999998402 
+  M=sqrt(1+delta)   eta=1-sqrt(1-delta) : max ratio LHS/RHS = 0.999997536 
+  M=sqrt(1+delta)   eta=delta           : max ratio LHS/RHS = 0.499999201 
+  adversarial (d=3,4, ||K||=1e-05) M=maxabs, eta=exact: max ratio 1.000000000 VIOLATED
+  adversarial (d=3,4, ||K||=1e-05) M=maxabs, eta=delta/2: max ratio 0.999997113 
+  adversarial (d=3,4, ||K||=1e-05) M=maxabs, eta=1-sqrt(1-delta): max ratio 0.999992113 
+  adversarial (d=3,4, ||K||=1e-05) M=spec, eta=1-sqrt(1-delta): max ratio 0.999997887 
+  adversarial (d=3,4, ||K||=1e-05) M=sqrt(1+delta), eta=delta/2: max ratio 0.999990774 
+  adversarial (d=3,4, ||K||=0.01) M=maxabs, eta=exact: max ratio 0.999999999 
+  adversarial (d=3,4, ||K||=0.01) M=maxabs, eta=delta/2: max ratio 1.002864294 VIOLATED
+  adversarial (d=3,4, ||K||=0.01) M=maxabs, eta=1-sqrt(1-delta): max ratio 0.997850606 
+  adversarial (d=3,4, ||K||=0.01) M=spec, eta=1-sqrt(1-delta): max ratio 0.997869859 
+  adversarial (d=3,4, ||K||=0.01) M=sqrt(1+delta), eta=delta/2: max ratio 0.990859458 
+=== eps4 values implied by s_exit = sqrt((0.413-eps4)/2) = 0.454379 ===
+  d= 6 eta=delta/2         : eps4=4.899016e-05, s_exit=0.4543958
+  d= 6 eta=1-sqrt(1-delta) : eps4=4.899028e-05, s_exit=0.4543958
+  d= 6 eta=delta           : eps4=9.798032e-05, s_exit=0.4543688
+  d= 8 eta=delta/2         : eps4=5.656897e-05, s_exit=0.4543916
+  d= 8 eta=1-sqrt(1-delta) : eps4=5.656911e-05, s_exit=0.4543916
+  d= 8 eta=delta           : eps4=1.131379e-04, s_exit=0.4543605
+  d=16 eta=delta/2         : eps4=8.000060e-05, s_exit=0.4543787
+  d=16 eta=1-sqrt(1-delta) : eps4=8.000080e-05, s_exit=0.4543787
+  d=16 eta=delta           : eps4=1.600012e-04, s_exit=0.4543347
+  eps4=0: s_exit=0.4544227; implied eps4 from 0.454379: 7.9449e-05 (rounding window [7.854e-05, 8.036e-05])

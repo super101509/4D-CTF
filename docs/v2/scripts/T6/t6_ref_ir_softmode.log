@@ -1,0 +1,22 @@
+xi = 15: reference xi^4/N = 49.4
+  block    N_c=  1: softest Ritz mode h = 4.4444e-03, sum p^4 = 9.7656e-04, g/(lam T) = 49.4 ; max over Ritz modes 49.4 ; xi^4/N_b = 49.4
+  block    N_c=  4: softest Ritz mode h = 4.4444e-03, sum p^4 = 9.7656e-04, g/(lam T) = 49.4 ; max over Ritz modes 49.4 ; xi^4/N_b = 197.8
+  block    N_c= 16: softest Ritz mode h = 4.4444e-03, sum p^4 = 9.7656e-04, g/(lam T) = 49.4 ; max over Ritz modes 49.4 ; xi^4/N_b = 791.0
+  block    N_c= 64: softest Ritz mode h = 4.4444e-03, sum p^4 = 9.7656e-04, g/(lam T) = 49.4 ; max over Ritz modes 49.4 ; xi^4/N_b = 3164.1
+  block    N_c=256: softest Ritz mode h = 4.4444e-03, sum p^4 = 9.7656e-04, g/(lam T) = 49.4 ; max over Ritz modes 49.4 ; xi^4/N_b = 12656.2
+  spectral N_c=  1: softest Ritz mode h = 4.4444e-03, sum p^4 = 9.7656e-04, g/(lam T) = 49.4 ; max over Ritz modes 49.4 ; xi^4/N_b = 49.4
+  spectral N_c=  4: softest Ritz mode h = 4.4444e-03, sum p^4 = 9.7656e-04, g/(lam T) = 49.4 ; max over Ritz modes 49.4 ; xi^4/N_b = 197.8
+  spectral N_c= 16: softest Ritz mode h = 4.4444e-03, sum p^4 = 9.7656e-04, g/(lam T) = 49.4 ; max over Ritz modes 49.4 ; xi^4/N_b = 791.0
+  spectral N_c= 64: softest Ritz mode h = 4.4444e-03, sum p^4 = 9.7656e-04, g/(lam T) = 49.4 ; max over Ritz modes 49.4 ; xi^4/N_b = 3164.1
+  spectral N_c=256: softest Ritz mode h = 4.4444e-03, sum p^4 = 9.7656e-04, g/(lam T) = 49.4 ; max over Ritz modes 49.4 ; xi^4/N_b = 12656.2
+xi = 50: reference xi^4/N = 6103.5
+  block    N_c=  1: softest Ritz mode h = 4.0000e-04, sum p^4 = 9.7656e-04, g/(lam T) = 6103.5 ; max over Ritz modes 6103.5 ; xi^4/N_b = 6103.5
+  block    N_c=  4: softest Ritz mode h = 4.0000e-04, sum p^4 = 9.7656e-04, g/(lam T) = 6103.5 ; max over Ritz modes 6103.5 ; xi^4/N_b = 24414.1
+  block    N_c= 16: softest Ritz mode h = 4.0000e-04, sum p^4 = 9.7656e-04, g/(lam T) = 6103.5 ; max over Ritz modes 6103.5 ; xi^4/N_b = 97656.2
+  block    N_c= 64: softest Ritz mode h = 4.0000e-04, sum p^4 = 9.7656e-04, g/(lam T) = 6103.5 ; max over Ritz modes 6103.5 ; xi^4/N_b = 390625.0
+  block    N_c=256: softest Ritz mode h = 4.0000e-04, sum p^4 = 9.7656e-04, g/(lam T) = 6103.5 ; max over Ritz modes 6103.5 ; xi^4/N_b = 1562500.0
+  spectral N_c=  1: softest Ritz mode h = 4.0000e-04, sum p^4 = 9.7656e-04, g/(lam T) = 6103.5 ; max over Ritz modes 6103.5 ; xi^4/N_b = 6103.5
+  spectral N_c=  4: softest Ritz mode h = 4.0000e-04, sum p^4 = 9.7656e-04, g/(lam T) = 6103.5 ; max over Ritz modes 6103.5 ; xi^4/N_b = 24414.1
+  spectral N_c= 16: softest Ritz mode h = 4.0000e-04, sum p^4 = 9.7656e-04, g/(lam T) = 6103.5 ; max over Ritz modes 6103.5 ; xi^4/N_b = 97656.2
+  spectral N_c= 64: softest Ritz mode h = 4.0000e-04, sum p^4 = 9.7656e-04, g/(lam T) = 6103.5 ; max over Ritz modes 6103.5 ; xi^4/N_b = 390625.0
+  spectral N_c=256: softest Ritz mode h = 4.0000e-04, sum p^4 = 9.7656e-04, g/(lam T) = 6103.5 ; max over Ritz modes 6103.5 ; xi^4/N_b = 1562500.0

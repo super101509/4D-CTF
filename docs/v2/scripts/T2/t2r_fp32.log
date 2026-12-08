@@ -1,0 +1,31 @@
+gate threshold 0.960 - eps4(16, 1e-5) = 0.95992000; initial Gram defect 9.5e-6 (then FP32 rounding)
+d= 8 isotropic coordinate plane     v2.0   : Delta4(X0)=0.9599182 dperp(X0)=9.467e-06 exit FP64 89 / FP32 89 / FP32-test 89; final dperp_F(FP32) = 6.24e-08; beta_hat = 1.80e-07; decode ok: True
+d= 8 isotropic coordinate plane     3-shell: Delta4(X0)=0.9599182 dperp(X0)=9.467e-06 exit FP64 21 / FP32 21 / FP32-test 21; final dperp_F(FP32) = 5.71e-08; beta_hat = 1.73e-07; decode ok: True
+d= 8 isotropic 3-plane equiangular  v2.0   : Delta4(X0)=0.9599183 dperp(X0)=9.435e-06 exit FP64 27 / FP32 27 / FP32-test 27; final dperp_F(FP32) = 1.34e-07; beta_hat = 3.11e-07; decode ok: True
+d= 8 isotropic 3-plane equiangular  3-shell: Delta4(X0)=0.9599183 dperp(X0)=9.435e-06 exit FP64 10 / FP32 10 / FP32-test 10; final dperp_F(FP32) = 2.53e-07; beta_hat = 2.62e-07; decode ok: True
+d= 8 random    coordinate plane     v2.0   : Delta4(X0)=0.9599182 dperp(X0)=9.513e-06 exit FP64 89 / FP32 89 / FP32-test 89; final dperp_F(FP32) = 1.77e-07; beta_hat = 2.65e-07; decode ok: True
+d= 8 random    coordinate plane     3-shell: Delta4(X0)=0.9599182 dperp(X0)=9.513e-06 exit FP64 21 / FP32 21 / FP32-test 21; final dperp_F(FP32) = 1.78e-07; beta_hat = 2.51e-07; decode ok: True
+d= 8 random    3-plane equiangular  v2.0   : Delta4(X0)=0.9599179 dperp(X0)=9.491e-06 exit FP64 27 / FP32 27 / FP32-test 27; final dperp_F(FP32) = 6.73e-08; beta_hat = 3.28e-07; decode ok: True
+d= 8 random    3-plane equiangular  3-shell: Delta4(X0)=0.9599179 dperp(X0)=9.491e-06 exit FP64 10 / FP32 10 / FP32-test 10; final dperp_F(FP32) = 9.43e-08; beta_hat = 3.11e-07; decode ok: True
+d=16 isotropic coordinate plane     v2.0   : Delta4(X0)=0.9599177 dperp(X0)=9.547e-06 exit FP64 89 / FP32 89 / FP32-test 89; final dperp_F(FP32) = 8.76e-08; beta_hat = 2.06e-07; decode ok: True
+d=16 isotropic coordinate plane     3-shell: Delta4(X0)=0.9599177 dperp(X0)=9.547e-06 exit FP64 21 / FP32 21 / FP32-test 21; final dperp_F(FP32) = 8.55e-08; beta_hat = 1.52e-07; decode ok: True
+d=16 isotropic 3-plane equiangular  v2.0   : Delta4(X0)=0.9599176 dperp(X0)=9.558e-06 exit FP64 27 / FP32 27 / FP32-test 27; final dperp_F(FP32) = 7.38e-08; beta_hat = 2.39e-07; decode ok: True
+d=16 isotropic 3-plane equiangular  3-shell: Delta4(X0)=0.9599176 dperp(X0)=9.558e-06 exit FP64 10 / FP32 10 / FP32-test 10; final dperp_F(FP32) = 1.55e-07; beta_hat = 2.57e-07; decode ok: True
+d=16 random    coordinate plane     v2.0   : Delta4(X0)=0.9599179 dperp(X0)=9.495e-06 exit FP64 89 / FP32 89 / FP32-test 89; final dperp_F(FP32) = 1.91e-07; beta_hat = 2.71e-07; decode ok: True
+d=16 random    coordinate plane     3-shell: Delta4(X0)=0.9599179 dperp(X0)=9.495e-06 exit FP64 21 / FP32 21 / FP32-test 21; final dperp_F(FP32) = 1.72e-07; beta_hat = 2.52e-07; decode ok: True
+d=16 random    3-plane equiangular  v2.0   : Delta4(X0)=0.9599178 dperp(X0)=9.456e-06 exit FP64 27 / FP32 27 / FP32-test 27; final dperp_F(FP32) = 1.46e-07; beta_hat = 3.11e-07; decode ok: True
+d=16 random    3-plane equiangular  3-shell: Delta4(X0)=0.9599178 dperp(X0)=9.456e-06 exit FP64 10 / FP32 10 / FP32-test 10; final dperp_F(FP32) = 1.37e-07; beta_hat = 2.55e-07; decode ok: True
+
+summary over all admissible boundary states (9 directions x 2 off-manifold types per d):
+d= 8 v2.0   : 18 states; worst exit FP64 89, FP32 89, FP32-test 89; exit-step mismatches 0; final dperp_F(FP32) in [2.52e-08, 2.51e-07]; max per-step beta_hat = 3.93e-07; all decoded correctly: True
+d= 8 3-shell: 18 states; worst exit FP64 21, FP32 21, FP32-test 21; exit-step mismatches 0; final dperp_F(FP32) in [2.68e-08, 2.65e-07]; max per-step beta_hat = 3.77e-07; all decoded correctly: True
+d=16 v2.0   : 18 states; worst exit FP64 89, FP32 89, FP32-test 89; exit-step mismatches 0; final dperp_F(FP32) in [7.38e-08, 3.45e-07]; max per-step beta_hat = 5.48e-07; all decoded correctly: True
+d=16 3-shell: 18 states; worst exit FP64 21, FP32 21, FP32-test 21; exit-step mismatches 0; final dperp_F(FP32) in [7.83e-08, 4.70e-07]; max per-step beta_hat = 5.39e-07; all decoded correctly: True
+
+storage floor of ||X^T X - I||_F for exactly orthogonal states rounded to a storage format (40 Haar-random directions per radius; delta_inv = 1e-5; unit roundoff u: FP32 2^-24, FP16 2^-11, BF16 2^-8):
+d= 8 gate boundary s=0.968 : FP32 dperp in [8.21e-08, 1.34e-07]; FP16 dperp in [4.83e-04, 1.12e-03]; BF16 dperp in [3.96e-03, 8.89e-03];  states passing dperp <= 1e-5: FP32 all, FP16 none, BF16 none
+d= 8 exit radius s=0.4936  : FP32 dperp in [5.21e-08, 1.19e-07]; FP16 dperp in [5.50e-04, 1.12e-03]; BF16 dperp in [3.90e-03, 8.65e-03];  states passing dperp <= 1e-5: FP32 all, FP16 none, BF16 none
+d= 8 near crystal s=0.05   : FP32 dperp in [5.41e-08, 1.38e-07]; FP16 dperp in [7.36e-04, 9.77e-04]; BF16 dperp in [9.11e-04, 1.09e-03];  states passing dperp <= 1e-5: FP32 all, FP16 none, BF16 none
+d=16 gate boundary s=0.968 : FP32 dperp in [1.00e-07, 1.62e-07]; FP16 dperp in [8.28e-04, 1.44e-03]; BF16 dperp in [6.85e-03, 1.09e-02];  states passing dperp <= 1e-5: FP32 all, FP16 none, BF16 none
+d=16 exit radius s=0.4936  : FP32 dperp in [8.05e-08, 1.64e-07]; FP16 dperp in [8.45e-04, 1.40e-03]; BF16 dperp in [7.02e-03, 1.16e-02];  states passing dperp <= 1e-5: FP32 all, FP16 none, BF16 none
+d=16 near crystal s=0.05   : FP32 dperp in [1.12e-07, 1.74e-07]; FP16 dperp in [6.37e-04, 6.94e-04]; BF16 dperp in [6.49e-04, 7.14e-04];  states passing dperp <= 1e-5: FP32 all, FP16 none, BF16 none

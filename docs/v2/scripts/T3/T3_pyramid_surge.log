@@ -1,0 +1,75 @@
+eps_max = c^2 w0 R0^2/mu = 0.0125, s_-(eps_max) = 0.0088397557, eps_prov = 0.48960496
+   class h0      : eps ceiling 0.012500, s_-(eps) = 0.00883976
+   class h1      : eps ceiling 0.012500, s_-(eps) = 0.00883976
+   class v0_01   : eps ceiling 0.012500, s_-(eps) = 0.00883976
+   class v0_12   : eps ceiling 0.012500, s_-(eps) = 0.00883976
+   class v1      : eps ceiling 0.021875, s_-(eps) = 0.01547290
+   class h1slot1 : eps ceiling 0.050000, s_-(eps) = 0.03541454
+
+Variant A, seed 1: links whose nearest crystal point changed: 0/72; distances old->new crystal point: []
+   h0      : max_t torque/ceiling =     0.999852   max_t d_F(U,P_init) = 0.00807069   [s_-(class eps) = 0.00883976]
+   h1      : max_t torque/ceiling =     0.999968   max_t d_F(U,P_init) = 0.00830482   [s_-(class eps) = 0.00883976]
+   v0_01   : max_t torque/ceiling =     0.999594   max_t d_F(U,P_init) = 0.00536944   [s_-(class eps) = 0.00883976]
+   v0_12   : max_t torque/ceiling =     0.893962   max_t d_F(U,P_init) = 0.00759698   [s_-(class eps) = 0.00883976]
+   v1      : max_t torque/ceiling =            0   max_t d_F(U,P_init) = 0   [s_-(class eps) = 0.0154729]
+   (t, max|x_dyn|, max|slot-1 value|) before 2nd surge / before forcing / end: [(3.4, 50.66, 0.479), (5.4, 47.69, 0.546), (8.0, 37.421, 0.667)]
+
+Variant A, seed 2: links whose nearest crystal point changed: 0/72; distances old->new crystal point: []
+   h0      : max_t torque/ceiling =     0.999881   max_t d_F(U,P_init) = 0.00812691   [s_-(class eps) = 0.00883976]
+   h1      : max_t torque/ceiling =     0.999951   max_t d_F(U,P_init) = 0.00852335   [s_-(class eps) = 0.00883976]
+   v0_01   : max_t torque/ceiling =     0.999562   max_t d_F(U,P_init) = 0.00533507   [s_-(class eps) = 0.00883976]
+   v0_12   : max_t torque/ceiling =      0.89363   max_t d_F(U,P_init) = 0.00711411   [s_-(class eps) = 0.00883976]
+   v1      : max_t torque/ceiling =            0   max_t d_F(U,P_init) = 0   [s_-(class eps) = 0.0154729]
+   (t, max|x_dyn|, max|slot-1 value|) before 2nd surge / before forcing / end: [(3.4, 17.629, 0.439), (5.4, 51.726, 0.707), (8.0, 44.638, 0.43)]
+
+Variant B, seed 1: links whose nearest crystal point changed: 44/72; distances old->new crystal point: [np.float64(2.2214), np.float64(2.9619), np.float64(3.1416), np.float64(3.5124), np.float64(4.4429), np.float64(4.6832), np.float64(4.9673)]
+   h0      : max_t torque/ceiling =      7519.82   max_t d_F(U,P_init) = 5.3995   [s_-(class eps) = 0.00883976]
+   h1      : max_t torque/ceiling =      27966.7   max_t d_F(U,P_init) = 4.91866   [s_-(class eps) = 0.00883976]
+   v0_01   : max_t torque/ceiling =      3665.07   max_t d_F(U,P_init) = 5.08127   [s_-(class eps) = 0.00883976]
+   v0_12   : max_t torque/ceiling =       312.84   max_t d_F(U,P_init) = 0.776739   [s_-(class eps) = 0.00883976]
+   v1      : max_t torque/ceiling =            0   max_t d_F(U,P_init) = 0   [s_-(class eps) = 0.0154729]
+   (t, max|x_dyn|, max|slot-1 value|) before 2nd surge / before forcing / end: [(3.4, 41.376, 9.759), (5.4, 46.262, 16.764), (8.0, 36.546, 18.94)]
+
+Variant B, seed 2: links whose nearest crystal point changed: 44/72; distances old->new crystal point: [np.float64(2.2214), np.float64(2.9619), np.float64(3.1416), np.float64(3.5124), np.float64(4.4429), np.float64(4.6832), np.float64(4.9673)]
+   h0      : max_t torque/ceiling =       7481.2   max_t d_F(U,P_init) = 5.53482   [s_-(class eps) = 0.00883976]
+   h1      : max_t torque/ceiling =      21905.6   max_t d_F(U,P_init) = 4.70959   [s_-(class eps) = 0.00883976]
+   v0_01   : max_t torque/ceiling =      3094.72   max_t d_F(U,P_init) = 5.04368   [s_-(class eps) = 0.00883976]
+   v0_12   : max_t torque/ceiling =       263.74   max_t d_F(U,P_init) = 0.685314   [s_-(class eps) = 0.00883976]
+   v1      : max_t torque/ceiling =            0   max_t d_F(U,P_init) = 0   [s_-(class eps) = 0.0154729]
+   (t, max|x_dyn|, max|slot-1 value|) before 2nd surge / before forcing / end: [(3.4, 37.826, 13.572), (5.4, 50.216, 15.155), (8.0, 36.306, 17.735)]
+
+Variant C, seed 1: links whose nearest crystal point changed: 9/72; distances old->new crystal point: [np.float64(2.2214), np.float64(2.9619)]
+   h0      : max_t torque/ceiling =     0.999942   max_t d_F(U,P_init) = 0.00765   [s_-(class eps) = 0.00883976]
+   h1      : max_t torque/ceiling =     0.999969   max_t d_F(U,P_init) = 0.00830164   [s_-(class eps) = 0.00883976]
+   v0_01   : max_t torque/ceiling =     0.999679   max_t d_F(U,P_init) = 0.00574221   [s_-(class eps) = 0.00883976]
+   v0_12   : max_t torque/ceiling =     0.893963   max_t d_F(U,P_init) = 0.00759594   [s_-(class eps) = 0.00883976]
+   v1      : max_t torque/ceiling =      150.913   max_t d_F(U,P_init) = 2.33606   [s_-(class eps) = 0.0154729]
+   h1slot1 : max_t torque/ceiling =      38896.9   max_t d_F(U,P_init) = 3.17926   [s_-(class eps) = 0.0354145]
+   (t, max|x_dyn|, max|slot-1 value|) before 2nd surge / before forcing / end: [(3.4, 50.407, 213.917), (5.4, 75.396, 83.352), (8.0, 40.134, 22.224)]
+
+Variant C, seed 2: links whose nearest crystal point changed: 10/72; distances old->new crystal point: [np.float64(2.2214), np.float64(2.9619), np.float64(3.1416), np.float64(4.4429)]
+   h0      : max_t torque/ceiling =     0.999938   max_t d_F(U,P_init) = 0.00740589   [s_-(class eps) = 0.00883976]
+   h1      : max_t torque/ceiling =     0.999953   max_t d_F(U,P_init) = 0.00842977   [s_-(class eps) = 0.00883976]
+   v0_01   : max_t torque/ceiling =     0.999724   max_t d_F(U,P_init) = 0.00568434   [s_-(class eps) = 0.00883976]
+   v0_12   : max_t torque/ceiling =     0.893628   max_t d_F(U,P_init) = 0.00711395   [s_-(class eps) = 0.00883976]
+   v1      : max_t torque/ceiling =      268.095   max_t d_F(U,P_init) = 3.03235   [s_-(class eps) = 0.0154729]
+   h1slot1 : max_t torque/ceiling =      61259.6   max_t d_F(U,P_init) = 4.53653   [s_-(class eps) = 0.0354145]
+   (t, max|x_dyn|, max|slot-1 value|) before 2nd surge / before forcing / end: [(3.4, 19.027, 297.489), (5.4, 99.031, 133.693), (8.0, 49.021, 30.573)]
+
+Variant D, seed 1: links whose nearest crystal point changed: 0/72; distances old->new crystal point: []
+   h0      : max_t torque/ceiling =     0.999827   max_t d_F(U,P_init) = 0.00774758   [s_-(class eps) = 0.00883976]
+   h1      : max_t torque/ceiling =     0.999968   max_t d_F(U,P_init) = 0.00830079   [s_-(class eps) = 0.00883976]
+   v0_01   : max_t torque/ceiling =     0.999711   max_t d_F(U,P_init) = 0.00512258   [s_-(class eps) = 0.00883976]
+   v0_12   : max_t torque/ceiling =     0.893963   max_t d_F(U,P_init) = 0.00759614   [s_-(class eps) = 0.00883976]
+   v1      : max_t torque/ceiling =      1.61688   max_t d_F(U,P_init) = 0.00755568   [s_-(class eps) = 0.0154729]
+   h1slot1 : max_t torque/ceiling =     0.999974   max_t d_F(U,P_init) = 0.0353156   [s_-(class eps) = 0.0354145]
+   (t, max|x_dyn|, max|slot-1 value|) before 2nd surge / before forcing / end: [(3.4, 50.397, 1.0), (5.4, 51.204, 1.0), (8.0, 40.386, 1.0)]
+
+Variant D, seed 2: links whose nearest crystal point changed: 0/72; distances old->new crystal point: []
+   h0      : max_t torque/ceiling =     0.999773   max_t d_F(U,P_init) = 0.00817579   [s_-(class eps) = 0.00883976]
+   h1      : max_t torque/ceiling =     0.999953   max_t d_F(U,P_init) = 0.008429   [s_-(class eps) = 0.00883976]
+   v0_01   : max_t torque/ceiling =     0.999469   max_t d_F(U,P_init) = 0.00574601   [s_-(class eps) = 0.00883976]
+   v0_12   : max_t torque/ceiling =     0.893627   max_t d_F(U,P_init) = 0.00711408   [s_-(class eps) = 0.00883976]
+   v1      : max_t torque/ceiling =       1.6142   max_t d_F(U,P_init) = 0.00788127   [s_-(class eps) = 0.0154729]
+   h1slot1 : max_t torque/ceiling =     0.999684   max_t d_F(U,P_init) = 0.0353815   [s_-(class eps) = 0.0354145]
+   (t, max|x_dyn|, max|slot-1 value|) before 2nd surge / before forcing / end: [(3.4, 19.154, 1.0), (5.4, 48.252, 1.0), (8.0, 30.726, 1.0)]

@@ -1,0 +1,82 @@
+==============================================================================
+A. typed flat bundles: zero-strain configurations and gauge invariance
+  T1 4x4: flat E_par=5.00e-30 E_perp=1.00e-30 E_YM=1.55e-14 (75 comp plaquettes) | random links: E_par+E_perp=87.864 E_YM=217.783 | gauge-invariance |dE|=2.31e-14
+  T1 8x8: flat E_par=2.35e-29 E_perp=4.40e-30 E_YM=2.98e-14 (423 comp plaquettes) | random links: E_par+E_perp=425.677 E_YM=1273.233 | gauge-invariance |dE|=1.99e-13
+  T2 4x4: flat E_par=4.36e-30 E_perp=1.02e-30 E_YM=2.80e-14 (75 comp plaquettes) | random links: E_par+E_perp=91.059 E_YM=224.555 | gauge-invariance |dE|=7.11e-15
+  T2 8x8: flat E_par=1.52e-29 E_perp=3.01e-30 E_YM=4.88e-15 (423 comp plaquettes) | random links: E_par+E_perp=456.375 E_YM=1239.091 | gauge-invariance |dE|=2.84e-14
+  T3 4x4: flat E_par=3.77e-30 E_perp=8.11e-31 E_YM=8.44e-15 (75 comp plaquettes) | random links: E_par+E_perp=90.750 E_YM=227.212 | gauge-invariance |dE|=8.88e-15
+  T3 8x8: flat E_par=2.09e-29 E_perp=3.76e-30 E_YM=3.60e-14 (423 comp plaquettes) | random links: E_par+E_perp=440.395 E_YM=1299.019 | gauge-invariance |dE|=6.39e-14
+  incomplete blocks (6x6, 5x7), T2:
+    6x6 signs=pm: flat E_par=1.17e-29 E_perp=7.813e-02
+    6x6 signs=zm: flat E_par=1.29e-29 E_perp=2.368e-30
+    5x7 signs=pm: flat E_par=1.27e-29 E_perp=8.750e-02
+    5x7 signs=zm: flat E_par=1.46e-29 E_perp=2.730e-30
+==============================================================================
+B. Higgs rule on the flat configuration (lambda=1, unit base vectors)
+  T1: E_Higgs literal(slot-0 heads)=3.5000  chain-only=2.80e-30
+  T2: E_Higgs literal(slot-0 heads)=1.7500  chain-only=2.84e-30
+  T3: E_Higgs literal(slot-0 heads)=1.7500  chain-only=4.43e-30
+==============================================================================
+C. null space of the linearised strain operator (Psi linearised at 0)
+  T1 4x4 signs=pm: n=168 null dim=10 (expected d0=6); smallest sv: 8.2e-16, 8.6e-01, 8.6e-01
+  T1 8x8 signs=pm: n=720 null dim=24 (expected d0=6); smallest sv: 1.5e-15, 5.8e-01, 5.8e-01
+  T2 4x4 signs=pm: n=164 null dim=6 (expected d0=6); smallest sv: 6.4e-16, 8.6e-01, 8.6e-01
+  T2 8x8 signs=pm: n=692 null dim=6 (expected d0=6); smallest sv: 6.5e-16, 5.8e-01, 5.8e-01
+  T2 6x6 signs=pm: n=440 null dim=2 (expected d0=6); smallest sv: 5.5e-16, 2.7e-02, 2.7e-02
+  T2 6x6 signs=zm: n=440 null dim=6 (expected d0=6); smallest sv: 5.9e-16, 7.2e-01, 7.2e-01
+  T2 12x12 signs=pm: n=1688 null dim=2 (expected d0=6); smallest sv: 5.9e-16, 1.4e-02, 1.4e-02
+  T2 12x12 signs=zm: n=1688 null dim=6 (expected d0=6); smallest sv: 7.2e-16, 4.2e-01, 4.2e-01
+  T3 4x4 signs=pm: n=150 null dim=6 (expected d0=6); smallest sv: 5.5e-16, 8.6e-01, 8.6e-01
+  T3 8x8 signs=pm: n=622 null dim=6 (expected d0=6); smallest sv: 7.0e-16, 5.8e-01, 5.8e-01
+==============================================================================
+D. counts (open boundary).  dims: sig=8, mem=8, comp=8; K0=(1,2,2) -> d0=40
+  typing T1:
+     p      L   state/Nd0  (active)  stor/base (alloc)   cut/(p L d0)  cut/(p L D_dbl)  head-deg  apex width
+     2      4   1.7500   (1.7000)   3.1333 (3.2667)    1.7000         1.7000        10     160   cut=544
+     4     16   1.9375   (1.8500)   3.4000 (3.5867)    1.2500         1.2500        10     640   cut=3200
+     6     64   1.9844   (1.8875)   3.5270 (3.7238)    1.1000         1.1000        10     2560   cut=16896
+     8    256   1.9961   (1.8969)   3.5757 (3.7749)    1.0250         1.0250        10     10240   cut=83968
+    10   1024   1.9990   (1.8992)   3.5924 (3.7922)    0.9800         0.9800        10     40960   cut=401408
+    12   4096   1.9998   (1.8998)   3.5977 (3.7977)    0.9500         0.9500        10     163840   cut=1867776
+  typing T2:
+     p      L   state/Nd0  (active)  stor/base (alloc)   cut/(p L d0)  cut/(p L D_dbl)  head-deg  apex width
+     2      4   1.7000   (1.7000)   3.1333 (3.1333)    1.7000         2.8333        10     128   cut=544 T2-formula=544
+     4     16   1.8281   (1.8281)   3.3233 (3.3233)    1.1125         1.8542        10     416   cut=2848 T2-formula=2848
+     6     64   1.8572   (1.8572)   3.4137 (3.4137)    0.9354         1.5590        10     1568   cut=14368 T2-formula=14368
+     8    256   1.8643   (1.8643)   3.4489 (3.4489)    0.8504         1.4173        10     6176   cut=69664 T2-formula=69664
+    10   1024   1.8661   (1.8661)   3.4611 (3.4611)    0.8001         1.3335        10     24608   cut=327712 T2-formula=327712
+    12   4096   1.8665   (1.8665)   3.4650 (3.4650)    0.7667         1.2778        10     98336   cut=1507360 T2-formula=1507360
+  typing T3:
+     p      L   state/Nd0  (active)  stor/base (alloc)   cut/(p L d0)  cut/(p L D_dbl)  head-deg  apex width
+     2      4   1.6125   (1.6125)   2.8667 (2.8667)    1.5000         3.7500        10     104   cut=480
+     4     16   1.7070   (1.7070)   2.9767 (2.9767)    0.9125         2.2812        10     296   cut=2336
+     6     64   1.7270   (1.7270)   3.0327 (3.0327)    0.7354         1.8385        10     1064   cut=11296
+     8    256   1.7318   (1.7318)   3.0552 (3.0552)    0.6504         1.6260        10     4136   cut=53280
+    10   1024   1.7329   (1.7329)   3.0630 (3.0630)    0.6001         1.5002        10     16424   cut=245792
+    12   4096   1.7332   (1.7332)   3.0656 (3.0656)    0.5667         1.4167        10     65576   cut=1114144
+  closed form check (T-A uniform doubling, no 5A, open boundary): storage ratio = 4 - p/(L-1)
+    p= 1: enumerated 3.000000  formula 3.000000   state 1.500000 formula 1.500000   mid-plane cut/(L d0)=3.0000 (formula p+2=3)
+    p= 2: enumerated 3.333333  formula 3.333333   state 1.750000 formula 1.750000   mid-plane cut/(L d0)=4.0000 (formula p+2=4)
+    p= 3: enumerated 3.571429  formula 3.571429   state 1.875000 formula 1.875000   mid-plane cut/(L d0)=5.0000 (formula p+2=5)
+    p= 5: enumerated 3.838710  formula 3.838710   state 1.968750 formula 1.968750   mid-plane cut/(L d0)=7.0000 (formula p+2=7)
+    p= 8: enumerated 3.968627  formula 3.968627   state 1.996094 formula 1.996094   mid-plane cut/(L d0)=10.0000 (formula p+2=10)
+    p=10: enumerated 3.990225  formula 3.990225   state 1.999023 formula 1.999023   mid-plane cut/(L d0)=12.0000 (formula p+2=12)
+  non-dyadic bases (T-A uniform doubling, dims 4, K0=(1,0,1)):
+    3x3: V=14 vs 4N/3=12.0 (VIOLATED); state ratio=2.333; storage ratio=4.500
+    5x5: V=39 vs 4N/3=33.3 (VIOLATED); state ratio=2.680; storage ratio=4.950
+    7x7: V=70 vs 4N/3=65.3 (VIOLATED); state ratio=2.143; storage ratio=4.071
+    15x15: V=310 vs 4N/3=300.0 (VIOLATED); state ratio=2.067; storage ratio=3.976
+    257x257: V=88413 vs 4N/3=88065.3 (VIOLATED); state ratio=2.066; storage ratio=4.089
+    1024x1: V=2047 vs 4N/3=1365.3 (VIOLATED); state ratio=11.000; storage ratio=29.029
+    4096x2: V=12287 vs 4N/3=10922.7 (VIOLATED); state ratio=7.000; storage ratio=13.002
+  dyadic V_Omega vs (4N-1)/3: [(2, 5, 5), (4, 21, 21), (8, 85, 85), (16, 341, 341)]
+  max vertex degree: {'8x8': 9, '15x15': 9, '5x3': 8}
+==============================================================================
+E. bisection
+  grid 2x2: min over all subsets of |dA| - min(k, m/k) = 1.000 (>=0 proves the elementary lemma here); |dA| - min(k, 2 sqrt m) = 0.000
+  grid 3x3: min over all subsets of |dA| - min(k, m/k) = 1.667 (>=0 proves the elementary lemma here); |dA| - min(k, 2 sqrt m) = 0.000
+  grid 4x4: min over all subsets of |dA| - min(k, m/k) = 1.750 (>=0 proves the elementary lemma here); |dA| - min(k, 2 sqrt m) = 0.000
+  L=4 (p=2): exact min-bisection over 352716 balanced partitions = 16.0;  proven lower bound (floor(p/2)+1)L/8 = 1.00; true mid-plane cut (p+2)L = 16; v1.1 formula p L = 8
+  L=8 (p=3, V=85): best KL bisection = 40.0; true mid-plane (p+2)L = 40; v1.1 formula p L = 24; proven lower bound = 2.00
+  L=16 (p=4, V=341): best KL bisection = 96.0; true mid-plane (p+2)L = 96; v1.1 formula p L = 64; proven lower bound = 6.00
+  L=32 (p=5, V=1365): best KL bisection = 224.0; true mid-plane (p+2)L = 224; v1.1 formula p L = 160; proven lower bound = 12.00

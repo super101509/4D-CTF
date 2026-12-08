@@ -1,0 +1,28 @@
+=== (a) Gaussian: conditional law of the coarse coordinate, oblique complement, non-orthogonal P
+  |cov_joint - T A^{-1}| = 4.72e-16 ; |mean_joint - formula| = 8.49e-15 ; P^T P off-diagonal/diag = 0.187
+  quadratic f: E f = -11.0346004721, E RB = -11.0346004721 ; Var f = 81.365183, Var RB = 69.546178 (ratio 1.170)
+  RB value with complement W vs W': max difference over 5 draws = 2.66e-14 (depends on range(P) only)
+
+=== (b) quartic 2-site model E = 1/2 phi^T H phi + lam/4 sum phi_i^4, P = (1,1)/sqrt2, f = phi_1^2
+  coarse stiffness h_c = P^T H P = 0.200 ; dimensionless anharmonicity g_c = lam*T/h_c^2
+  lam=0.0    g_c=0.0000 : E_pi f = 2.727273 | exact-cond RB mean 2.727273 (Var ratio 144.00) | Gaussian closed form mean 2.727273, rel. bias +0.0000
+  lam=0.0001 g_c=0.0025 : E_pi f = 2.717064 | exact-cond RB mean 2.717064 (Var ratio 143.63) | Gaussian closed form mean 2.727189, rel. bias +0.0037
+  lam=0.001  g_c=0.0250 : E_pi f = 2.633280 | exact-cond RB mean 2.633280 (Var ratio 140.67) | Gaussian closed form mean 2.726464, rel. bias +0.0354
+  lam=0.01   g_c=0.2500 : E_pi f = 2.153667 | exact-cond RB mean 2.153667 (Var ratio 122.64) | Gaussian closed form mean 2.721019, rel. bias +0.2634
+  lam=0.1    g_c=2.5000 : E_pi f = 1.200655 | exact-cond RB mean 1.200655 (Var ratio  65.13) | Gaussian closed form mean 2.698521, rel. bias +1.2475
+  lam=0.5    g_c=12.5000: E_pi f = 0.666019 | exact-cond RB mean 0.666019 (Var ratio  27.57) | Gaussian closed form mean 2.665420, rel. bias +3.0020
+  lam=2.0    g_c=50.0000: E_pi f = 0.379090 | exact-cond RB mean 0.379090 (Var ratio  13.85) | Gaussian closed form mean 2.625417, rel. bias +5.9256
+  1-D sanity (P = 1, no UV part): Gaussian closed form gives the constant T/h; quartic truth is smaller:
+    h=0.2, lam=0.1: E_pi phi^2 = 1.680723 vs Gaussian T/h = 5.000000
+    h=0.2, lam=1.0: E_pi phi^2 = 0.624640 vs Gaussian T/h = 5.000000
+
+=== (c) unbiased general estimators under the quartic measure (lam = 0.5)
+  truth E_pi f = 0.66602 (Var f = 0.6283)
+  plain f            : mean 0.66512 +- 0.00563
+  inner MALA (K=20)  : mean 0.66392 +- 0.00281 ; Var ratio f/inner = 4.02
+  Stein CV (coarse)  : mean 0.66537 +- 0.00561 ; Var ratio = 2.01 ; mean of Stein term on held-out half = +0.00043 +- 0.00543
+  Gaussian closed form: mean 2.66507 +- 0.00163  -> bias +1.99905 (1227 standard errors)
+
+=== (d) site_mass f = (1/N) sum phi_i^2 on an L=32 periodic Gaussian lattice, H = -Lap + 1/xi^2, T = 1
+  xi=  15: Var(f) = 1.0323e-01 ; block-constant coarse spaces -> variance reduction Nc=1: 15.5x, Nc=4: 16.9x, Nc=16: 19.6x, Nc=64: 27.0x, spectral Nc=1: 15.5x, spectral Nc=16: 113.5x, [single-site phi_0^2, spectral Nc=16: 3.7x]
+  xi=  50: Var(f) = 1.1929e+01 ; block-constant coarse spaces -> variance reduction Nc=1: 1538.7x, Nc=4: 1679.4x, Nc=16: 1926.7x, Nc=64: 2610.2x, spectral Nc=1: 1538.7x, spectral Nc=16: 12830.8x, [single-site phi_0^2, spectral Nc=16: 51.9x]

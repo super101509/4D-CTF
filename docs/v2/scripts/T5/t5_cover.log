@@ -1,0 +1,9 @@
+rho_6: homomorphism + transpose=inverse violations: 0/4000
+rho_8: homomorphism + transpose=inverse violations: 0/4000
+[A] covering-graph arcs checked: 474720; arcs without reverse: 0  (transpose reverse edges => undirected)
+[A'] with one-way portals: 77400/395880 arcs lack a reverse; directed reach != symmetrised reach in 66/200 instances
+[B] no-s-return + absorbed-t: directed-BFS set == undirected union-find formula on G-{s,t}: 400/400
+[C1] H = (|V|-2)|G|+1 gives the unbounded answer: 300/300
+[C2] a binding H (shortest valid length) changes the reachable target set in 199/300 instances
+[C3] directed s-t reachability == [undirected layered distance <= n]: 500/500 (positives 222)
+[D] unrestricted undirected walks: R_0 is a group and |R_v| = |H_0| at every vertex: 150/150

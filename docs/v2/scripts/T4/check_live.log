@@ -1,0 +1,19 @@
+verdict at v_snap -> RevalidateLive verdict : count
+   SAT              -> LIVE_VALID          : 4
+   SAT              -> SAT_LIVE_REVERIFIED : 116
+   SAT              -> SAT_LIVE_UPGRADED   : 473
+   SAT              -> STALE_ABORT         : 173
+   UNSAT_IN_DOMAIN  -> LIVE_VALID          : 3
+   UNSAT_IN_DOMAIN  -> UNSAT_LIVE_UPGRADED : 108
+   UNSAT_IN_DOMAIN  -> UNSAT_STALE         : 259
+
+soundness of the rules (all must be 0):
+   sat_accept_wrong     0
+   unsat_accept_wrong   0
+   outside_rel_flip     0
+   deletion_flip        0
+
+SAT_LIVE_REVERIFIED (on-path change, equal product) occurrences: 116
+SAT_LIVE_UPGRADED certificates no longer shortest at v_live: 17/473
+STALE_ABORT cases where g_target is still reachable at v_live (re-run would give SAT): 21/173
+UNSAT_IN_DOMAIN certificates whose truth flips after a random edit (naive 'no path => valid' is unsound): 36/367

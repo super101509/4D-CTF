@@ -1,0 +1,7 @@
+h=0.0025: psi_h(s) < s on [0.0500, 0.9683]
+h=0.02: psi_h(s) < s on [0.0500, 0.8470]
+h=0.035: psi_h(s) < s on [0.0500, 0.6639]
+h=0.045: psi_h(s) < s on [0.0500, 0.4458]
+greedy step 0: s = 0.96834 -> switch to h = 0.0025
+greedy step 117: s = 0.82830 -> switch to h = 0.02
+greedy (no off-manifold term) exits after 137 steps

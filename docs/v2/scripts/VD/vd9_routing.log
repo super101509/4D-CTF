@@ -1,0 +1,12 @@
+ log2N     N^(1/3)   T_3D>=      work_3D>=N*T    N log2 N     work/(N log N) | T_MH>=      work_MH>=2N*T  ratio
+   12       16.0        8.0        3.277e+04    4.915e+04         0.67   |        4.6      3.745e+04     0.76
+   18       64.0       32.0        8.389e+06    4.719e+06         1.78   |       25.6      1.342e+07     2.84
+   24      256.0      128.0        2.147e+09    4.027e+08         5.33   |      157.5      5.286e+09    13.13
+   30     1024.0      512.0        5.498e+11    3.221e+10        17.07   |     1024.0      2.199e+12    68.27
+   36     4096.0     2048.0        1.407e+14    2.474e+12        56.89   |     6898.5      9.481e+14   383.25
+
+Mean L1 distance of a random permutation on the n x n x n grid (Monte Carlo vs closed form 3 (n^2-1)/(3n)):
+ n=  4: MC mean L1 =    3.531, closed form =    3.750; total hops = 2.260e+02 ~ N^(4/3) = 2.560e+02
+ n=  8: MC mean L1 =    7.875, closed form =    7.875; total hops = 4.032e+03 ~ N^(4/3) = 4.096e+03
+ n= 16: MC mean L1 =   15.941, closed form =   15.938; total hops = 6.529e+04 ~ N^(4/3) = 6.554e+04
+ n= 32: MC mean L1 =   32.022, closed form =   31.969; total hops = 1.049e+06 ~ N^(4/3) = 1.049e+06

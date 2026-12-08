@@ -1,0 +1,142 @@
+=== [A] zero-step gap in the draft's chain-closure argument (abstract model of (A-round)) ===
+  beta = 9e-06, beta'_w = 9.998999e-07 (beta + beta'_w = 9.9998999e-06 <= delta_inv - 1e-10)
+  after the 1-th consecutive zero-step token: admissible Gram-defect bound after write = 9.999972e-06 -> entry gate passes
+  after the 2-th consecutive zero-step token: admissible Gram-defect bound after write = 1.099987e-05 -> entry gate may REJECT
+  after the 3-th consecutive zero-step token: admissible Gram-defect bound after write = 1.199977e-05 -> entry gate may REJECT
+  (the hypotheses only bound each increment; with zero NS steps nothing contracts the accumulated defect)
+
+=== [B] p-bit emulation, d = 8, delta_inv = 1e-5, tau = 0.413: literal protocol vs >= 1 step per token ===
+  p=24  alternating delta_w=0.05 literal (0 steps allowed): tokens run 580, exact 579, first reject (580, 'REJECT_ORTH_DEFECT', 1.0030463309658598e-05), zero-step tokens 579, max steps 0, max delta_perp after write 1.003e-05
+  p=24  alternating delta_w=0.05 corrected (>= 1 step)    : tokens run 3000, exact 3000, first reject None, zero-step tokens 0, max steps 1, max delta_perp after write 5.779e-07
+  p=24  random      delta_w=0.01 literal (0 steps allowed): tokens run 299, exact 298, first reject (299, 'REJECT_ORTH_DEFECT', 1.0068369356014036e-05), zero-step tokens 298, max steps 0, max delta_perp after write 1.007e-05
+  p=24  random      delta_w=0.01 corrected (>= 1 step)    : tokens run 3000, exact 3000, first reject None, zero-step tokens 0, max steps 1, max delta_perp after write 5.602e-07
+  fp64  alternating delta_w=0.05 literal (0 steps allowed): tokens run 3000, exact 3000, first reject None, zero-step tokens 3000, max steps 0, max delta_perp after write 2.173e-14
+  fp64  alternating delta_w=0.05 corrected (>= 1 step)    : tokens run 3000, exact 3000, first reject None, zero-step tokens 0, max steps 1, max delta_perp after write 1.186e-15
+  [time so far 4.1s]
+
+=== [C] additive per-step perturbation beta (the draft's (A-round-2)), at least one step, all 1 <= k <= K ===
+  start (s_acc, 0.960, delta_inv, delta_inv), delta_inv = 1e-5, eps4 at d = 16; 'tail' = max_{1<=k<=K} bound_k - beta
+  tau=0.413  beta=0    : K = 12, max_(1<=k<=K) Gram bounds = (7.7585e-11, 7.7139e-11), tail <= 7.759e-11, closes with beta'_w <= delta_inv - beta - 1e-10: True
+  tau=0.413  beta=1e-7 : K = 12, max_(1<=k<=K) Gram bounds = (1.0008e-07, 1.0008e-07), tail <= 7.759e-11, closes with beta'_w <= delta_inv - beta - 1e-10: True
+  tau=0.413  beta=1e-6 : K = 12, max_(1<=k<=K) Gram bounds = (1.0001e-06, 1.0001e-06), tail <= 7.759e-11, closes with beta'_w <= delta_inv - beta - 1e-10: True
+  tau=0.413  beta=5e-6 : K = 12, max_(1<=k<=K) Gram bounds = (5.0001e-06, 5.0001e-06), tail <= 7.759e-11, closes with beta'_w <= delta_inv - beta - 1e-10: True
+  tau=0.413  beta=9e-6 : K = 12, max_(1<=k<=K) Gram bounds = (9.0001e-06, 9.0001e-06), tail <= 7.759e-11, closes with beta'_w <= delta_inv - beta - 1e-10: True
+  tau=0.413  beta=1e-5 : K = 12, max_(1<=k<=K) Gram bounds = (1.0000e-05, 1.0000e-05), tail <= 9.235e-11, closes with beta'_w <= delta_inv - beta - 1e-10: True
+  tau=0.01   beta=0    : K = 26, max_(1<=k<=K) Gram bounds = (7.7585e-11, 7.7139e-11), tail <= 7.759e-11, closes with beta'_w <= delta_inv - beta - 1e-10: True
+  tau=0.01   beta=1e-7 : K = 26, max_(1<=k<=K) Gram bounds = (1.0008e-07, 1.0008e-07), tail <= 7.759e-11, closes with beta'_w <= delta_inv - beta - 1e-10: True
+  tau=0.01   beta=1e-6 : K = 26, max_(1<=k<=K) Gram bounds = (1.0001e-06, 1.0001e-06), tail <= 7.759e-11, closes with beta'_w <= delta_inv - beta - 1e-10: True
+  tau=0.01   beta=5e-6 : K = 26, max_(1<=k<=K) Gram bounds = (5.0001e-06, 5.0001e-06), tail <= 7.759e-11, closes with beta'_w <= delta_inv - beta - 1e-10: True
+  tau=0.01   beta=9e-6 : K = 26, max_(1<=k<=K) Gram bounds = (9.0001e-06, 9.0001e-06), tail <= 7.759e-11, closes with beta'_w <= delta_inv - beta - 1e-10: True
+  tau=0.01   beta=1e-5 : K = 26, max_(1<=k<=K) Gram bounds = (1.0000e-05, 1.0000e-05), tail <= 9.235e-11, closes with beta'_w <= delta_inv - beta - 1e-10: True
+  tau=0.0001 beta=0    : K = 31, max_(1<=k<=K) Gram bounds = (7.7585e-11, 7.7139e-11), tail <= 7.759e-11, closes with beta'_w <= delta_inv - beta - 1e-10: True
+  tau=0.0001 beta=1e-7 : K = 31, max_(1<=k<=K) Gram bounds = (1.0008e-07, 1.0008e-07), tail <= 7.759e-11, closes with beta'_w <= delta_inv - beta - 1e-10: True
+  tau=0.0001 beta=1e-6 : K = 31, max_(1<=k<=K) Gram bounds = (1.0001e-06, 1.0001e-06), tail <= 7.759e-11, closes with beta'_w <= delta_inv - beta - 1e-10: True
+  tau=0.0001 beta=5e-6 : K = 31, max_(1<=k<=K) Gram bounds = (5.0001e-06, 5.0001e-06), tail <= 7.759e-11, closes with beta'_w <= delta_inv - beta - 1e-10: True
+  tau=0.0001 beta=9e-6 : K = 32, max_(1<=k<=K) Gram bounds = (9.0001e-06, 9.0001e-06), tail <= 7.759e-11, closes with beta'_w <= delta_inv - beta - 1e-10: True
+  tau=0.0001 beta=1e-5 : K = 33, max_(1<=k<=K) Gram bounds = (1.0000e-05, 1.0000e-05), tail <= 9.235e-11, closes with beta'_w <= delta_inv - beta - 1e-10: True
+  [time so far 4.3s]
+
+=== [D] rigorous standard-model rounding inside the recursion (>= 1 step per token) ===
+  closes <=> max_(1<=k<=K) Gram bound + write increase + gate-evaluation error <= delta_inv (and spectral analogue);
+  p0 = smallest p in 18..39 (else 53) that closes; delta_adm = certified write-noise radius (rounded down)
+  delta_inv = 1e-5, gate statistics in binary64:
+    d= 6 tau=0.413 : p0 = 25, K(p0)=12, delta_adm(p0)>=0.199176 | p=24: K=12, maxGram=7.02e-06, write+=4.58e-06, gate err=4.0e-15, closes=False | p=53: K=12, closes=True, delta_adm>=0.199177
+    d= 6 tau=0.01  : p0 = 25, K(p0)=26, delta_adm(p0)>=0.621648 | p=24: K=26, maxGram=7.02e-06, write+=4.58e-06, gate err=4.0e-15, closes=False | p=53: K=26, closes=True, delta_adm>=0.621649
+    d= 6 tau=0.0001: p0 = 25, K(p0)=31, delta_adm(p0)>=0.683274 | p=24: K=32, maxGram=7.02e-06, write+=4.58e-06, gate err=4.0e-15, closes=False | p=53: K=31, closes=True, delta_adm>=0.683275
+    d= 8 tau=0.413 : p0 = 26, K(p0)=12, delta_adm(p0)>=0.199176 | p=24: K=12, maxGram=1.21e-05, write+=7.97e-06, gate err=7.1e-15, closes=False | p=53: K=12, closes=True, delta_adm>=0.199177
+    d= 8 tau=0.01  : p0 = 26, K(p0)=26, delta_adm(p0)>=0.621648 | p=24: K=26, maxGram=1.21e-05, write+=7.97e-06, gate err=7.1e-15, closes=False | p=53: K=26, closes=True, delta_adm>=0.621649
+    d= 8 tau=0.0001: p0 = 26, K(p0)=31, delta_adm(p0)>=0.683274 | p=24: K=35, maxGram=1.21e-05, write+=7.97e-06, gate err=7.1e-15, closes=False | p=53: K=31, closes=True, delta_adm>=0.683275
+    d=16 tau=0.413 : p0 = 27, K(p0)=12, delta_adm(p0)>=0.199175 | p=24: K=12, maxGram=4.67e-05, write+=3.10e-05, gate err=2.8e-14, closes=False | p=53: K=12, closes=True, delta_adm>=0.199177
+    d=16 tau=0.01  : p0 = 27, K(p0)=26, delta_adm(p0)>=0.621647 | p=24: K=26, maxGram=4.67e-05, write+=3.10e-05, gate err=2.8e-14, closes=False | p=53: K=26, closes=True, delta_adm>=0.621649
+    d=16 tau=0.0001: p0 = 27, K(p0)=31, delta_adm(p0)>=0.683273 | p=24: no certified exit | p=53: K=31, closes=True, delta_adm>=0.683275
+  [time so far 9.9s]
+  delta_inv = 1e-5, gate statistics at p bits:
+    d= 6 tau=0.413 : p0 = 25, K(p0)=12, delta_adm(p0)>=0.199169 | p=24: K=12, maxGram=7.02e-06, write+=4.58e-06, gate err=2.1e-06, closes=False | p=53: K=12, closes=True, delta_adm>=0.199177
+    d= 6 tau=0.01  : p0 = 25, K(p0)=26, delta_adm(p0)>=0.621621 | p=24: K=26, maxGram=7.02e-06, write+=4.58e-06, gate err=2.1e-06, closes=False | p=53: K=26, closes=True, delta_adm>=0.621649
+    d= 6 tau=0.0001: p0 = 25, K(p0)=31, delta_adm(p0)>=0.683088 | p=24: K=32, maxGram=7.02e-06, write+=4.58e-06, gate err=2.1e-06, closes=False | p=53: K=31, closes=True, delta_adm>=0.683275
+    d= 8 tau=0.413 : p0 = 26, K(p0)=12, delta_adm(p0)>=0.199168 | p=24: K=12, maxGram=1.21e-05, write+=7.97e-06, gate err=3.8e-06, closes=False | p=53: K=12, closes=True, delta_adm>=0.199177
+    d= 8 tau=0.01  : p0 = 26, K(p0)=26, delta_adm(p0)>=0.621617 | p=24: K=26, maxGram=1.21e-05, write+=7.97e-06, gate err=3.8e-06, closes=False | p=53: K=26, closes=True, delta_adm>=0.621649
+    d= 8 tau=0.0001: p0 = 26, K(p0)=31, delta_adm(p0)>=0.683062 | p=24: no certified exit | p=53: K=31, closes=True, delta_adm>=0.683275
+    d=16 tau=0.413 : p0 = 28, K(p0)=12, delta_adm(p0)>=0.199160 | p=24: K=12, maxGram=4.67e-05, write+=3.10e-05, gate err=1.5e-05, closes=False | p=53: K=12, closes=True, delta_adm>=0.199177
+    d=16 tau=0.01  : p0 = 28, K(p0)=26, delta_adm(p0)>=0.621588 | p=24: K=26, maxGram=4.67e-05, write+=3.10e-05, gate err=1.5e-05, closes=False | p=53: K=26, closes=True, delta_adm>=0.621649
+    d=16 tau=0.0001: p0 = 28, K(p0)=31, delta_adm(p0)>=0.682870 | p=24: no certified exit | p=53: K=31, closes=True, delta_adm>=0.683275
+  [time so far 16.1s]
+  delta_inv = 1e-4, gate statistics in binary64:
+    d= 6 tau=0.413 : p0 = 21, K(p0)=12, delta_adm(p0)>=0.198122 | p=24: K=12, maxGram=7.03e-06, write+=4.58e-06, gate err=4.0e-15, closes=True, delta_adm>=0.198138 | p=53: K=12, closes=True, delta_adm>=0.198140
+    d= 6 tau=0.01  : p0 = 21, K(p0)=26, delta_adm(p0)>=0.618606 | p=24: K=26, maxGram=7.03e-06, write+=4.58e-06, gate err=4.0e-15, closes=True, delta_adm>=0.618622 | p=53: K=26, closes=True, delta_adm>=0.618624
+    d= 6 tau=0.0001: p0 = 24, K(p0)=32, delta_adm(p0)>=0.671023 | p=24: K=32, maxGram=7.03e-06, write+=4.58e-06, gate err=4.0e-15, closes=True, delta_adm>=0.671023 | p=53: K=31, closes=True, delta_adm>=0.671025
+    d= 8 tau=0.413 : p0 = 22, K(p0)=12, delta_adm(p0)>=0.198124 | p=24: K=12, maxGram=1.21e-05, write+=7.97e-06, gate err=7.1e-15, closes=True, delta_adm>=0.198136 | p=53: K=12, closes=True, delta_adm>=0.198140
+    d= 8 tau=0.01  : p0 = 22, K(p0)=26, delta_adm(p0)>=0.618608 | p=24: K=26, maxGram=1.21e-05, write+=7.97e-06, gate err=7.1e-15, closes=True, delta_adm>=0.618620 | p=53: K=26, closes=True, delta_adm>=0.618624
+    d= 8 tau=0.0001: p0 = 24, K(p0)=35, delta_adm(p0)>=0.671021 | p=24: K=35, maxGram=1.21e-05, write+=7.97e-06, gate err=7.1e-15, closes=True, delta_adm>=0.671021 | p=53: K=31, closes=True, delta_adm>=0.671025
+    d=16 tau=0.413 : p0 = 24, K(p0)=12, delta_adm(p0)>=0.198125 | p=24: K=12, maxGram=4.67e-05, write+=3.10e-05, gate err=2.8e-14, closes=True, delta_adm>=0.198125 | p=53: K=12, closes=True, delta_adm>=0.198140
+    d=16 tau=0.01  : p0 = 24, K(p0)=26, delta_adm(p0)>=0.618609 | p=24: K=26, maxGram=4.67e-05, write+=3.10e-05, gate err=2.8e-14, closes=True, delta_adm>=0.618609 | p=53: K=26, closes=True, delta_adm>=0.618624
+    d=16 tau=0.0001: p0 = 26, K(p0)=34, delta_adm(p0)>=0.671021 | p=24: no certified exit | p=53: K=31, closes=True, delta_adm>=0.671025
+  [time so far 21.0s]
+  delta_inv = 1e-4, gate statistics at p bits:
+    d= 6 tau=0.413 : p0 = 22, K(p0)=12, delta_adm(p0)>=0.198071 | p=24: K=12, maxGram=7.03e-06, write+=4.58e-06, gate err=2.1e-06, closes=True, delta_adm>=0.198123 | p=53: K=12, closes=True, delta_adm>=0.198140
+    d= 6 tau=0.01  : p0 = 22, K(p0)=26, delta_adm(p0)>=0.618403 | p=24: K=26, maxGram=7.03e-06, write+=4.58e-06, gate err=2.1e-06, closes=True, delta_adm>=0.618569 | p=53: K=26, closes=True, delta_adm>=0.618624
+    d= 6 tau=0.0001: p0 = 24, K(p0)=32, delta_adm(p0)>=0.670852 | p=24: K=32, maxGram=7.03e-06, write+=4.58e-06, gate err=2.1e-06, closes=True, delta_adm>=0.670852 | p=53: K=31, closes=True, delta_adm>=0.671025
+    d= 8 tau=0.413 : p0 = 22, K(p0)=12, delta_adm(p0)>=0.197986 | p=24: K=12, maxGram=1.21e-05, write+=7.97e-06, gate err=3.8e-06, closes=True, delta_adm>=0.198102 | p=53: K=12, closes=True, delta_adm>=0.198140
+    d= 8 tau=0.01  : p0 = 22, K(p0)=26, delta_adm(p0)>=0.618124 | p=24: K=26, maxGram=1.21e-05, write+=7.97e-06, gate err=3.8e-06, closes=True, delta_adm>=0.618499 | p=53: K=26, closes=True, delta_adm>=0.618624
+    d= 8 tau=0.0001: p0 = 25, K(p0)=32, delta_adm(p0)>=0.670829 | p=24: no certified exit | p=53: K=31, closes=True, delta_adm>=0.671025
+    d=16 tau=0.413 : p0 = 24, K(p0)=12, delta_adm(p0)>=0.197858 | p=24: K=12, maxGram=4.67e-05, write+=3.10e-05, gate err=1.5e-05, closes=True, delta_adm>=0.197858 | p=53: K=12, closes=True, delta_adm>=0.198140
+    d=16 tau=0.01  : p0 = 24, K(p0)=26, delta_adm(p0)>=0.617679 | p=24: K=26, maxGram=4.67e-05, write+=3.10e-05, gate err=1.5e-05, closes=True, delta_adm>=0.617679 | p=53: K=26, closes=True, delta_adm>=0.618624
+    d=16 tau=0.0001: p0 = 27, K(p0)=32, delta_adm(p0)>=0.670651 | p=24: no certified exit | p=53: K=31, closes=True, delta_adm>=0.671025
+  [time so far 26.9s]
+
+=== [H] every p in [p0, 53]: closure, worst certified exit step, smallest delta_adm, smallest closure slack ===
+  (checks the monotonicity in u used to extend [D] from p0 to all p >= p0; slack = delta_inv - (max Gram bound
+   + write increase + gate error), minimum over p and over the Frobenius / spectral criteria)
+  dinv=1e-5 gates=fp64  d= 6 tau=0.413 : p0=25, closes for all p0<=p<=53: True, max K = 12, min delta_adm = 0.199176, min slack = 4.197e-06
+  dinv=1e-5 gates=fp64  d= 6 tau=0.01  : p0=25, closes for all p0<=p<=53: True, max K = 26, min delta_adm = 0.621648, min slack = 4.197e-06
+  dinv=1e-5 gates=fp64  d= 6 tau=0.0001: p0=25, closes for all p0<=p<=53: True, max K = 31, min delta_adm = 0.683274, min slack = 4.197e-06
+  dinv=1e-5 gates=fp64  d= 8 tau=0.413 : p0=26, closes for all p0<=p<=53: True, max K = 12, min delta_adm = 0.199176, min slack = 4.979e-06
+  dinv=1e-5 gates=fp64  d= 8 tau=0.01  : p0=26, closes for all p0<=p<=53: True, max K = 26, min delta_adm = 0.621648, min slack = 4.979e-06
+  dinv=1e-5 gates=fp64  d= 8 tau=0.0001: p0=26, closes for all p0<=p<=53: True, max K = 31, min delta_adm = 0.683274, min slack = 4.979e-06
+  dinv=1e-5 gates=fp64  d=16 tau=0.413 : p0=27, closes for all p0<=p<=53: True, max K = 12, min delta_adm = 0.199175, min slack = 2.842e-07
+  dinv=1e-5 gates=fp64  d=16 tau=0.01  : p0=27, closes for all p0<=p<=53: True, max K = 26, min delta_adm = 0.621647, min slack = 2.842e-07
+  dinv=1e-5 gates=fp64  d=16 tau=0.0001: p0=27, closes for all p0<=p<=53: True, max K = 31, min delta_adm = 0.683273, min slack = 2.842e-07
+  dinv=1e-5 gates=p-bit d= 6 tau=0.413 : p0=25, closes for all p0<=p<=53: True, max K = 12, min delta_adm = 0.199169, min slack = 3.124e-06
+  dinv=1e-5 gates=p-bit d= 6 tau=0.01  : p0=25, closes for all p0<=p<=53: True, max K = 26, min delta_adm = 0.621621, min slack = 3.124e-06
+  dinv=1e-5 gates=p-bit d= 6 tau=0.0001: p0=25, closes for all p0<=p<=53: True, max K = 31, min delta_adm = 0.683088, min slack = 3.124e-06
+  dinv=1e-5 gates=p-bit d= 8 tau=0.413 : p0=26, closes for all p0<=p<=53: True, max K = 12, min delta_adm = 0.199168, min slack = 4.025e-06
+  dinv=1e-5 gates=p-bit d= 8 tau=0.01  : p0=26, closes for all p0<=p<=53: True, max K = 26, min delta_adm = 0.621617, min slack = 4.025e-06
+  dinv=1e-5 gates=p-bit d= 8 tau=0.0001: p0=26, closes for all p0<=p<=53: True, max K = 31, min delta_adm = 0.683062, min slack = 4.025e-06
+  dinv=1e-5 gates=p-bit d=16 tau=0.413 : p0=28, closes for all p0<=p<=53: True, max K = 12, min delta_adm = 0.199160, min slack = 4.188e-06
+  dinv=1e-5 gates=p-bit d=16 tau=0.01  : p0=28, closes for all p0<=p<=53: True, max K = 26, min delta_adm = 0.621588, min slack = 4.188e-06
+  dinv=1e-5 gates=p-bit d=16 tau=0.0001: p0=28, closes for all p0<=p<=53: True, max K = 31, min delta_adm = 0.682870, min slack = 4.188e-06
+  dinv=1e-4 gates=fp64  d= 6 tau=0.413 : p0=21, closes for all p0<=p<=53: True, max K = 12, min delta_adm = 0.198122, min slack = 7.134e-06
+  dinv=1e-4 gates=fp64  d= 6 tau=0.01  : p0=21, closes for all p0<=p<=53: True, max K = 26, min delta_adm = 0.618606, min slack = 7.134e-06
+  dinv=1e-4 gates=fp64  d= 6 tau=0.0001: p0=24, closes for all p0<=p<=53: True, max K = 32, min delta_adm = 0.671023, min slack = 8.839e-05
+  dinv=1e-4 gates=fp64  d= 8 tau=0.413 : p0=22, closes for all p0<=p<=53: True, max K = 12, min delta_adm = 0.198124, min slack = 1.964e-05
+  dinv=1e-4 gates=fp64  d= 8 tau=0.01  : p0=22, closes for all p0<=p<=53: True, max K = 26, min delta_adm = 0.618608, min slack = 1.964e-05
+  dinv=1e-4 gates=fp64  d= 8 tau=0.0001: p0=24, closes for all p0<=p<=53: True, max K = 35, min delta_adm = 0.671021, min slack = 7.990e-05
+  dinv=1e-4 gates=fp64  d=16 tau=0.413 : p0=24, closes for all p0<=p<=53: True, max K = 12, min delta_adm = 0.198125, min slack = 2.225e-05
+  dinv=1e-4 gates=fp64  d=16 tau=0.01  : p0=24, closes for all p0<=p<=53: True, max K = 26, min delta_adm = 0.618609, min slack = 2.225e-05
+  dinv=1e-4 gates=fp64  d=16 tau=0.0001: p0=26, closes for all p0<=p<=53: True, max K = 34, min delta_adm = 0.671021, min slack = 8.056e-05
+  dinv=1e-4 gates=p-bit d= 6 tau=0.413 : p0=22, closes for all p0<=p<=53: True, max K = 12, min delta_adm = 0.198071, min slack = 4.498e-05
+  dinv=1e-4 gates=p-bit d= 6 tau=0.01  : p0=22, closes for all p0<=p<=53: True, max K = 26, min delta_adm = 0.618403, min slack = 4.498e-05
+  dinv=1e-4 gates=p-bit d= 6 tau=0.0001: p0=24, closes for all p0<=p<=53: True, max K = 32, min delta_adm = 0.670852, min slack = 8.624e-05
+  dinv=1e-4 gates=p-bit d= 8 tau=0.413 : p0=22, closes for all p0<=p<=53: True, max K = 12, min delta_adm = 0.197986, min slack = 4.375e-06
+  dinv=1e-4 gates=p-bit d= 8 tau=0.01  : p0=22, closes for all p0<=p<=53: True, max K = 26, min delta_adm = 0.618124, min slack = 4.375e-06
+  dinv=1e-4 gates=p-bit d= 8 tau=0.0001: p0=25, closes for all p0<=p<=53: True, max K = 32, min delta_adm = 0.670829, min slack = 8.804e-05
+  dinv=1e-4 gates=p-bit d=16 tau=0.413 : p0=24, closes for all p0<=p<=53: True, max K = 12, min delta_adm = 0.197858, min slack = 6.992e-06
+  dinv=1e-4 gates=p-bit d=16 tau=0.01  : p0=24, closes for all p0<=p<=53: True, max K = 26, min delta_adm = 0.617679, min slack = 6.992e-06
+  dinv=1e-4 gates=p-bit d=16 tau=0.0001: p0=27, closes for all p0<=p<=53: True, max K = 32, min delta_adm = 0.670651, min slack = 8.837e-05
+  [time so far 67.9s]
+
+=== [E] per-step rounding bounds of [D] vs p-bit emulation (random basin states, max observed/bound) ===
+  d=6 p=12: max observed/bound  ||Y_c-Y_ex|| 0.050, ||X+_c-NS(Y_c)|| 0.037, Gram increase 0.036, polar drift 0.006  (all must be <= 1)
+  d=6 p=16: max observed/bound  ||Y_c-Y_ex|| 0.054, ||X+_c-NS(Y_c)|| 0.036, Gram increase 0.036, polar drift 0.008  (all must be <= 1)
+  d=6 p=24: max observed/bound  ||Y_c-Y_ex|| 0.057, ||X+_c-NS(Y_c)|| 0.054, Gram increase 0.053, polar drift 0.008  (all must be <= 1)
+  d=8 p=12: max observed/bound  ||Y_c-Y_ex|| 0.039, ||X+_c-NS(Y_c)|| 0.022, Gram increase 0.022, polar drift 0.004  (all must be <= 1)
+  d=8 p=16: max observed/bound  ||Y_c-Y_ex|| 0.040, ||X+_c-NS(Y_c)|| 0.025, Gram increase 0.025, polar drift 0.004  (all must be <= 1)
+  d=8 p=24: max observed/bound  ||Y_c-Y_ex|| 0.039, ||X+_c-NS(Y_c)|| 0.037, Gram increase 0.037, polar drift 0.006  (all must be <= 1)
+  [time so far 69.1s]
+
+=== [F] polar-factor perturbation bound ||polar(A)-polar(B)||_F <= 2||A-B||_F/(s_n(A)+s_n(B)) ===
+  random (4000 cases, d = 3..8): max ratio 0.9307;  skew perturbation of I (eps = 1e-6, 1e-3, 0.1): ratios [1.0, 1.0, 0.996274]  (bound tight as eps -> 0)
+
+=== [G] spot check: one recursion step is non-decreasing in the starting distance S (other inputs fixed) ===
+  grid of 701 values of S in [0, 0.6928] for h = 0.007, 0.015, 0.045: largest decrease of S_1 between grid neighbours = 0.000e+00 (0 means monotone on the grid)
+  [total time 70.5s]

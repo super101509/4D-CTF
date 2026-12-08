@@ -1,0 +1,3 @@
+pendant construction vs unrestricted BFS: mismatches 0 / 300 (unrestricted SAT instances: 48)
+Ex1 with pendants: ('SAT', [4, 0, 2, 3, 0, 1, 5])
+Ex2 with pendants: ('SAT', [4, 0, 1, 2, 3, 1, 5])

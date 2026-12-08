@@ -1,0 +1,5 @@
+f(t) >= 0 on grid: True
+f(t)/t^5 -> 1/20 = 0.05 as t->0 (value at 1e-4: 0.050000000); sup K = 0.059570328 at t* = 1.043116
+=> single plane |psi - t - t^3/6| <= 0.059570 t^5 (the constant 1/20 is FALSE: ratio f/(t^5/20) = 1.191407 at t*)
+=> matrix: ||Delta2(A) - A + A^3/6||_F <= 0.014893 ||A||_F^5   (1/80 = 0.0125 would be false by the same factor)
+multi-plane random (k <= 5): max ||Delta2 - A + A^3/6||_F / ((K/4)||A||_F^5) = 0.999993 (<= 1)

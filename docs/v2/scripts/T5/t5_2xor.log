@@ -1,0 +1,2 @@
+[A] brute force == double-cover (undirected connectivity) == holonomy criterion: 3000/3000 (SAT: 955)
+[B] co-USTCON -> 2-XOR reduction: SAT <=> s,t disconnected on 2000/2000 instances

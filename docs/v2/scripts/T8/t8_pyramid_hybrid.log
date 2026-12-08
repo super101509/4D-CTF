@@ -1,0 +1,41 @@
+eta = 0.50, w0 = tau0 = 1, alpha_tau = 0, free base; slot-1 weight a_P = w_perp(z_P) = eta 4^z_P, per-child slot-0 weight w_perp/4
+columns: L Z | l0 = lambda_2(slot-0 pyramid) | lambda_1, lambda_2 (augmented) | lower bound | depth-mode upper (exact eig., residual) | lambda_2 Z^2 | ratio lambda_2/l0 | lambda_max (Gershgorin)
+
+-- eps = stripe, slot-1 mass = 1 x 4^z tau0^2, horizontal slot-1 edges: False --
+  L=   8 Z= 4 | l0=0.292893 | lam1=-6.3e-17 lam2=0.292893 | lower 0.134876 | upper 0.292893 (res 1.2e-16) |  4.686 | 1.0000 | lam_max 8.218 (<= 10.75) | |K 1| = 0.0e+00  (0.0s)
+  L=  16 Z= 5 | l0=0.190983 | lam1=+6.6e-17 lam2=0.190983 | lower 0.108271 | upper 0.190983 (res 1.3e-16) |  4.775 | 1.0000 | lam_max 8.775 (<= 10.75) | |K 1| = 0.0e+00  (0.0s)
+  L=  32 Z= 6 | l0=0.116622 | lam1=-9.2e-17 lam2=0.115043 | lower 0.079525 | upper 0.133975 (res 1.0e-16) |  4.142 | 0.9865 | lam_max 8.984 (<= 10.75) | |K 1| = 0.0e+00  (0.0s)
+  L=  64 Z= 7 | l0=0.071424 | lam1=-1.1e-16 lam2=0.070991 | lower 0.055553 | upper 0.099031 (res 2.7e-16) |  3.479 | 0.9939 | lam_max 9.037 (<= 10.75) | |K 1| = 0.0e+00  (0.2s)
+  L= 128 Z= 8 | l0=0.047423 | lam1=-6.6e-17 lam2=0.047273 | lower 0.039862 | upper 0.076120 (res 1.4e-16) |  3.025 | 0.9968 | lam_max skipped (<= 10.75) | |K 1| = 0.0e+00  (1.3s)
+  L= 256 Z= 9 | l0=0.033516 | lam1=+1.8e-16 lam2=0.033454 | lower 0.029554 | upper 0.060307 (res 1.8e-16) |  2.710 | 0.9981 | lam_max skipped (<= 10.75) | |K 1| = 0.0e+00  (12.2s)
+
+-- eps = checker, slot-1 mass = 1 x 4^z tau0^2, horizontal slot-1 edges: False --
+  L=   8 Z= 4 | l0=0.292893 | lam1=-1.6e-16 lam2=0.292893 | lower 0.134876 | upper 0.292893 (res 1.2e-16) |  4.686 | 1.0000 | lam_max 8.691 (<= 11.00) | |K 1| = 0.0e+00  (0.0s)
+  L=  16 Z= 5 | l0=0.190983 | lam1=-5.5e-17 lam2=0.190983 | lower 0.108271 | upper 0.190983 (res 1.4e-16) |  4.775 | 1.0000 | lam_max 9.241 (<= 11.00) | |K 1| = 0.0e+00  (0.0s)
+  L=  32 Z= 6 | l0=0.116622 | lam1=-2.1e-16 lam2=0.116622 | lower 0.079525 | upper 0.133975 (res 1.1e-16) |  4.198 | 1.0000 | lam_max 9.492 (<= 11.00) | |K 1| = 0.0e+00  (0.0s)
+  L=  64 Z= 7 | l0=0.071424 | lam1=-1.8e-16 lam2=0.071424 | lower 0.055553 | upper 0.099031 (res 2.9e-16) |  3.500 | 1.0000 | lam_max 9.555 (<= 11.00) | |K 1| = 0.0e+00  (0.2s)
+  L= 128 Z= 8 | l0=0.047423 | lam1=-2.4e-16 lam2=0.047423 | lower 0.039862 | upper 0.076120 (res 1.4e-16) |  3.035 | 1.0000 | lam_max skipped (<= 11.00) | |K 1| = 0.0e+00  (1.6s)
+
+-- eps = stripe, slot-1 mass = 1 x 4^z tau0^2, horizontal slot-1 edges: True --
+  L=   8 Z= 4 | l0=0.292893 | lam1=-6.8e-17 lam2=0.292893 | lower 0.134876 | upper 0.292893 (res 1.2e-16) |  4.686 | 1.0000 | lam_max 8.218 (<= 10.75) | |K 1| = 0.0e+00  (0.0s)
+  L=  16 Z= 5 | l0=0.190983 | lam1=-1.1e-16 lam2=0.190983 | lower 0.108271 | upper 0.190983 (res 1.3e-16) |  4.775 | 1.0000 | lam_max 8.776 (<= 10.75) | |K 1| = 0.0e+00  (0.0s)
+  L=  32 Z= 6 | l0=0.116622 | lam1=-6.9e-17 lam2=0.115531 | lower 0.079525 | upper 0.133975 (res 1.0e-16) |  4.159 | 0.9907 | lam_max 8.984 (<= 10.75) | |K 1| = 0.0e+00  (0.0s)
+  L=  64 Z= 7 | l0=0.071424 | lam1=-9.0e-17 lam2=0.071203 | lower 0.055553 | upper 0.099031 (res 2.7e-16) |  3.489 | 0.9969 | lam_max 9.037 (<= 10.75) | |K 1| = 0.0e+00  (0.2s)
+  L= 128 Z= 8 | l0=0.047423 | lam1=-1.3e-16 lam2=0.047381 | lower 0.039862 | upper 0.076120 (res 1.4e-16) |  3.032 | 0.9991 | lam_max skipped (<= 10.75) | |K 1| = 0.0e+00  (2.1s)
+
+-- eps = stripe, slot-1 mass = 8 x 4^z tau0^2, horizontal slot-1 edges: False --
+  L=   8 Z= 4 | l0=0.292893 | lam1=-1.6e-17 lam2=0.051712 | lower 0.028237 | upper 0.292893 (res 1.2e-16) |  0.827 | 0.1766 | lam_max 8.217 (<= 10.75) | |K 1| = 0.0e+00  (0.0s)
+  L=  16 Z= 5 | l0=0.190983 | lam1=-1.6e-16 lam2=0.051542 | lower 0.026856 | upper 0.190983 (res 1.3e-16) |  1.289 | 0.2699 | lam_max 8.774 (<= 10.75) | |K 1| = 0.0e+00  (0.0s)
+  L=  32 Z= 6 | l0=0.116622 | lam1=-6.2e-17 lam2=0.051101 | lower 0.024646 | upper 0.133975 (res 1.0e-16) |  1.840 | 0.4382 | lam_max 8.984 (<= 10.75) | |K 1| = 0.0e+00  (0.1s)
+  L=  64 Z= 7 | l0=0.071424 | lam1=-2.1e-16 lam2=0.049562 | lower 0.021739 | upper 0.099031 (res 2.7e-16) |  2.429 | 0.6939 | lam_max 9.037 (<= 10.75) | |K 1| = 0.0e+00  (0.4s)
+  L= 128 Z= 8 | l0=0.047423 | lam1=-1.2e-16 lam2=0.042920 | lower 0.018837 | upper 0.076120 (res 1.4e-16) |  2.747 | 0.9050 | lam_max skipped (<= 10.75) | |K 1| = 0.0e+00  (2.0s)
+
+-- eps = stripe, slot-1 mass = 8 x 4^z tau0^2, horizontal slot-1 edges: True --
+  L=   8 Z= 4 | l0=0.292893 | lam1=-1.5e-17 lam2=0.051745 | lower 0.028237 | upper 0.292893 (res 1.2e-16) |  0.828 | 0.1767 | lam_max 8.217 (<= 10.75) | |K 1| = 0.0e+00  (0.0s)
+  L=  16 Z= 5 | l0=0.190983 | lam1=-1.7e-16 lam2=0.051555 | lower 0.026856 | upper 0.190983 (res 1.3e-16) |  1.289 | 0.2699 | lam_max 8.774 (<= 10.75) | |K 1| = 0.0e+00  (0.0s)
+  L=  32 Z= 6 | l0=0.116622 | lam1=-1.1e-16 lam2=0.051106 | lower 0.024646 | upper 0.133975 (res 1.0e-16) |  1.840 | 0.4382 | lam_max 8.984 (<= 10.75) | |K 1| = 0.0e+00  (0.1s)
+  L=  64 Z= 7 | l0=0.071424 | lam1=-1.5e-16 lam2=0.049662 | lower 0.021739 | upper 0.099031 (res 2.7e-16) |  2.433 | 0.6953 | lam_max 9.037 (<= 10.75) | |K 1| = 0.0e+00  (0.5s)
+  L= 128 Z= 8 | l0=0.047423 | lam1=-2.0e-16 lam2=0.043217 | lower 0.018837 | upper 0.076120 (res 1.4e-16) |  2.766 | 0.9113 | lam_max skipped (<= 10.75) | |K 1| = 0.0e+00  (2.5s)
+
+minimum over all runs of lambda_2 / lower bound = 1.1320 (>= 1 required)
+mem sector (scheme 5A): phi_P^(1),mem is slaved, y = B x exactly (no mass, no energy) -> lambda_2 = l0 identically.

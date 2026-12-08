@@ -1,0 +1,117 @@
+=== R1. constants (mpmath, 40 digits) ===
+  phi_opt  = 0.37749011544419500881 rad = 21.6285904228586 deg
+  s_opt    = 0.533851640922966   eps_prov = 0.489604960454213
+  phi_crit = 40.0194251721172 deg   s_crit = 0.987786784956137
+  chord slope s_opt/eps_prov = 1.09037220625319   Gam(pi/(4sqrt2)) = 0.488534492529447
+  closed form (1+sqrt2)/4 - (2-sqrt2)pi/16 = 0.488534492529447
+  eps =  0.0125: s_- = 0.00883975574483  s_+ = 0.981801685235  (eps/sqrt2 = 0.008838834765, slope*eps = 0.01362965258)
+  eps =     0.3: s_- =   0.227637611108  s_+ =  0.81516806069  (eps/sqrt2 = 0.2121320344, slope*eps = 0.3271116619)
+  eps =    0.45: s_- =   0.399676719402  s_+ = 0.663270071822  (eps/sqrt2 = 0.3181980515, slope*eps = 0.4906674928)
+  eps =    0.48: s_- =   0.468604722966  s_+ = 0.597964166379  (eps/sqrt2 = 0.339411255, slope*eps = 0.523378659)
+  eps =   0.489: s_- =   0.517600350469  s_+ = 0.550031835858  (eps/sqrt2 = 0.345775216, slope*eps = 0.5331920089)
+  eps =  0.4895: s_- =   0.527091469038  s_+ = 0.540599481143  (eps/sqrt2 = 0.3461287694, slope*eps = 0.533737195)
+  zero of H_lb: phi_0 = 0.378943505928566 rad = 21.7118635636 deg; s_cvx = 0.535907045457; s_cvx - s_opt = 0.0020554; H_lb(phi_opt) = 0.00660862
+  eps_uniq (H_lb(s_-/sqrt2) = eps/2) = 0.477050821749219; s_-(eps_uniq) = 0.459138185604
+  same with the (numerically exact) bound cos(4 phi): eps limit = 0.480292814157  (chapter: ~0.4803)
+  -- Delta4 thresholds --
+  Delta4 <= 0.960 -> d_F <= 0.968339183303;  Delta4 <= 0.413 -> d_F <= 0.49352734895, theta <= 19.9948826128 deg
+  sin^2(2 phi_crit) = 0.970077790651;  margin s_crit - 0.968339183 = 0.019447602
+  d_F bound 0.493649 corresponds to Delta4 = 0.4131694213 (eps4 <= 0.000169421)
+  IF1 'd_F < 0.4936'   holds iff 0.413 + eps4 < 0.4131011786, i.e. eps4 < 0.000101179
+  IF1 'theta_max < 20' holds iff eps4 < sin^2(40 deg) - 0.413 = 0.000175911
+  sqrt2 * 20 deg = 0.4936536598 (not 0.493649)
+  transport constant at delta_inv = 1e-5 (sharp: eta = 1 - sqrt(1-delta), M = sqrt(1+delta); loose: eta = delta, M = 1):
+    d= 4 sharp: eps4 =   4.00004e-5; s_exit,conv = 0.454400704; exit cert d_F <= 0.493556071, theta <= 19.9960463 deg; d_F < 0.4936: True
+    d= 4 loose: eps4 =       8.0e-5; s_exit,conv = 0.454378697; exit cert d_F <= 0.493584793, theta <= 19.9972099 deg; d_F < 0.4936: True
+    d= 6 sharp: eps4 = 4.8990285e-5; s_exit,conv = 0.454395758; exit cert d_F <= 0.493562527, theta <= 19.9963078 deg; d_F < 0.4936: True
+    d= 6 loose: eps4 =  9.797959e-5; s_exit,conv = 0.454368804; exit cert d_F <= 0.493597703, theta <= 19.997733 deg; d_F < 0.4936: True
+    d= 8 sharp: eps4 = 5.6569108e-5; s_exit,conv = 0.454391588; exit cert d_F <= 0.493567969, theta <= 19.9965283 deg; d_F < 0.4936: True
+    d= 8 loose: eps4 = 0.00011313708; s_exit,conv = 0.454360464; exit cert d_F <= 0.493608587, theta <= 19.9981739 deg; d_F < 0.4936: False
+    d=16 sharp: eps4 =   8.00008e-5; s_exit,conv = 0.454378696; exit cert d_F <= 0.493584794, theta <= 19.9972099 deg; d_F < 0.4936: True
+    d=16 loose: eps4 =      0.00016; s_exit,conv = 0.454334678; exit cert d_F <= 0.493642235, theta <= 19.9995371 deg; d_F < 0.4936: False
+  eps4 interval implied by s_exit = 0.454379 (+-5e-7): [7.854e-5, 8.03575e-5]
+  T(0.968339 -> 0.4544227) = 2.763304117 /(eta mu);  T(0.968339 -> s_exit(d=16, sharp)) = 2.763435042 /(eta mu)
+  equal-angle m=2: admitted psi = 21.92688931 deg
+  equal-angle m=3: admitted psi = 17.22495099 deg
+  equal-angle m=4: admitted psi = 14.66693713 deg
+  equal-angle m=8: admitted psi = 10.13395053 deg
+  [time 0.1s]
+
+=== R2. R(s;Om) - g(phi) >= 0, independent implementation ===
+  max |FD derivative of E_disc/mu - R formula| = 4.41e-10
+  d=2: min(R-g) over phi grid: 3.02e-09 9.38e-06 8.90e-04 6.70e-03 8.11e-03 2.58e-02 1.20e-01 2.02e-01 5.46e-01 1.06e+00 1.69e+00 2.22e+00
+  d=3: min(R-g) over phi grid: 3.02e-09 9.38e-06 8.90e-04 6.70e-03 8.11e-03 2.58e-02 1.20e-01 2.02e-01 5.46e-01 1.06e+00 1.50e+00 1.75e+00
+  d=4: min(R-g) over phi grid: 3.02e-09 9.38e-06 8.90e-04 6.70e-03 8.11e-03 2.58e-02 1.20e-01 2.02e-01 5.46e-01 1.06e+00 1.50e+00 1.74e+00
+  d=5: min(R-g) over phi grid: 3.02e-09 9.38e-06 8.90e-04 6.70e-03 8.11e-03 2.58e-02 1.20e-01 2.02e-01 5.46e-01 1.06e+00 1.50e+00 1.74e+00
+  d=6: min(R-g) over phi grid: 5.68e-09 9.39e-06 8.90e-04 6.70e-03 8.11e-03 2.58e-02 1.20e-01 2.02e-01 5.46e-01 1.06e+00 1.50e+00 1.74e+00
+  d=7: min(R-g) over phi grid: 1.82e-07 9.70e-06 8.90e-04 6.70e-03 8.11e-03 2.58e-02 1.20e-01 2.02e-01 5.46e-01 1.06e+00 1.50e+00 1.74e+00
+  d=8: min(R-g) over phi grid: 5.09e-07 9.84e-06 8.91e-04 6.70e-03 8.11e-03 2.58e-02 1.20e-01 2.02e-01 5.46e-01 1.06e+00 1.50e+00 1.74e+00
+  d=9: min(R-g) over phi grid: 2.33e-06 1.38e-05 8.91e-04 6.70e-03 8.11e-03 2.58e-02 1.20e-01 2.02e-01 5.46e-01 1.06e+00 1.55e+00 1.74e+00
+  worst (R-g, normalised by phi^5 for phi < 0.2): 8.905e-04  (coordinate-plane value (R-g)/phi^5 -> 2sqrt2/3 = 0.9428)
+  outside the proved domain (phi > pi/2) the bound fails, so the domain restriction is needed:
+    d=3: min(R-g) phi=1.7: +1.931, phi=2.2: +2.089, phi=3.0: +0.085
+    d=4: min(R-g) phi=1.7: +1.855, phi=2.2: +1.814, phi=3.0: -0.187
+    d=6: min(R-g) phi=1.7: +1.855, phi=2.2: +1.591, phi=3.0: -0.388
+    d=8: min(R-g) phi=1.7: +1.855, phi=2.2: +1.591, phi=3.0: -0.546
+  [time 14.3s]
+
+=== R3. Hessian lower bound (Prop 1.9) and the cos(4 phi) profile ===
+  FD check of the Hessian form: |FD - formula| = 3.73e-07
+   d     phi  adv min lambda_min  cos 4phi      H_lb   max_A P1 - sin^2(2th)/2  min_A trUAA - cos th
+   3  0.1000            0.921061  0.921061  0.920773                 -3.68e-04             -3.33e-16
+   3  0.2500            0.540302  0.540302  0.529389                 -6.38e-05              1.11e-16
+   3  0.3200            0.286715  0.286715  0.258083                 -6.42e-02              3.33e-16
+   3  0.3600            0.130424  0.130424  0.085269                 -3.57e-02             -4.44e-16
+   3  0.3789            0.055168  0.055168  0.000198                 -5.17e-02             -4.44e-16
+   3  0.3927            0.000000  0.000000 -0.063042                 -4.46e-04             -5.55e-16
+   4  0.1000            0.921061  0.921061  0.920773                 -1.71e-04             -4.44e-16
+   4  0.2500            0.540302  0.540302  0.529389                 -3.76e-02             -2.22e-16
+   4  0.3200            0.286715  0.286715  0.258083                 -1.58e-03             -2.22e-16
+   4  0.3600            0.130424  0.130424  0.085269                 -8.28e-02              6.66e-16
+   4  0.3789            0.055168  0.055168  0.000198                 -1.76e-03             -4.44e-16
+   4  0.3927            0.000000  0.000000 -0.063042                 -1.98e-03              2.22e-16
+   5  0.1000            0.921061  0.921061  0.920773                 -1.17e-02             -2.22e-16
+   5  0.2500            0.540302  0.540302  0.529389                 -7.40e-04             -4.44e-16
+   5  0.3200            0.286715  0.286715  0.258083                 -7.32e-02             -4.44e-16
+   5  0.3600            0.130430  0.130424  0.085269                 -7.10e-02             -3.33e-16
+   5  0.3789            0.055173  0.055168  0.000198                 -8.61e-02             -1.11e-16
+   5  0.3927            0.000001  0.000000 -0.063042                 -1.06e-01             -4.44e-16
+   6  0.1000            0.921110  0.921061  0.920773                 -6.89e-03             -5.55e-16
+   6  0.2500            0.540494  0.540302  0.529389                 -2.86e-03             -1.11e-16
+   6  0.3200            0.286774  0.286715  0.258083                 -2.22e-03              1.11e-16
+   6  0.3600            0.130579  0.130424  0.085269                 -1.02e-01             -7.77e-16
+   6  0.3789            0.055259  0.055168  0.000198                 -1.18e-01             -1.11e-16
+   6  0.3927            0.000054  0.000000 -0.063042                 -9.35e-02             -1.11e-16
+   7  0.1000            0.921274  0.921061  0.920773                 -2.70e-03             -4.44e-16
+   7  0.2500            0.540812  0.540302  0.529389                 -1.68e-03              0.00e+00
+   7  0.3200            0.287971  0.286715  0.258083                 -7.89e-02             -5.55e-16
+   7  0.3600            0.133242  0.130424  0.085269                 -7.48e-02             -6.66e-16
+   7  0.3789            0.055982  0.055168  0.000198                 -4.83e-03             -1.11e-16
+   7  0.3927            0.001511  0.000000 -0.063042                 -7.57e-02              8.88e-16
+  worst [adversarial lambda_min - H_lb] = +2.879e-04 (>= 0);  worst [adversarial lambda_min - cos 4phi] = -1.110e-15
+  [time 51.4s]
+
+=== R4. transport |Delta4(X) - Delta4(polar X)| <= sqrt d (M^3+M^2+M+1)(1 - sqrt(1-delta)), delta = ||X^T X - I||_F ===
+  random (20000, d=2..16): max ratio = 0.999912 (<= 1);  max ||X - Q||_F / (1 - sqrt(1-delta)) over the 15180 samples with delta >= 1e-6 = 1.000000001 (<= 1, sharp)
+  X = (1+1e-05) P, d=8: ratio = 0.999953;  loose eta=delta, M=1 ratio = 0.500005;  invalid eta=delta/2, M=max|X_ab| ratio = 0.999995
+  X = (1-1e-05) P, d=8: ratio = 0.999933;  loose eta=delta, M=1 ratio = 0.499995;  invalid eta=delta/2, M=max|X_ab| ratio = 1.000005
+  X = (1+0.001) P, d=8: ratio = 0.995355;  loose eta=delta, M=1 ratio = 0.500500;  invalid eta=delta/2, M=max|X_ab| ratio = 0.999500
+  X = (1-0.001) P, d=8: ratio = 0.993372;  loose eta=delta, M=1 ratio = 0.499500;  invalid eta=delta/2, M=max|X_ab| ratio = 1.000500
+  X = (1+0.05) P, d=8: ratio = 0.792163;  loose eta=delta, M=1 ratio = 0.525625;  invalid eta=delta/2, M=max|X_ab| ratio = 0.975610
+  X = (1-0.05) P, d=8: ratio = 0.726655;  loose eta=delta, M=1 ratio = 0.475625;  invalid eta=delta/2, M=max|X_ab| ratio = 1.025641
+  [time 54.7s]
+
+=== R5. entry lemma: Delta4(Q) < 1 => column argmax is a det+1 signed permutation, nearest, d_F < pi/(2sqrt2) ===
+  {'n': 6519, 'perm': 0, 'det': 0, 'dist': 0, 'hung': 0};  max d_F(Q, P0)/(pi/(2 sqrt2)) = 0.999999364
+
+=== R6. chordal decoding radius: ||Q - P||_F < sqrt(4 - 2 sqrt2) => column argmax of Q is P (Theorem 1.16(e)) ===
+  sqrt(4 - 2 sqrt2) = 1.0823922003   (s_crit = 0.9877867850 < it < pi/(2 sqrt2) = 1.1107207345)
+  max_b 2(1-M_bb) - (d - tr M): random (20000 M in SO(d), d=2..12) max = +6.661e-16;  adversarial (d=3..6) max = +5.995e-15   (<= 0)
+  20000 random Q = P exp(s Om) with chord ||Q - P||_F in [0.3, 1) x sqrt(4-2sqrt2): argmax != P in 0 cases; min column margin = 1.159e-03
+  adversarial min column margin at chord 0.999 x sqrt(4-2sqrt2) (d=3,4,6): 1.1715e-03 (> 0);  45-degree coordinate rotation: chord = 1.0823922003, margin = 1.1e-16 (tight)
+  [time 91.4s]
+
+=== R7. direct decoding of X (Corollary 1.19(i)) with the sharp threshold delta = ||X^T X - I||_F < 0.02809 ===
+  half gap (sqrt0.52 - sqrt0.48)/2 = 0.014144966;  1 - sqrt(1 - delta) < half gap  <=>  delta < 0.028089852
+  adversarial X = Q(I + cS) with delta = 0.999 x 0.02809: decode(X) != decode(Q) in 0/5198;  max ||X - Q||_F / (1 - sqrt(1-delta)) = 0.999659 (<= 1)
+[total time 94.4s]

@@ -1,0 +1,51 @@
+Part A (8x8 scrambled pi-flux SO(4), mu=0.01)
+  lambda_min(A)=0.010000  lambda_max(A)=5.666854  cond=566.6854  closed form (4 sqrt2 + mu)/mu = 566.6854
+  2-slot Galerkin coarse operator: nonzero 8x8 blocks = 80/256
+  exact two-grid (2+2 Richardson 0.14): A-norm rate = 0.3971, spectral radius = 0.3971
+  bare 4-sweep rate (1-0.14*mu)^4 = 0.99441
+
+Part B: 24 random shortcuts (target numbers: cond 39.09, nnz 112/256, rho_2G 0.7353, 5-pt trunc 18.32% / rho 0.7377, ignore-shortcuts rho 2.629)
+
+ transport=haar       reading=keep     (12 seeds; min / median / max)
+   cond                       36.1890   41.0346   51.8825
+   nnz blocks                100.0000  114.0000  122.0000
+   rho_2G (A-norm)             0.5213    0.5819    0.6208
+   5pt rel err                 0.1380    0.1784    0.1995
+   rho(5pt trunc)              0.5357    0.5936    0.6263
+   rho(ignore sc, P_mgg)       1.6681    2.0460    2.3412
+   rho(ignore sc, P_2D)       33.8939   37.5243   40.4536
+   lam_min                     0.1713    0.2127    0.2277
+   lam_max                     8.1721    8.7255    9.7094
+
+ transport=haar       reading=reshift  (12 seeds; min / median / max)
+   cond                      798.2268  854.5709  950.9193
+   nnz blocks                100.0000  114.0000  122.0000
+   rho_2G (A-norm)             0.6497    0.6914    0.7378
+   5pt rel err                 0.1452    0.1919    0.2134
+   rho(5pt trunc)              0.9352    0.9596    0.9664
+   rho(ignore sc, P_mgg)       0.8686    0.9006    0.9180
+   rho(ignore sc, P_2D)       22.5093   28.2544   32.4764
+   lam_min                     0.0100    0.0100    0.0100
+   lam_max                     7.9823    8.5457    9.5092
+
+ transport=pure-gauge reading=keep     (12 seeds; min / median / max)
+   cond                      113.2233  171.4126  238.9589
+   nnz blocks                100.0000  114.0000  122.0000
+   rho_2G (A-norm)             0.4193    0.4785    0.5756
+   5pt rel err                 0.1523    0.2023    0.2217
+   rho(5pt trunc)              0.8106    0.8691    0.9130
+   rho(ignore sc, P_mgg)       1.1818    1.6037    2.1274
+   rho(ignore sc, P_2D)       24.3934   28.2847   33.5901
+   lam_min                     0.0383    0.0522    0.0714
+   lam_max                     8.0835    8.5207    9.5703
+
+ transport=pure-gauge reading=reshift  (12 seeds; min / median / max)
+   cond                      802.2132  848.8839  952.1811
+   nnz blocks                100.0000  114.0000  122.0000
+   rho_2G (A-norm)             0.4341    0.5067    0.5955
+   5pt rel err                 0.1552    0.2056    0.2242
+   rho(5pt trunc)              0.9668    0.9742    0.9773
+   rho(ignore sc, P_mgg)       0.6627    1.1087    1.8383
+   rho(ignore sc, P_2D)       22.4099   26.0022   31.8946
+   lam_min                     0.0100    0.0100    0.0100
+   lam_max                     8.0221    8.4888    9.5218

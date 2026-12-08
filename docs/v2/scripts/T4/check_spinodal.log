@@ -1,0 +1,52 @@
+(1) closed-form onset vs (a) float finite-difference Hessian scan (only where u >= 1e-4, where
+    float differences are reliable) and (b) 90-digit mean-zero curvature at mu_c(1 -/+ 1e-3),
+    mu_r(1 -/+ 1e-3), and on a mu-grid for the 'no instability' cases (c = 1, w_max = 1)
+   wmin=0.0    wt0=0.88  C: mu_c=0.1337 (u_c=0.6434); float bracket ok: True; 90-digit sign change at mu_c: True; v1.1 explicit 0.0450, ratio 2.97
+   wmin=0.0    wt0=0.88  B: mu_c=0.0991 (u_c=0.6434); float bracket ok: True; 90-digit sign change at mu_c: True; v1.1 explicit 0.0333, ratio 2.97
+   wmin=0.001  wt0=0.88  C: mu_c=0.1335 (u_c=0.6432); float bracket ok: True; 90-digit sign change at mu_c: True; v1.1 explicit 0.0449, ratio 2.97; restabilises below mu_r=1.556e-02 (90-digit sign change: True)
+   wmin=0.001  wt0=0.88  B: mu_c=0.0989 (u_c=0.6432); float bracket ok: True; 90-digit sign change at mu_c: True; v1.1 explicit 0.0333, ratio 2.97; restabilises below mu_r=1.153e-02 (90-digit sign change: True)
+   wmin=0.001  wt0=0.5   C: mu_c=0.2529 (u_c=0.3229); float bracket ok: True; 90-digit sign change at mu_c: True; v1.1 explicit 0.1869, ratio 1.35; restabilises below mu_r=1.905e-02 (90-digit sign change: True)
+   wmin=0.001  wt0=0.5   B: mu_c=0.1873 (u_c=0.3229); float bracket ok: True; 90-digit sign change at mu_c: True; v1.1 explicit 0.1385, ratio 1.35; restabilises below mu_r=1.411e-02 (90-digit sign change: True)
+   wmin=0.01   wt0=0.5   C: mu_c=0.2450 (u_c=0.3192); float bracket ok: True; 90-digit sign change at mu_c: True; v1.1 explicit 0.1819, ratio 1.35; restabilises below mu_r=2.583e-02 (90-digit sign change: True)
+   wmin=0.01   wt0=0.5   B: mu_c=0.1815 (u_c=0.3192); float bracket ok: True; 90-digit sign change at mu_c: True; v1.1 explicit 0.1348, ratio 1.35; restabilises below mu_r=1.913e-02 (90-digit sign change: True)
+   wmin=0.1    wt0=0.5   C: mu_c=0.1743 (u_c=0.2752); float bracket ok: True; 90-digit sign change at mu_c: True; v1.1 explicit 0.1381, ratio 1.26; restabilises below mu_r=4.064e-02 (90-digit sign change: True)
+   wmin=0.1    wt0=0.5   B: mu_c=0.1291 (u_c=0.2752); float bracket ok: True; 90-digit sign change at mu_c: True; v1.1 explicit 0.1023, ratio 1.26; restabilises below mu_r=3.010e-02 (90-digit sign change: True)
+   wmin=0.02   wt0=0.3   C: mu_c=0.2709 (u_c=0.1786); float bracket ok: True; 90-digit sign change at mu_c: True; v1.1 explicit 0.2409, ratio 1.12; restabilises below mu_r=3.465e-02 (90-digit sign change: True)
+   wmin=0.02   wt0=0.3   B: mu_c=0.2007 (u_c=0.1786); float bracket ok: True; 90-digit sign change at mu_c: True; v1.1 explicit 0.1784, ratio 1.12; restabilises below mu_r=2.567e-02 (90-digit sign change: True)
+   wmin=0.1    wt0=0.1   C: no instability (sup G = 0.5282); 90-digit curvature on 82 grid points: min = +2.1393e+00 (> 0: True); v1.1 explicit formula predicts onset 0.1439
+   wmin=0.1    wt0=0.1   B: no instability (sup G = 0.5282); 90-digit curvature on 85 grid points: min = +1.5832e+00 (> 0: True); v1.1 explicit formula predicts onset 0.1066
+   wmin=0.05   wt0=0.05  C: no instability (sup G = 0.5429); 90-digit curvature on 81 grid points: min = +4.4517e+00 (> 0: True); v1.1 explicit formula predicts onset 0.1649
+   wmin=0.05   wt0=0.05  B: no instability (sup G = 0.5429); 90-digit curvature on 84 grid points: min = +3.2907e+00 (> 0: True); v1.1 explicit formula predicts onset 0.1221
+   90-digit sign checks passed: 26/26
+   uniform branch is critical: relative |grad| (finite differences) = 7.4e-14
+
+(2) verdict reference numbers (c = dw = 1, w_min = 0): mu_c and v1.1 explicit
+   wt0=0.88: C (L=4, D2=6): mu_c = 0.1337, explicit = 0.0450, ratio = 2.97
+   wt0=0.88: B (L=6, D2=10): mu_c = 0.0991, explicit = 0.0333, ratio = 2.97
+   wt0=0.9: C (L=4, D2=6): mu_c = 0.1248, explicit = 0.0375, ratio = 3.33
+   wt0=0.9: B (L=6, D2=10): mu_c = 0.0925, explicit = 0.0278, ratio = 3.33
+   ordering examples (w_min = 1e-3, w_max = 1, wt0 = 0.88):
+      L=9, Delta^2=14: x = 0.1728, mu_c = 0.0615
+      L=8, Delta^2=6: x = 0.0938, mu_c = 0.0334
+      L=6, Delta^2=14: x = 0.3889, mu_c = 0.1384
+      L=4, Delta^2=6: x = 0.3750, mu_c = 0.1335
+
+(3) existence region on a grid (r = w_min/dw, wt0); conditions and unimodality
+   grid points 2940; instability exists at 2221
+   sufficient condition true but no instability: 0;  instability but necessary condition false: 0
+   G not unimodal on (0, wt0): 0
+   critical ratio r*(wt0) = w_min/dw above which NO instability exists:
+      wt0=0.02 : r* = 0.0090   (necessary-condition bound r < 0.0155)
+      wt0=0.1  : r* = 0.0467   (necessary-condition bound r < 0.0946)
+      wt0=0.3  : r* = 0.1565   (necessary-condition bound r < 0.4347)
+      wt0=0.5  : r* = 0.3008   (necessary-condition bound r < 1.0610)
+      wt0=0.7  : r* = 0.5178   (necessary-condition bound r < 2.2006)
+      wt0=0.88 : r* = 0.9094   (necessary-condition bound r < 4.3791)
+      wt0=0.98 : r* = 1.7045   (necessary-condition bound r < 8.3886)
+   verdict cases w_min=0.1, wt0=0.1: r=0.1111; bound 2(wt0/r)(1/e+ln(1/(1-wt0))) = 0.8518 < 1  => no instability (proved)
+   verdict cases w_min=0.05, wt0=0.05: r=0.0526; bound 2(wt0/r)(1/e+ln(1/(1-wt0))) = 0.7964 < 1  => no instability (proved)
+
+(4) ordering: onset order vs Delta^2/L^2 and vs length, all pairs L in 2..12, Delta^2 in {6,...,14}
+   onset order agrees with the order of Delta^2/L^2 in 2970/2970 ordered pairs
+   'the shorter corridor breaks first' holds in 1288/1375 pairs with L1 < L2 (fails in 87)
+   with equal Delta^2 it holds in 275/275 pairs (mu_c strictly decreasing in L)

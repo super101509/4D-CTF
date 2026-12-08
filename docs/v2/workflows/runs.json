@@ -1,0 +1,307 @@
+[
+ {
+  "run": "wf_3623a147-3f5",
+  "workflow": "v2-audit-verify",
+  "script": "1-audit-verify.js",
+  "start_utc": "2026-12-07 22:38",
+  "duration_min": 123.6,
+  "agents": 5,
+  "subagent_tokens": 1347289,
+  "tool_calls": 278,
+  "args": null
+ },
+ {
+  "run": "wf_d5da2903-717",
+  "workflow": "v2-theory-core-resume",
+  "script": "4-core-resume.js",
+  "start_utc": "2026-12-08 01:56",
+  "duration_min": 54.0,
+  "agents": 2,
+  "subagent_tokens": 633692,
+  "tool_calls": 341,
+  "args": {
+   "keys": [
+    "T2",
+    "T3"
+   ]
+  }
+ },
+ {
+  "run": "wf_e4297919-f94",
+  "workflow": "v2-theory-core-resume",
+  "script": "4-core-resume.js",
+  "start_utc": "2026-12-08 01:56",
+  "duration_min": 28.0,
+  "agents": 1,
+  "subagent_tokens": 351500,
+  "tool_calls": 126,
+  "args": {
+   "keys": [
+    "T4"
+   ]
+  }
+ },
+ {
+  "run": "wf_286d3d2b-f64",
+  "workflow": "v2-theory-ext-resume",
+  "script": "4-ext-resume.js",
+  "start_utc": "2026-12-08 01:56",
+  "duration_min": 50.5,
+  "agents": 2,
+  "subagent_tokens": 533315,
+  "tool_calls": 332,
+  "args": {
+   "keys": [
+    "T5",
+    "T6"
+   ]
+  }
+ },
+ {
+  "run": "wf_ed9ca2fd-7b6",
+  "workflow": "v2-theory-ext-resume",
+  "script": "4-ext-resume.js",
+  "start_utc": "2026-12-08 01:56",
+  "duration_min": 102.8,
+  "agents": 3,
+  "subagent_tokens": 602987,
+  "tool_calls": 394,
+  "args": {
+   "keys": [
+    "T8",
+    "T7"
+   ]
+  }
+ },
+ {
+  "run": "wf_abad38bc-1f7",
+  "workflow": "v2-assemble",
+  "script": "history/5-assemble.v1.js",
+  "start_utc": "2026-12-08 02:51",
+  "duration_min": 20.7,
+  "agents": 2,
+  "subagent_tokens": 334835,
+  "tool_calls": 227,
+  "args": {
+   "phase": "consistency",
+   "keys": [
+    1,
+    2
+   ]
+  }
+ },
+ {
+  "run": "wf_6a6a2197-e58",
+  "workflow": "v2-assemble",
+  "script": "history/5-assemble.v1.js",
+  "start_utc": "2026-12-08 02:51",
+  "duration_min": 18.6,
+  "agents": 2,
+  "subagent_tokens": 281530,
+  "tool_calls": 260,
+  "args": {
+   "phase": "consistency",
+   "keys": [
+    3,
+    4
+   ]
+  }
+ },
+ {
+  "run": "wf_57b9089c-142",
+  "workflow": "v2-assemble",
+  "script": "history/5-assemble.v1.js",
+  "start_utc": "2026-12-08 02:51",
+  "duration_min": 13.6,
+  "agents": 2,
+  "subagent_tokens": 292719,
+  "tool_calls": 173,
+  "args": {
+   "phase": "consistency",
+   "keys": [
+    5,
+    6
+   ]
+  }
+ },
+ {
+  "run": "wf_71bbb481-287",
+  "workflow": "v2-assemble",
+  "script": "history/5-assemble.v1.js",
+  "start_utc": "2026-12-08 02:51",
+  "duration_min": 15.7,
+  "agents": 1,
+  "subagent_tokens": 223890,
+  "tool_calls": 126,
+  "args": {
+   "phase": "consistency",
+   "keys": [
+    7
+   ]
+  }
+ },
+ {
+  "run": "wf_803339f0-3fb",
+  "workflow": "v2-assemble",
+  "script": "history/5-assemble.v2.js",
+  "start_utc": "2026-12-08 03:12",
+  "duration_min": 46.6,
+  "agents": 2,
+  "subagent_tokens": 694302,
+  "tool_calls": 255,
+  "args": {
+   "phase": "docs",
+   "keys": [
+    "02a",
+    "04a"
+   ]
+  }
+ },
+ {
+  "run": "wf_516ec4ba-02a",
+  "workflow": "v2-assemble",
+  "script": "history/5-assemble.v3.js",
+  "start_utc": "2026-12-08 03:39",
+  "duration_min": 19.8,
+  "agents": 1,
+  "subagent_tokens": 178457,
+  "tool_calls": 143,
+  "args": {
+   "phase": "consistency",
+   "keys": [
+    8
+   ],
+   "extra": {
+    "8": "(1) Pyramid level index Z (reported by the ch6 editor). In ch8 (Def 8.15, Thm 8.16 and its proof, the W-cycle work formula of Prop 8.3 with sums to Z-2 and 2^{Z-1}, and the replacement texts for v2.0) Z is the NUMBER of levels: L=2^{Z-1}, levels z=0,...,Z-1. Everywhere else Z is the TOP-LEVEL INDEX: v2.0 §2.1 writes V_Omega = sum_{z=0}^{Z} N/4^z (levels z=0..Z, so L=2^Z when the apex is one site); ch3 Prop 3.12, ch6 Thm 6.10(b) and Cor 6.11(b), and ch7 Def 7.1 use L=2^Z (ch7 may write p for the top index). Align ch8 with the shared convention (Z = top-level index, levels z=0..Z, L=2^Z) by rewriting every formula that depends on it (exact sums, bounds such as 2c_0/(Z(Z-1)) and 2c_0(1-cos(pi/Z)), q=e^{-2alpha(Z-1)}, S(alpha,Z), the apex index, the work formula), checking each rewritten formula by substitution Z_old = Z_new + 1 (and against the script outputs: L=32 must give the same numbers as before), or, if counting levels is essential somewhere, use a separate symbol for the level count (e.g. n_lev = Z+1) and say that Z keeps its v2.0 meaning. Numerical tables in terms of L are unchanged; a table column labelled with Z (e.g. lambda_2 Z^2) must be relabelled consistently (lambda_2 (Z+1)^2 if it used the old Z). Script variable names need not change, but say once which convention the scripts use. (2) Fast and slow heads (reported by the ch7 editor). ch8 equates 快头 with alpha_tau=0 and 慢头 with alpha_tau>0 (Thm 8.16(i)(ii), the replacement texts for v2.0 §6 item 1 and the IF/summary block around line 448). v2.0 §3.2 (source line 109) splits fast and slow modes by the mass-normalised damping gamma~(z)=gamma(z)/m(z): fast heads have homogeneous gamma~ (alpha_gamma+2 alpha_tau=0, Pe_gyro<~1), slow heads have layered gamma~(z). ch7 §7.3 uses the v2.0 definition. Homogeneous gamma~ does not force alpha_tau=0. Fix ch8 so that its classification is explicitly by the mass exponent alpha_tau (e.g. 'alpha_tau=0 的头（例如 v1.1 的快头 alpha_tau=alpha_gamma=0）' and 'alpha_tau>0 的分层质量头'), and state in one sentence how this relates to v2.0's gamma~ criterion; do not call them 快头/慢头 without that qualification. (3) ch7 cites ch8 only at chapter level for AG-MG solver convergence; after your edits, list in remaining the final numbers and kinds of ch8's two-grid closed form / uniform bound results and refresh-cost results so that ch7 can point to them. (4) The mechanical aids (digest_all.md, crossref.txt, constants_scan.md) were built while ch8 pointed to the draft; use T8/chapter_final.md (the referee-corrected version) as your source, not the draft."
+   }
+  }
+ },
+ {
+  "run": "wf_88c97499-c86",
+  "workflow": "v2-assemble",
+  "script": "history/5-assemble.v4.js",
+  "start_utc": "2026-12-08 04:01",
+  "duration_min": 49.9,
+  "agents": 2,
+  "subagent_tokens": 421315,
+  "tool_calls": 363,
+  "args": {
+   "phase": "docs",
+   "keys": [
+    "01a",
+    "01b"
+   ],
+   "extra": {
+    "01a": "All eight chapters are now final and consistency-edited: use /tmp/claude-0/s/273833691320/scratchpad/v2/final/ch1.md .. ch8.md (not T*/chapter_final.md) and the regenerated final/digest_all.md. ch8 now uses Z = top-level pyramid index (L=2^Z) and classifies heads by the mass exponent alpha_tau. In ch8 Def 8.1(b) the step-0.14 Richardson identification is a V5 additional finding, not D14. Exit bound: Delta4<=0.413 => d_F <= 0.49352735 (rounded up). The documents 02a.md and 04a.md already exist in final/docs/ (v2.0 §1-§4 claims and changes): read them so that your wording of shared items agrees, but do not edit them. Your sibling part 01b is being written in parallel by another agent; write only 01a.md.",
+    "01b": "All eight chapters are now final and consistency-edited: use /tmp/claude-0/s/273833691320/scratchpad/v2/final/ch1.md .. ch8.md (not T*/chapter_final.md) and the regenerated final/digest_all.md. ch8 now uses Z = top-level pyramid index (L=2^Z) and classifies heads by the mass exponent alpha_tau. In ch8 Def 8.1(b) the step-0.14 Richardson identification is a V5 additional finding, not D14. Exit bound: Delta4<=0.413 => d_F <= 0.49352735 (rounded up). The documents 02a.md and 04a.md already exist in final/docs/ (v2.0 §1-§4 claims and changes): read them so that your wording of shared items agrees, but do not edit them. Your sibling part 01a is being written in parallel by another agent; write only 01b.md."
+   }
+  }
+ },
+ {
+  "run": "wf_b5b47319-63f",
+  "workflow": "v2-assemble",
+  "script": "history/5-assemble.v4.js",
+  "start_utc": "2026-12-08 04:01",
+  "duration_min": 60.4,
+  "agents": 2,
+  "subagent_tokens": 483859,
+  "tool_calls": 519,
+  "args": {
+   "phase": "docs",
+   "keys": [
+    "02b",
+    "04b"
+   ],
+   "extra": {
+    "02b": "All eight chapters are now final and consistency-edited: use /tmp/claude-0/s/273833691320/scratchpad/v2/final/ch1.md .. ch8.md (not T*/chapter_final.md) and the regenerated final/digest_all.md. ch8 now uses Z = top-level pyramid index (L=2^Z) and classifies heads by the mass exponent alpha_tau; its results are 8.1-8.23. Exit bound: Delta4<=0.413 => d_F <= 0.49352735 (rounded up). Part 1 (final/docs/02a.md, v2.0 §1-§4.2, 58 claims with ids VB-1..VB-19, VD-1..VD-10, C1-1.., C2-1, C3-1..C3-8, C4-1, C4-2, C5-1, C6-1..C6-3, C7-1..C7-5, C8-1) already exists: continue its numbering (next free C<K>-n numbers per chapter), do not repeat claims it already covers (refer to its id instead), and keep the same verdict wording. Do not edit 02a.md. Write only 02b.md.",
+    "04b": "All eight chapters are now final and consistency-edited: use /tmp/claude-0/s/273833691320/scratchpad/v2/final/ch1.md .. ch8.md (not T*/chapter_final.md) and the regenerated final/digest_all.md and final/suggestions_all.md. ch8 now uses Z = top-level pyramid index (L=2^Z) and classifies heads by the mass exponent alpha_tau; its results are 8.1-8.23. Exit bound: Delta4<=0.413 => d_F <= 0.49352735 (rounded up). Part 1 (final/docs/04a.md, changes to v2.0 §0-§4, 65 entries) already exists: do not repeat its entries (refer to them by id, e.g. 见 §4-3), and keep consistent wording. Do not edit 04a.md. Write only 04b.md."
+   }
+  }
+ },
+ {
+  "run": "wf_e00e998e-771",
+  "workflow": "v2-assemble",
+  "script": "history/5-assemble.v4.js",
+  "start_utc": "2026-12-08 04:01",
+  "duration_min": 44.1,
+  "agents": 1,
+  "subagent_tokens": 311075,
+  "tool_calls": 270,
+  "args": {
+   "phase": "docs",
+   "keys": [
+    "03idx"
+   ],
+   "extra": {
+    "03idx": "All eight chapters are now final and consistency-edited: use /tmp/claude-0/s/273833691320/scratchpad/v2/final/ch1.md .. ch8.md and the regenerated final/digest_all.md (pure definitions in ch2, ch6, ch7, ch8 carry no status label by convention; ch1, ch3, ch4, ch5 label some definitions; say so in the reading guide). ch8 uses Z = top-level pyramid index (L=2^Z), the same as v2.0 and ch3/ch6/ch7, and classifies heads by the mass exponent alpha_tau. Referee reports: /tmp/claude-0/s/273833691320/scratchpad/v2/T1..T8/referee_report.md. Count labels from the chapters themselves (one label per numbered result; 注 1.8.1 counts as a result)."
+   }
+  }
+ },
+ {
+  "run": "wf_d1e49ecc-baf",
+  "workflow": "v2-assemble",
+  "script": "history/5-assemble.v4.js",
+  "start_utc": "2026-12-08 04:55",
+  "duration_min": 53.0,
+  "agents": 4,
+  "subagent_tokens": 897810,
+  "tool_calls": 694,
+  "args": {
+   "phase": "critic_seq",
+   "keys": [
+    "01",
+    "03"
+   ],
+   "extra": {
+    "c01": "All eight chapters are final and consistency-edited: use /tmp/claude-0/s/273833691320/scratchpad/v2/final/ch1.md .. ch8.md (NOT T*/chapter_final.md, which are older) and the regenerated final/digest_all.md. ch8 uses Z = top-level pyramid index (L = 2^Z) and classifies heads by the mass exponent alpha_tau. ch8 Def 8.1(b) (step-0.14 Richardson identification) is a V5 additional finding, not D14. The exact two-grid factor at L=32 is 0.4489140588 (ch8 Thm 8.5, equal to L=16); it supersedes the 0.4487 of the v1.1 review and of the audit. The main session already fixed ch8 so that its §8.9 replacement text for v2.0 §6 item 3 no longer contains the NP-hard phrase (now consistent with the A06 recommendation) and updated the A06 entry accordingly. Document 01 was merged from two parts written in parallel (V1-V4 and V5-V8); check that the two halves use the same conventions (status words, citation format, label names) and that the intro and the '总表' statement-count line still match the table after your edits (the count line must be recomputed if you change any status). Do not edit 02/03/04 or the chapters; report problems in them under unresolved.",
+    "k01": "Same notes as for the first critic: chapters are final in /tmp/claude-0/s/273833691320/scratchpad/v2/final/ch1.md .. ch8.md (not T*/chapter_final.md); ρ_TG(L=32) = 0.4489140588; ch8 §8.9 no longer contains the NP-hard phrase. Keep the '共 37 条。v2.0 状态统计：…' count line consistent with the table if statuses change. Do not edit other documents or the chapters; report problems in them under unresolved.",
+    "c03": "All eight chapters are final in /tmp/claude-0/s/273833691320/scratchpad/v2/final/ch1.md .. ch8.md (NOT T*/chapter_final.md) with the regenerated final/digest_all.md. The main session changed three things in the chapters after the index was written: (1) ch8 Prop 8.23 item 6 now notes its correspondence to review item (A06); (2) ch8 §8.9 replacement text for v2.0 §6 item 3 no longer contains the NP-hard phrase and states instead that no claim is made about the landscape's complexity or barrier scaling (A06); (3) ch8's replacement text after Prop 8.18 now carries the full lower bound min(l0/(1+2 rho l0), 1/(2 nu_1)). The index's (A06) paragraph was updated accordingly; check it. Document 03 is the index only (it links to chapters/chK.md, which will sit next to it in the repository as docs/v2/chapters/chK.md; the chapter files you read are final/chK.md). Do not edit the chapters or other documents; report problems in them under unresolved.",
+    "k03": "Same notes as for the first critic of 03: chapters are final in /tmp/claude-0/s/273833691320/scratchpad/v2/final/ch1.md .. ch8.md (not T*/chapter_final.md). Recount labels directly from the chapters (expected 189 numbered results: 121 已证明, 10 数值支持, 17 需作者补充定义, 24 已更正, 17 unlabelled definitions; 注 1.8.1 counted as one result) and fix the index if your count differs, explaining the difference. Do not edit the chapters or other documents; report problems in them under unresolved."
+   }
+  }
+ },
+ {
+  "run": "wf_1d7e8d77-08d",
+  "workflow": "v2-assemble",
+  "script": "history/5-assemble.v4.js",
+  "start_utc": "2026-12-08 05:03",
+  "duration_min": 40.8,
+  "agents": 4,
+  "subagent_tokens": 880621,
+  "tool_calls": 660,
+  "args": {
+   "phase": "critic_seq",
+   "keys": [
+    "02",
+    "04"
+   ],
+   "extra": {
+    "c02": "All eight chapters are final in /tmp/claude-0/s/273833691320/scratchpad/v2/final/ch1.md .. ch8.md (NOT T*/chapter_final.md, which are older) with the regenerated final/digest_all.md. After the document was written, the main session made these chapter edits (the document must follow them): (1) ch8 xi=100: generic dense-block accounting at L=32 is 0.97x (uniform) and 2.15x (scrambled), 0.62-2.15x over L=32-256; canonical accounting 4.11x, quoted as 4.1x (never 4.0x or 1.0-2.2x); (2) ch8 Haar: kappa_it is 24.1-32.3x as printed in v1.1 Table 11, 32.6x recomputed from 2412/74; kappa_cyc 45.5-61.5x; (3) ch8 §8.9 replacement text for v2.0 §6 item 3 no longer contains the NP-hard phrase; it now says SPD preconditioning preserves critical points and Morse indices, the deterministic preconditioned flow cannot cross barriers above the initial level, and no claim is made about the landscape's complexity or barrier scaling (A06) - update any quote of the old text (entry C8-8); (4) ch2's FP32 replacement texts now say the v2.0 schedule has no rigorous rounding model while the three-shell schedule is covered by ch5 Thm 5.18(iii) in the standard rounding model; (5) ch4 §4.9 rows are now labelled 'v2.0 §5 第 k 条', and mechanism 1A is rated 部分有误 there; (6) the exact two-grid factor at L=32 is 0.4489140588 (ch8 Thm 8.5), superseding 0.4487 in the audit. Never quote the author's local file paths (c:\\..., file:///c:/...); write 作者本机路径（file:///…） instead. The document was merged from two parts written in parallel (§1-§4.2 and §4.3-§10): check that ids are unique, that the parts use the same verdict words, and that the '共 125 条。结论统计：…' count line matches the table after your edits (recompute it if any verdict changes). Literature citations with author names (e.g. Reingold, Jerrum) are allowed. Do not edit other documents or the chapters; report problems in them under unresolved.",
+    "k02": "Same notes as for the first critic of 02 (final chapters in final/ch*.md; ch8 xi=100 figures 4.1x canonical, 0.97x/2.15x generic at L=32; Haar kappa_it 24.1-32.6x with the printed 32.3x noted; ch8 §8.9 has no NP-hard phrase; no local author paths). Keep the count line consistent. Do not edit other documents or the chapters.",
+    "c04": "All eight chapters are final in /tmp/claude-0/s/273833691320/scratchpad/v2/final/ch1.md .. ch8.md (NOT T*/chapter_final.md) with the regenerated final/digest_all.md and final/suggestions_all.md. After the document was written, the main session (a) updated 04a entries §2-11, §2-12 and §3-7 to the final ch8 (Prop 8.22 full layer conditions; Thm 8.21: leading-order equality of the right-hand sides with numerically O(a) relative error, trajectory convergence not claimed; Prop 8.18 with the full lower bound min(l0/(1+2 rho l0), 1/(2 nu_1))), (b) elided the author's local paths (never quote c:\\... or file:///c:/...; write 作者本机路径（file:///…）), and (c) edited chapters: ch8 xi=100 generic accounting at L=32 is 0.97x (uniform) / 2.15x (scrambled), canonical 4.1x (never 4.0x or 1.0-2.2x); ch8 Haar kappa_it 24.1-32.6x (v1.1 Table 11 prints 32.3x); ch8 §8.9 replacement text for v2.0 §6 item 3 no longer has the NP-hard phrase (see the A06 entry of 01-对照审计.md for the agreed wording); ch2 FP32 replacement texts point to ch5 Thm 5.18(iii) for the three-shell schedule; ch4 §4.9 rows are labelled 'v2.0 §5 第 k 条'. The exact two-grid factor at L=32 is 0.4489140588 (ch8 Thm 8.5), superseding the audit's 0.4487. The document was merged from two parts written in parallel (§0-§4 and §5-§10 plus the v1.1 items): check that ids are unique, that entries in the second part that refer to the first ('见 §4-3') point to existing entries, that there are no duplicate or contradictory replacement texts across the parts, and that the '共 156 条。修改类型统计：…' count line matches the table after your edits. Do not edit other documents or the chapters; report problems in them under unresolved.",
+    "k04": "Same notes as for the first critic of 04 (final chapters in final/ch*.md; the main-session edits listed there; no local author paths; ch8 figures 4.1x / 0.97x / 2.15x / Haar 24.1-32.6x; ch8 §8.9 without the NP-hard phrase). Keep the count line consistent with the table. Do not edit other documents or the chapters."
+   }
+  }
+ },
+ {
+  "run": "wf_2f221f6b-fe1",
+  "workflow": "v2-assemble",
+  "script": "5-assemble.js",
+  "start_utc": "2026-12-08 05:53",
+  "duration_min": 27.7,
+  "agents": 2,
+  "subagent_tokens": 400365,
+  "tool_calls": 384,
+  "args": {
+   "phase": "final",
+   "keys": [
+    "xdoc",
+    "readme"
+   ],
+   "extra": {
+    "xdoc": "A. The chapters are final. After the per-document critics started, the main session edited the chapters as listed below. Every document that quotes or paraphrases these passages must now match the chapter text exactly.\n 1. ch8 §8.9, replacement for v2.0 §6 item 1. The ξ=100 sentence now reads \"独立 W-cycle 相对神谕 Chebyshev 的 flop 比为 4.1×（规范稀疏记账；通用稠密块记账为 0.97×（均匀）与 2.15×（搅乱）），并随 L 下降\". A new clause covers α_τ<0: \"$\\alpha_\\tau<0$ 的头 $\\lambda_2=\\Theta(1/\\log L)$，但 $\\lambda_{\\max}$ 按 $L^{2|\\alpha_\\tau|/\\ln2}$ 增长\". No document may give \"约 4×\", \"4.0×\" or \"1.0–2.2×\" for ξ=100. The values are: 4.11× canonical (quoted as 4.1×); 0.97× (uniform) and 2.15× (scrambled) generic dense-block at L=32; 0.62–2.15× over L=32–256.\n 2. ch8 §8.9, replacement for v2.0 §6 item 3 (Haar). κ_it now reads \"24.1–32.3×（v1.1 Table 11 印刷值，Mode II，$\\kappa_{\\rm it}$，裸基线另行注明；按 2412/74 重算上端为 32.6×）\". κ_cyc stays 45.5–61.5× (Table 4, Mode I). Update the quotes in: 01 (A06 建议修改; k01 already did this — verify); 02 (C8-8 更正后的表述, and its table row if needed); 04 (§6 item 3 改为, about line 743).\n 3. ch7 §7.4, replacement text for 6B (Theorem 7.24). It now reads \"6B（定理 7.24）：冗余粗/细坐标的重分裂零坐标功 ⇔ $\\mathbb M=A^TM_{ff}A$ ⇔ $M_{fc}=M_{ff}P$ 且粗层 Schur 补 $S=0$（两个条件缺一不可）；细层块取物理质量 $M_{ff}=M_0$（即 $K_{\\rm red}(w)=\\tfrac12\\|Aw\\|^2_{M_0}$）时即 $\\mathbb M=A^TM_0A$。\" Update 02 (the 6B entry that quotes the chapter text, about line 850). Update 04 (§6 6B 改为, about line 731): write the condition with $M_{ff}$, add the $M_{ff}=M_0$ premise, and use the Schur complement $S=M_{cc}-M_{cf}M_{ff}^{-1}M_{fc}$. 04's Formulation B entry (about line 1063) may keep \"$\\mathbb M=A^TM_0A$\" because the block-diagonal case has $M_{ff}=M_0$, but keep the wording consistent.\n 4. ch1: the tight chordal decoding radius is $\\sqrt{4-2\\sqrt2}=1.0823922$. 1.0824 rounds a sufficient radius up and must not be used as the radius. ch1's replacement text item (5) now says \"=1.0823922\". Update 04 (§4.2 item 2 (5), about line 543) and any other 1.0824.\n 5. ch1/ch2 rounding rules:\n    - An upper bound derived from Δ4 ≤ 0.960 is $d_F\\le0.9683392$ (exact 0.96833918…). 0.968339 is below the exact value, so it is not a valid upper bound; as an approximate value, \"≈0.968339\" is fine.\n    - Chord slope $s_{\\rm opt}/\\varepsilon_{\\rm prov}=1.0903722063$. v2.0's 1.090373 is a valid rounded-up upper constant but is never attained.\n    - s_exit,conv = 0.4543786962. A lower bound must be written ≥0.4543786, not ≥0.4543787.\n    - Orthogonal-case bound: $d_F\\le0.49352735$ (Q); with ε4 it is 0.4935848.\n 6. ch2: \"β ≤ 2.19×10^{-5} ⇒ θmax<20°\" holds for the three-shell schedule. The v2.0 schedule is verified only at β = 2×10^{-5} (bound 19.99954°). Any document that states the 2.19e-5 budget must carry this qualifier.\n 7. ch5 (Theorem 5.9, Table 5.2, item (4) of the §5.9 replacement text) now says: \"有向图带二进制长度界时 PSPACE-完全（Jerrum 1985），无向图带二进制长度界时属于 PSPACE 且 NP-难，是否 PSPACE-难未定（文献待核）\". The wording is now uniform in ch5: \"是否 PSPACE-难未定（文献待核）\", never \"尚未确定\" or \"PSPACE-难性文献待核\". ch5 §5.10 adds a lead to a 2026 preprint (Lohrey and Thumm, arXiv:2609.26307); it is not verified and must not be stated as a result. Update 01: the A04 建议修改 quotes (about line 360) were updated by k01 to the intermediate wording \"尚未确定\"; make them match ch5 line 675 exactly. Update 02: the C5-9 table row (about line 119, \"仅带二进制长度界时 PSPACE-完全\") and the quote (about line 791 or 827). Check 04 (about lines 687, 990 and 1177) against the same wording. 03 already matches.\n 8. ρ_TG(L=32) = 0.4489140588, which supersedes the old 0.4487; sup B1 = 0.500937.\nB. Other known inconsistencies:\n - 01, D18/H36 paragraph (about line 323): \"工作量归一化后约为 4–10× 与 14–29×\". ch8 says 均匀约 4–11×、搅乱约 14–29×.\n - 04, Table 5 B2 replacement (about line 1111): \"可在多项式步内模拟线性空间的确定性 CA/TM\" is ambiguous, because it reads like DSPACE(n)⊆P. Make it consistent with the E19 suggestion in 01 (k01 rewrote it as the ch5 命题 5.11 version with its premises: membership in DTISP(poly(n),O(n)) only if the update map is O(n)-space/poly(n)-time computable; simulating linear-space CA/TM needs a completed CA embedding).\n - No reference to the pre-merge part files (01a, 01b, 02a, 02b, 04a, 04b, 03idx) may remain. The shipped names are 01-对照审计.md, 02-新主张核验.md, 03-理论完善稿.md and 04-v2.0修改清单.md. The part files themselves are not shipped; do not edit them.\n - No local file path of the author (file:///…, c:/…, Windows user folders) may appear. Refer to the outline as source/4D-CTF_v2.0_完整理论总纲.md and write elided links as file:///….\n - VC-6b keeps the verdict 有误. The main session decided this; do not change it.\nC. After your edits, recompute the count line at the top of 01, 02 and 04 from the summary table:\n - 01: 37 items, by status;\n - 02: 130 claims (after k02), by verdict;\n - 04: entries, by type.\nD. Left open by the critic of 04 (k04):\n - 04 §1-5 and §8-1 say \"O(1) 内存只适用于 comp 中心化 R-GEP\". No chapter theorem or script supports an O(1) memory claim, and §8-3 asks the author to supply a basis. Reword §1-5 and §8-1 so that they do not assert O(1) memory themselves: say that v2.0's O(1) memory claim has no stated basis (see §8-3), and that even if it is supported it applies only to comp-centred R-GEP. Make 02 consistent with this if it says anything about O(1) memory.\n - 04 §8-5 quotes 1539–12831×; 02 quotes 1538.7–12830.8× (both from 第 6 章). This is only a rounding difference. Write 04 as \"约 1539–12831×\" or use the unrounded values, so that a reader sees they are the same numbers.\nE. The second critic of 02 (k02) added five claims, X-1 … X-5, so 02 now has 130 entries. It also added notes to C4-1 (the parity slot is 0-based) and C8-4 (N_v is undefined in v2.0). 04 has no matching change items yet. Add them to 04 as new entries in the right sections, each with 原文要点 / 改为 / 依据 like the existing entries, and update 04's summary table and count line:\n - X-2 (§2.1, AG-MG decoupling with n_c=2d_h): \"正交解耦\" holds for exact solves (第 7 章 命题 7.23, 定理 7.22). No bound for a finite PCG tolerance exists. The text must say so.\n - X-3 (§2.2 sig row, γ*_sig=2√α_sig): state the conditions — unit mass (with mass m the value is 2√(α_sig m)), κ_ij=0, U^sig frozen, α_sig defined via A_i^sig=α_sig I. \"零 ISI\" is only the ε_ISI design rule.\n - X-4 (§2.2 comp row, μ_disc^comp=0 \"100% 保留 R-GEP 梯度\"): this removes only the O(1/μ_disc) attenuation from the crystal potential. \"100%\" holds by construction and does not mean unbiased; R-GEP keeps its O(β²) bias (02 C6-9).\n - C8-4: ask v2.0 to define N_v (number of test vectors: 2d_h for Mode I, 2d_h+4 for Mode II), in the §6 entry that quotes N_v (§6-3 or §6-4).\n - X-1 (文首 positioning claim, 部分有误) and X-5 (§9 lifecycle S1/S2 unloaded, 定义不足): check that 04 covers them, X-5 via §9-1 (k02 says it already agrees) and X-1 via an entry on the header or labels. Add a short entry if X-1 is not covered.\n Also make sure 01 and 03 do not cite \"125 条\" for 02 any more (the count is now 130).\nF. The main session elided the author's local paths in 01 (A08 section, v2.0 现状). The text now reads \"以作者本机的本地链接（`file:///…`）列出五套脚本（如 `exp_write_suite.py`）\" and \"指向作者本机的论文目录\". Do not reintroduce paths.\nG. Every new entry or edit must keep the documents in plain, precise Chinese, keep each fact in one place where possible (cross-reference instead of repeating), and keep numbers exact copies of the chapters.",
+    "readme": "- The xdoc agent edits the four documents while you run. The README counts were filled in from the documents' count lines just before this run. If a count in the README differs from a document's current count line, set the README to the document's current value and list the change in your findings. The main session recounts after both of you finish.\n- Facts to check against (all from the final chapters):\n  - (3.27) of v1.1 is the special case φ=π/8 of Conjecture 1.23. Conjecture 1.23 and Conjecture 2.16 are the same proposition. Theorem 1.5 gives 97.707% of the right-hand side of (3.27). The README must not call (3.27) proved.\n  - Theorem 5.9, scalable S_k with unbounded walks: undirected → P; directed and strongly connected → P; general directed → NP-complete.\n  - Theorem 5.9 with a binary length bound: directed → PSPACE-complete (Jerrum 1985); undirected → in PSPACE and NP-hard, with PSPACE-hardness open. A unary length bound gives NP-complete.\n  - Theorem 5.5: the fixed-group walk is L-complete in the default declared domain; it is NL-complete when the graph is directed or H binds.\n  - ξ=100: 4.1× canonical (4.11×); 0.97× (uniform) and 2.15× (scrambled) generic dense-block at L=32; 0.62–2.15× over L=32–256.\n  - Haar: κ_it is 24.1–32.3× as printed in v1.1 Table 11 (32.6× when recomputed from 2412/74); κ_cyc is 45.5–61.5× (Table 4).\n  - Work-normalised generic speedups: uniform ≈ 4–11×, scrambled ≈ 14–29×. Canonical: 39.9/28.4/20.9/25.1×.\n  - ρ_TG(L=32) = 0.4489140588; the earlier review's 0.4487 is superseded.\n  - Decoding radius √(4−2√2) = 1.0823922.\n  - Δ4 ≤ 0.960 ⇒ d_F ≤ 0.9683392. Chord slope 1.0903722063; v2.0's 1.090373 is a valid rounded-up upper constant.\n  - β ≤ 2.19e-5 ⇒ θmax < 20° holds for the three-shell schedule only; the v2.0 schedule is verified only at β = 2e-5 (19.99954°).\n  - Speedup notions: κ_cyc, κ_it, κ_work, κ_wall.\n- Label counts over the 189 numbered results: 121 【已证明】, 10 【数值支持，未证明】, 17 【需作者补充定义】, 24 【v2.0 原陈述有误，已更正】, and 17 definitions without a label.\n- Scripts: 142 runnable (a *.py with a same-name *.log) plus 12 imported helper modules, 154 *.py in total.\n- Privacy: no personal name, e-mail, local path of the author (file:///c:/…) or model name may appear in the README.\n- ch5 wording for the open case is now uniform: the undirected binary-length case is \"属于 PSPACE 且 NP-难，是否 PSPACE-难未定（文献待核）\". ch5 §5.10 records an unverified lead to a 2026 preprint (Lohrey and Thumm, arXiv:2609.26307); the README must not present it as a result.\n- The README sits at docs/v2/README.md. Links into ../paper-review/ or ../HANDOFF.md (outside docs/v2) are allowed if the file exists under /home/user/4D-CTF/docs/."
+   }
+  }
+ }
+]

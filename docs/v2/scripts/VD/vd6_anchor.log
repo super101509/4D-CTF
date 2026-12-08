@@ -1,0 +1,24 @@
+=== (1) log-det anchor ===
+ c=1.1: closed form peak angle arccos(-1/c) = 155.3800 deg, peak torque/mu = 1/sqrt(c^2-1) = 2.18218, valley curvature (Frobenius) mu/(2(c+1)) = 0.23810
+ c=1.5: closed form peak angle arccos(-1/c) = 131.8103 deg, peak torque/mu = 1/sqrt(c^2-1) = 0.89443, valley curvature (Frobenius) mu/(2(c+1)) = 0.20000
+ c=3.0: closed form peak angle arccos(-1/c) = 109.4712 deg, peak torque/mu = 1/sqrt(c^2-1) = 0.35355, valley curvature (Frobenius) mu/(2(c+1)) = 0.12500
+ d=2: peak of dE/dtheta at 155.3800 deg (value 2.18218 = 1/sqrt(c^2-1) = 2.18218); Hessian eigs in [0.238095, 0.238095] vs mu/(2(c+1)) = 0.238095
+ d=3: peak of dE/dtheta at 155.3798 deg (value 2.18218 = 1/sqrt(c^2-1) = 2.18218); Hessian eigs in [0.238095, 0.238095] vs mu/(2(c+1)) = 0.238095
+ d=4: peak of dE/dtheta at 155.3800 deg (value 2.18218 = 1/sqrt(c^2-1) = 2.18218); Hessian eigs in [0.238095, 0.238095] vs mu/(2(c+1)) = 0.238095
+ d=6: peak of dE/dtheta at 155.3804 deg (value 2.18218 = 1/sqrt(c^2-1) = 2.18218); Hessian eigs in [0.238095, 0.238095] vs mu/(2(c+1)) = 0.238095
+ d=8: peak of dE/dtheta at 155.3800 deg (value 2.18218 = 1/sqrt(c^2-1) = 2.18218); Hessian eigs in [0.238095, 0.238095] vs mu/(2(c+1)) = 0.238095
+ multi-plane weights (t1,t2)=(1.000,0.000): peak of dE/dtheta along the geodesic at theta = 155.380 deg (largest plane angle 155.380 deg)
+ multi-plane weights (t1,t2)=(0.707,0.707): peak of dE/dtheta along the geodesic at theta = 219.741 deg (largest plane angle 155.380 deg)
+ multi-plane weights (t1,t2)=(0.900,0.436): peak of dE/dtheta along the geodesic at theta = 173.443 deg (largest plane angle 156.098 deg)
+
+=== (2) E_disc = (mu/4)(d - sum U^4): global minimum set and random-start descent ===
+ d=3: 150 random starts, step 0.5: 150 ended in B_d^+ (E_disc < 1e-8: 150), 0 elsewhere (max final |grad| = 1.0e-10)
+ d=4: 150 random starts, step 0.5: 150 ended in B_d^+ (E_disc < 1e-8: 150), 0 elsewhere (max final |grad| = 9.9e-11)
+ d=5: 150 random starts, step 0.5: 150 ended in B_d^+ (E_disc < 1e-8: 150), 0 elsewhere (max final |grad| = 1.0e-10)
+ d=6: 150 random starts, step 0.5: 150 ended in B_d^+ (E_disc < 1e-8: 150), 0 elsewhere (max final |grad| = 1.0e-10)
+ d=8: 150 random starts, step 0.5: 150 ended in B_d^+ (E_disc < 1e-8: 150), 0 elsewhere (max final |grad| = 9.8e-11)
+
+=== (3) Wilson term beta (d - tr(H_p H_base^T)) ===
+ H_base central -I            : E(base point v0) = 4.058072, E(base point v1) = 4.058072, E after gauge g at v0 (H_base fixed) = 4.058072
+ H_base non-central R(40 deg) : E(base point v0) = 3.718012, E(base point v1) = 4.010370, E after gauge g at v0 (H_base fixed) = 4.065956
+ non-negativity: d - tr(H Hb^T) = ||H - Hb||_F^2 / 2 >= 0, zero iff H = Hb: True

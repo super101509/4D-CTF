@@ -1,0 +1,19 @@
+=== A. reading R-a: one cell, children quartic lam/4(|x|^2-1)^2 (lam = 1), parent slot y with mass a
+  a=-0.50: min over t of E(children = eps*s, y = t*s) for s = 1,10,100,1000: [-5.000e-01  9.751e+03  9.998e+07  1.000e+12] ; E(y = 1000, x = 0) = 2.5e+05  -> bounded below
+  a=-0.90: min over t of E(children = eps*s, y = t*s) for s = 1,10,100,1000: [-3.250e+00  9.476e+03  9.995e+07  1.000e+12] ; E(y = 1000, x = 0) = 5e+04  -> bounded below
+  a=-0.99: min over t of E(children = eps*s, y = t*s) for s = 1,10,100,1000: [-4.375e+00  9.364e+03  9.994e+07  1.000e+12] ; E(y = 1000, x = 0) = 5e+03  -> bounded below
+  a=-1.01: min over t of E(children = eps*s, y = t*s) for s = 1,10,100,1000: [-4.625e+00  9.338e+03  9.993e+07  1.000e+12] ; E(y = 1000, x = 0) = -5e+03  -> UNBOUNDED
+  a=-1.50: min over t of E(children = eps*s, y = t*s) for s = 1,10,100,1000: [-1.075e+01  8.726e+03  9.987e+07  1.000e+12] ; E(y = 1000, x = 0) = -2.5e+05  -> UNBOUNDED
+
+=== B. reading R-b: positive-definiteness threshold a*(Z) for A^(1) = a I (c^2 w = 1)
+  alpha0=1: Z=1: tree -0.800000 / chain -0.800000 | Z=2: tree -0.524375 / chain -0.524375 | Z=3: tree -0.420901 / chain -0.420901 | Z=4: tree -0.368455 / chain -0.368455 | Z=5: tree -0.337555 / chain -0.337555
+     chain Z=10, 20, 40: -0.281006 -0.259612 -0.252711  (deep limit -c^2 w/4 = -0.25; one level with alpha0 -> inf: -c^2 w = -1)
+  alpha0=100: Z=1: tree -0.997506 / chain -0.997506 | Z=2: tree -0.608666 / chain -0.608666 | Z=3: tree -0.464221 / chain -0.464221 | Z=4: tree -0.393810 / chain -0.393810 | Z=5: tree -0.353746 / chain -0.353746
+     chain Z=10, 20, 40: -0.284409 -0.260192 -0.252796  (deep limit -c^2 w/4 = -0.25; one level with alpha0 -> inf: -c^2 w = -1)
+
+=== C. slot-1 lemma (R-b): sum_{z>=1} S_z <= 4 sum_P |y_P - m_P|^2 + S_0, d = 3, random rotations
+  300 random configurations (Z = 1..4; half with Jensen-equality rotations): min ratio = 1.3049 (lemma: >= 1)
+  extreme configuration y_P = 2 m_P with Jensen equality, Z=1: ratio = 2.000000 (predicted (Z+1)/Z = 2.000000)
+  extreme configuration y_P = 2 m_P with Jensen equality, Z=2: ratio = 1.500000 (predicted (Z+1)/Z = 1.500000)
+  extreme configuration y_P = 2 m_P with Jensen equality, Z=3: ratio = 1.333333 (predicted (Z+1)/Z = 1.333333)
+  extreme configuration y_P = 2 m_P with Jensen equality, Z=4: ratio = 1.250000 (predicted (Z+1)/Z = 1.250000)

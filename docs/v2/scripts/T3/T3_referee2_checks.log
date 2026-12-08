@@ -1,0 +1,15 @@
+=== Part A: sub-step condition of T3_pyramid_surge.py in variants A and D ===
+s_opt = 0.5338516403, eps_prov = 0.4896049605; h_hat = eta*dt*mu = 1.600e-03 (Prop. 3.6 needs h_hat <= h_hat_max(eps); h_hat_max(0.05) = 0.526231)
+  horizontal / Slot-0 (eps 0.0125): rigorous bound eta*dt*mu*(s_opt + eps/sqrt2) = 8.683e-04; with measured max d_F = 0.00852335: 2.778e-05;  s_-(eps) = 0.0088398;  threshold 0.02
+  Slot-1, reading S (eps 0.021875): rigorous bound eta*dt*mu*(s_opt + eps/sqrt2) = 8.789e-04; with measured max d_F = 0.00788127: 3.736e-05;  s_-(eps) = 0.0154729;  threshold 0.02
+  coarse Slot-1 links, variant D (eps 0.05): rigorous bound eta*dt*mu*(s_opt + eps/sqrt2) = 9.107e-04; with measured max d_F = 0.0353815: 1.132e-04;  s_-(eps) = 0.0354145;  threshold 0.02
+
+=== Part B: F29 mechanism 2 alone (coarse Slot-1 link, alpha_1 = 0) vs alpha_1 = 1, saturated, no 5A ===
+alpha_1 = 0.0: max over scan of max|phi|/r_bound = 1.015982 at (lam, c2w, wc, R) = (4.0, 2.0, 10.0, 3.0); after Newton polish ratio = 1.015982, |grad| = 2.3e-08, min Hessian eig = +1.9072, Slot-1 residuals |r_A| = 0.6920
+alpha_1 = 1.0: max over scan of max|phi|/r_bound = 1.014601 at (lam, c2w, wc, R) = (4.0, 8.0, 10.0, 1.0); after Newton polish ratio = 1.014601, |grad| = 1.3e-08, min Hessian eig = +1.5069, Slot-1 residuals |r_A| = 0.4857
+
+=== Part C: Gibbs normalisability of a free Slot-1 variable (lambda_1 = alpha_1 = 0) ===
+d=1, reading S: Z(L)/L^d for L = 1e1, 1e2, 1e3, 1e4: 1.315852, 1.223885, 1.214149, 1.213170  (-> omega e^(-beta kappa R^2/2)/d = 1.213061 > 0, so Z(L) grows like L^d: not normalisable)
+d=1, reading U: Z(inf) = 2.506628  (closed form (2 pi/(beta kappa))^(d/2) = 2.506628)
+d=2, reading S: Z(L)/L^d for L = 1e1, 1e2, 1e3, 1e4: 1.952017, 1.906376, 1.905486, 1.905472  (-> omega e^(-beta kappa R^2/2)/d = 1.905472 > 0, so Z(L) grows like L^d: not normalisable)
+d=2, reading U: Z(inf) = 6.283185  (closed form (2 pi/(beta kappa))^(d/2) = 6.283185)

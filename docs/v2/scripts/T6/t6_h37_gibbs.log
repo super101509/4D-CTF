@@ -1,0 +1,31 @@
+=== Part A: one comp edge, E(q) = c2/2 (w_min + dw sigma(q)) S + mu_w KL(sigma(q)||sigma(q0)) [+ kq/2 (q-q0)^2]
+  E(+inf) = 1.383710, E(-inf) = 1.733710  (bounded => exp(-E/T) >= 0.0840 > 0 for all q)
+  kappa_q = 0.0  : Z_R for R = 10,100,1e3,1e4 = 4.4904, 24.5193, 224.8045, 2227.6568
+  kappa_q = 0.05 : Z_R for R = 10,100,1e3,1e4 = 3.1288, 3.1373, 3.1373, 3.1373
+  kappa_q = 1.0  : Z_R for R = 10,100,1e3,1e4 = 1.3888, 1.3888, 1.3888, 1.3888
+  kappa_q = 0.05 : exact stationary E[(q-q0)^2] = 6.0426 (finite)
+  kappa_q = 1.0  : exact stationary E[(q-q0)^2] = 0.5187 (finite)
+  Langevin kappa_q=0.0 : t=  100 <(q-q0)^2>=   78.32 frac|q|>10=0.20; t=  500 <(q-q0)^2>=  407.45 frac|q|>10=0.47; t= 1000 <(q-q0)^2>=  963.33 frac|q|>10=0.60; t= 2000 <(q-q0)^2>= 2114.39 frac|q|>10=0.74
+  Langevin kappa_q=0.05: t=  100 <(q-q0)^2>=    6.55 frac|q|>10=0.01; t=  500 <(q-q0)^2>=    6.72 frac|q|>10=0.00; t= 1000 <(q-q0)^2>=    6.07 frac|q|>10=0.01; t= 2000 <(q-q0)^2>=    5.64 frac|q|>10=0.00
+  compactified gate: Z_p = int_0^1 e^{-E(p)/T} dp = 0.511133 ; same in q with Jacobian sigma'(q): 0.511133
+    effective q-potential E - T ln sigma'(q) at q=  5.0: 4.8151  (~ T|q| = 3.5000 + const)
+    effective q-potential E - T ln sigma'(q) at q= 20.0: 15.3837  (~ T|q| = 14.0000 + const)
+    effective q-potential E - T ln sigma'(q) at q= 40.0: 29.3837  (~ T|q| = 28.0000 + const)
+
+=== Part B: score-covariance identity dJ/dtheta = -(1/T) Cov(L, d_theta E) on state (phi,q) in R^2, theta = q_base
+  kappa_q=0.5  box |q|<=40.0 : FD dJ/dtheta = +0.20728687 ; -(1/T)Cov = +0.20728687 ; |diff| = 1.58e-10
+  kappa_q=0.05 box |q|<=120.0: FD dJ/dtheta = +0.27627156 ; -(1/T)Cov = +0.27627156 ; |diff| = 4.46e-10
+  kappa_q = 0 (v2.0 as written): truncated boxes |q|<=R are proper measures, but the R -> inf limit is a
+  mixture of the two saturated gates; finite-q states get vanishing weight:
+    R=    20: P_R(|q|<5) = 0.6099, J_R = 1.794912, dJ_R/dtheta = +0.492227
+    R=   200: P_R(|q|<5) = 0.1088, J_R = 1.801201, dJ_R/dtheta = +0.766640
+    R=  2000: P_R(|q|<5) = 0.0118, J_R = 1.802418, dJ_R/dtheta = +0.819470
+    analytic saturated-gate mixture: J_inf = 1.802566, dJ_inf/dtheta = +0.825894
+
+=== Part C: other candidate non-normalisable directions in v2.0
+  slot-1 (m=0), ball radius    5.0: Z_unsat = 19.3444 (Gaussian limit 19.3444) ; Z_sat = 2.5887e+03 (>= vol(B_R) e^{-cw Rz^2/2T}, ~R^4)
+  slot-1 (m=0), ball radius   20.0: Z_unsat = 19.3444 (Gaussian limit 19.3444) ; Z_sat = 6.6059e+05 (>= vol(B_R) e^{-cw Rz^2/2T}, ~R^4)
+  slot-1 (m=0), ball radius   80.0: Z_unsat = 19.3444 (Gaussian limit 19.3444) ; Z_sat = 1.6908e+08 (>= vol(B_R) e^{-cw Rz^2/2T}, ~R^4)
+  slot-1 (m=0), ball radius  320.0: Z_unsat = 19.3444 (Gaussian limit 19.3444) ; Z_sat = 4.3283e+10 (>= vol(B_R) e^{-cw Rz^2/2T}, ~R^4)
+  E_cell + on-site along the ray x_r = t (all three literals): quadratic alpha=1 only  : 1.5 12.5 58.9 -1.7e+03 -1.06e+05
+  E_cell + on-site along the ray x_r = t (all three literals): quartic lambda=4        : 0 191 2.93e+04 2.42e+06 3e+08

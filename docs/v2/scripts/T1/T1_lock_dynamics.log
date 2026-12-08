@@ -1,0 +1,38 @@
+=== Part A: worst admissible torque (outward radial, ||tau|| = eps/sqrt2), start on dB(I, s_opt) ===
+  s_opt = 0.5338516409, eps_prov = 0.4896049605; h = 0.005, T = 15, 8 starts (d = 3,4,6,8)
+  eps=0.4800: max_t r(t) - s_opt = +1.110e-16; max final r = 0.456928; s_-(eps) = 0.468605; decoder==I throughout: True
+  eps=0.4895: max_t r(t) - s_opt = +1.110e-16; max final r = 0.486366; s_-(eps) = 0.527091; decoder==I throughout: True
+  eps=0.4950: max_t r(t) - s_opt = +3.331e-16; max final r = 0.509898; (eps >= eps_prov: Theorem 1.8 silent); decoder==I throughout: True
+  eps=0.4990: max_t r(t) - s_opt = +1.110e-16; max final r = 0.533331; (eps >= eps_prov: Theorem 1.8 silent); decoder==I throughout: True
+  eps=0.5500: max_t r(t) - s_opt = +2.266e+00; max final r = 2.801187; (eps >= eps_prov: Theorem 1.8 silent); decoder==I throughout: False
+  [time 6.7s]
+
+=== Part B: rank-1 coupled link, frozen matter, kappa|x||y| = eps (mu = 1); equilibrium offsets ===
+  eps= 0.0125: max equilibrium offset = 0.0088234 (coordinate psi*=5pi/8 cases: 0.0081862) <= s_-(eps) = 0.0088398;  eps/sqrt2 = 0.0088388
+  eps= 0.3000: max equilibrium offset = 0.2215863 (coordinate psi*=5pi/8 cases: 0.2201550) <= s_-(eps) = 0.2276376;  eps/sqrt2 = 0.2121320
+  eps= 0.4500: max equilibrium offset = 0.3910451 (coordinate psi*=5pi/8 cases: 0.3910451) <= s_-(eps) = 0.3996767;  eps/sqrt2 = 0.3181981
+  eps= 0.4800: max equilibrium offset = 0.4518266 (coordinate psi*=5pi/8 cases: 0.4518266) <= s_-(eps) = 0.4686047;  eps/sqrt2 = 0.3394113
+  eps= 0.4895: max equilibrium offset = 0.4804308 (coordinate psi*=5pi/8 cases: 0.4804308) <= s_-(eps) = 0.5270915;  eps/sqrt2 = 0.3461288
+  [time 7.1s]
+
+=== Part C: multi-start count of distinct equilibria inside B(I, s_+(eps)) (h = 0.4) ===
+  eps=0.3000: s_+ = 0.8152; max #distinct limits (8 orientation pairs x 12 starts) = 1; max offset = 0.224198 <= s_- = 0.227638; max steps used = 70
+  eps=0.4770: s_+ = 0.6072; max #distinct limits (8 orientation pairs x 12 starts) = 1; max offset = 0.444291 <= s_- = 0.458985; max steps used = 189
+  eps=0.4800: s_+ = 0.5980; max #distinct limits (8 orientation pairs x 12 starts) = 1; max offset = 0.451827 <= s_- = 0.468605; max steps used = 193
+  eps=0.4890: s_+ = 0.5500; max #distinct limits (8 orientation pairs x 12 starts) = 1; max offset = 0.478663 <= s_- = 0.517600; max steps used = 257
+  [time 7.9s]
+
+=== Part D: time-varying matter fields (x(t), y(t) rotating), start on dB(I, s_opt), h = 0.01, T = 40 ===
+  eps=0.45: max_t r(t) - s_opt = +1.110e-16; max r(t) for t in [20,40] = 0.330900 (s_-(eps) = 0.399677)
+  eps=0.4895: max_t r(t) - s_opt = +2.220e-16; max r(t) for t in [20,40] = 0.345864 (s_-(eps) = 0.527091)
+  [time 9.4s]
+
+=== Part E: unloaded flow from the IF1 entry radius 0.968339 vs comparison ODE rho' = -g(rho/sqrt2) ===
+  max_t [r(t) - rho(t)] = -3.229e-05 (<= 0 up to O(h) integration error); decoder == I throughout: True
+  latest first-hitting time of Delta4 <= 0.413 over the 12 runs: 1.805  (comparison-ODE bound: rho(t) <= sqrt(0.413/2) = 0.454423 for t >= 2.763)
+
+=== Part F: write-regenerate cycles (Corollary 1.12), 200 writes each, h = 0.01 ===
+  eps=0.0, delta=0.5, r*=0.05: regeneration time T = 2.6389 (264 steps); max post-write d_F = 0.543610 (<= r*+delta = 0.55); max residual = 0.048250 (<= r*); decoding errors = 0/1200
+  eps=0.0125, delta=0.5, r*=0.05: regeneration time T = 2.8331 (284 steps); max post-write d_F = 0.540545 (<= r*+delta = 0.55); max residual = 0.043231 (<= r*); decoding errors = 0/1200
+  eps=0.3, delta=0.3, r*=0.3: regeneration time T = 2.8565 (286 steps); max post-write d_F = 0.494232 (<= r*+delta = 0.6); max residual = 0.237758 (<= r*); decoding errors = 0/1200
+[total time 31.8s]

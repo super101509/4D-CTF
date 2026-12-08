@@ -1,0 +1,99 @@
+
+##### regime: xi=100 #####
+
+L=32: delta=1.000e-04 (xi=100), n=1024, levels=5, rho_W=0.6745, lambda_9 - lambda_8 = 0.02704 = 270.4 delta, kappa(A) = 56570, kappa_eff above cluster = 208
+   CHEB-oracle : iters=  2250  work=   3421.6 fine matvecs  ratio to W-stat=  4.11  (python wall   0.02s)
+   CG          : iters=    77  work=    169.2 fine matvecs  ratio to W-stat=  0.20  (python wall   0.00s)
+   W-stat      : iters=    41  work=    832.3 fine matvecs  ratio to W-stat=  1.00  (python wall   0.03s)
+   W-PCG       : iters=    14  work=    299.4 fine matvecs  ratio to W-stat=  0.36  (python wall   0.01s)
+   oracle-Chebyshev / W-stat = 4.11x ; CG / W-stat = 0.20x ; CG / W-PCG = 0.57x ; oracle-Chebyshev / CG = 20.22x  (0.1s)
+
+L=64: delta=1.000e-04 (xi=100), n=4096, levels=6, rho_W=0.7306, lambda_9 - lambda_8 = 0.00680 = 68.0 delta, kappa(A) = 56570, kappa_eff above cluster = 820
+   CHEB-oracle : iters=  2240  work=   3406.4 fine matvecs  ratio to W-stat=  3.29  (python wall   0.05s)
+   CG          : iters=   154  work=    338.6 fine matvecs  ratio to W-stat=  0.33  (python wall   0.00s)
+   W-stat      : iters=    49  work=   1033.9 fine matvecs  ratio to W-stat=  1.00  (python wall   0.09s)
+   W-PCG       : iters=    16  work=    355.0 fine matvecs  ratio to W-stat=  0.34  (python wall   0.03s)
+   oracle-Chebyshev / W-stat = 3.29x ; CG / W-stat = 0.33x ; CG / W-PCG = 0.95x ; oracle-Chebyshev / CG = 10.06x  (0.4s)
+
+L=128: delta=1.000e-04 (xi=100), n=16384, levels=7, rho_W=0.7634, lambda_9 - lambda_8 = 0.00170 = 17.0 delta, kappa(A) = 56570, kappa_eff above cluster = 3138
+   CHEB-oracle : iters=  2240  work=   3406.4 fine matvecs  ratio to W-stat=  2.78  (python wall   0.28s)
+   CG          : iters=   303  work=    666.4 fine matvecs  ratio to W-stat=  0.54  (python wall   0.04s)
+   W-stat      : iters=    57  work=   1225.5 fine matvecs  ratio to W-stat=  1.00  (python wall   0.26s)
+   W-PCG       : iters=    17  work=    384.0 fine matvecs  ratio to W-stat=  0.31  (python wall   0.08s)
+   oracle-Chebyshev / W-stat = 2.78x ; CG / W-stat = 0.54x ; CG / W-PCG = 1.74x ; oracle-Chebyshev / CG = 5.11x  (1.8s)
+
+L=256: delta=1.000e-04 (xi=100), n=65536, levels=8, rho_W=0.7692, lambda_9 - lambda_8 = 0.00043 = 4.3 delta, kappa(A) = 56570, kappa_eff above cluster = 10757
+   CHEB-oracle : iters=  2230  work=   3391.2 fine matvecs  ratio to W-stat=  2.69  (python wall   0.86s)
+   CG          : iters=   585  work=   1286.8 fine matvecs  ratio to W-stat=  1.02  (python wall   0.25s)
+   W-stat      : iters=    58  work=   1258.6 fine matvecs  ratio to W-stat=  1.00  (python wall   0.72s)
+   W-PCG       : iters=    18  work=    410.2 fine matvecs  ratio to W-stat=  0.33  (python wall   0.23s)
+   oracle-Chebyshev / W-stat = 2.69x ; CG / W-stat = 1.02x ; CG / W-PCG = 3.14x ; oracle-Chebyshev / CG = 2.64x  (11.6s)
+
+##### regime: critical delta=1/L^2 #####
+
+L=32: delta=9.766e-04 (xi=32), n=1024, levels=5, rho_W=0.6668, lambda_9 - lambda_8 = 0.02704 = 27.7 delta, kappa(A) = 5794, kappa_eff above cluster = 202
+   CHEB-oracle : iters=   720  work=   1096.0 fine matvecs  ratio to W-stat=  1.29  (python wall   0.01s)
+   CG          : iters=    74  work=    162.6 fine matvecs  ratio to W-stat=  0.19  (python wall   0.00s)
+   W-stat      : iters=    40  work=    847.0 fine matvecs  ratio to W-stat=  1.00  (python wall   0.03s)
+   W-PCG       : iters=    14  work=    311.6 fine matvecs  ratio to W-stat=  0.37  (python wall   0.01s)
+   oracle-Chebyshev / W-stat = 1.29x ; CG / W-stat = 0.19x ; CG / W-PCG = 0.52x ; oracle-Chebyshev / CG = 6.74x  (0.1s)
+
+L=64: delta=2.441e-04 (xi=64), n=4096, levels=6, rho_W=0.7261, lambda_9 - lambda_8 = 0.00680 = 27.9 delta, kappa(A) = 23171, kappa_eff above cluster = 803
+   CHEB-oracle : iters=  1430  work=   2175.2 fine matvecs  ratio to W-stat=  2.06  (python wall   0.03s)
+   CG          : iters=   152  work=    334.2 fine matvecs  ratio to W-stat=  0.32  (python wall   0.00s)
+   W-stat      : iters=    48  work=   1057.8 fine matvecs  ratio to W-stat=  1.00  (python wall   0.08s)
+   W-PCG       : iters=    16  work=    370.0 fine matvecs  ratio to W-stat=  0.35  (python wall   0.03s)
+   oracle-Chebyshev / W-stat = 2.06x ; CG / W-stat = 0.32x ; CG / W-PCG = 0.90x ; oracle-Chebyshev / CG = 6.51x  (0.3s)
+
+L=128: delta=6.104e-05 (xi=128), n=16384, levels=7, rho_W=0.7676, lambda_9 - lambda_8 = 0.00170 = 27.9 delta, kappa(A) = 92683, kappa_eff above cluster = 3207
+   CHEB-oracle : iters=  2860  work=   4348.8 fine matvecs  ratio to W-stat=  3.49  (python wall   0.22s)
+   CG          : iters=   305  work=    670.8 fine matvecs  ratio to W-stat=  0.54  (python wall   0.03s)
+   W-stat      : iters=    58  work=   1247.0 fine matvecs  ratio to W-stat=  1.00  (python wall   0.25s)
+   W-PCG       : iters=    18  work=    406.6 fine matvecs  ratio to W-stat=  0.33  (python wall   0.08s)
+   oracle-Chebyshev / W-stat = 3.49x ; CG / W-stat = 0.54x ; CG / W-PCG = 1.65x ; oracle-Chebyshev / CG = 6.48x  (1.5s)
+
+L=256: delta=1.526e-05 (xi=256), n=65536, levels=8, rho_W=0.7980, lambda_9 - lambda_8 = 0.00043 = 27.9 delta, kappa(A) = 370729, kappa_eff above cluster = 12823
+   CHEB-oracle : iters=  5710  work=   8680.8 fine matvecs  ratio to W-stat=  5.80  (python wall   1.98s)
+   CG          : iters=   609  work=   1339.6 fine matvecs  ratio to W-stat=  0.89  (python wall   0.24s)
+   W-stat      : iters=    66  work=   1497.2 fine matvecs  ratio to W-stat=  1.00  (python wall   0.77s)
+   W-PCG       : iters=    19  work=    451.7 fine matvecs  ratio to W-stat=  0.30  (python wall   0.23s)
+   oracle-Chebyshev / W-stat = 5.80x ; CG / W-stat = 0.89x ; CG / W-PCG = 2.97x ; oracle-Chebyshev / CG = 6.48x  (10.0s)
+
+##### summary: iterations (work in fine matvecs) #####
+  regime                 L    rho_W   Cheb-oracle        CG              W-stat          W-PCG
+  xi=100                  32  0.6745    2250 (   3422)     77 (   169)     41 (   832)    14 (  299)
+  xi=100                  64  0.7306    2240 (   3406)    154 (   339)     49 (  1034)    16 (  355)
+  xi=100                 128  0.7634    2240 (   3406)    303 (   666)     57 (  1226)    17 (  384)
+  xi=100                 256  0.7692    2230 (   3391)    585 (  1287)     58 (  1259)    18 (  410)
+  critical delta=1/L^2    32  0.6668     720 (   1096)     74 (   163)     40 (   847)    14 (  312)
+  critical delta=1/L^2    64  0.7261    1430 (   2175)    152 (   334)     48 (  1058)    16 (  370)
+  critical delta=1/L^2   128  0.7676    2860 (   4349)    305 (   671)     58 (  1247)    18 (  407)
+  critical delta=1/L^2   256  0.7980    5710 (   8681)    609 (  1340)     66 (  1497)    19 (  452)
+
+##### work ratios under three cost models (fine-matvec equivalents; vector op on n dofs = 1/nnz_fine matvec) #####
+  per iteration: Cheb 1 + 2.6/nnz, CG 1 + 6/nnz, W-stat W_W + 1 + 0.5/nnz, W-PCG W_W + 1 + 6/nnz
+  regime                 L  model      W_W   Cheb/W-stat  CG/W-stat  CG/W-PCG  Cheb/CG
+  xi=100                  32  canonical   20.3        4.11       0.20      0.57   20.22
+                          32  generic-U  84.6        0.97       0.05      0.14   20.19
+                          32  generic-S  28.4        2.15       0.09      0.25   24.90
+  xi=100                  64  canonical   21.1        3.29       0.33      0.95   10.06
+                          64  generic-U  89.6        0.77       0.08      0.23   10.05
+                          64  generic-S  29.9        1.71       0.14      0.42   12.40
+  xi=100                 128  canonical   21.5        2.78       0.54      1.74    5.11
+                         128  generic-U  92.1        0.64       0.13      0.42    5.11
+                         128  generic-S  30.6        1.43       0.23      0.75    6.30
+  xi=100                 256  canonical   21.7        2.69       1.02      3.14    2.64
+                         256  generic-U  93.3        0.62       0.23      0.75    2.63
+                         256  generic-S  31.0        1.38       0.43      1.36    3.25
+  critical delta=1/L^2    32  canonical   21.2        1.29       0.19      0.52    6.74
+                          32  generic-U  84.6        0.32       0.05      0.13    6.72
+                          32  generic-S  28.4        0.70       0.09      0.24    8.29
+  critical delta=1/L^2    64  canonical   22.0        2.06       0.32      0.90    6.51
+                          64  generic-U  89.6        0.50       0.08      0.23    6.50
+                          64  generic-S  29.9        1.11       0.14      0.41    8.02
+  critical delta=1/L^2   128  canonical   21.5        3.49       0.54      1.65    6.48
+                         128  generic-U  92.1        0.80       0.12      0.40    6.48
+                         128  generic-S  30.6        1.80       0.22      0.72    7.99
+  critical delta=1/L^2   256  canonical   22.7        5.80       0.89      2.97    6.48
+                         256  generic-U  93.3        1.39       0.21      0.74    6.48
+                         256  generic-S  31.0        3.12       0.39      1.34    7.99

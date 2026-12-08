@@ -1,0 +1,7 @@
+certified steps from s0=0.968339 to s<=0.533852: h1-only: 171; greedy: 135
+certified steps from s0=0.968339 to s<=0.493600: h1-only: 177; greedy: 136
+certified steps from s0=0.968339 to s<=0.454379: h1-only: 183; greedy: 137
+3-plane entry radius sqrt(6)*17.22495 deg = 0.736395
+  h1-only from 0.7364 to 0.533852: 33 steps; greedy: 8
+  h1-only from 0.7364 to 0.493600: 39 steps; greedy: 9
+  h1-only from 0.7364 to 0.454379: 45 steps; greedy: 10

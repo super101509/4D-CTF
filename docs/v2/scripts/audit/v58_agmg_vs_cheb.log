@@ -1,0 +1,5 @@
+cols: L flux mu | lam_min lam_max kappa | rho_W(rich coarse) rho_W(jac coarse) | W-cycle work / fine nnz | ChebOracle work-to-1e-8 / MG(best) work-to-1e-8  [>1 means MG cheaper]
+L= 32 uni mu=1e-02 | 1e-02 5.6669     566.7 | 0.8080 (   38.0x) 0.5646 (  102.0x) |  89.48 | cheb     227 it, work ratio cheb/MG =   0.13
+L= 32 uni mu=1e-04 | 1e-04 5.6570   56569.5 | 0.8544 ( 2809.7x) 0.6470 ( 7775.1x) |  89.31 | cheb    2273 it, work ratio cheb/MG =   0.96
+L= 32 scr mu=1e-02 | 1e-02 5.6669     566.7 | 0.8080 (   38.0x) 0.5646 (  102.0x) |  29.93 | cheb     227 it, work ratio cheb/MG =   0.28
+L= 32 scr mu=1e-04 | 1e-04 5.6570   56569.5 | 0.8544 ( 2809.7x) 0.6470 ( 7775.0x) |  29.92 | cheb    2273 it, work ratio cheb/MG =   2.11

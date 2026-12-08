@@ -1,0 +1,31 @@
+=== A. first Betti number b1 of the plaquette complex
+  periodic layers [8, 4, 2]      apex=False (Def 3.1 cells, side-2 layer as a true torus): V=  84 |E|= 248 |P|= 244  b1 = 2
+  periodic layers [8, 4, 2]      apex=True  (Def 3.1 cells, side-2 layer as a true torus): V=  85 |E|= 252 |P|= 252  b1 = 0
+  periodic layers [16, 8, 4, 2]  apex=False (Def 3.1 cells, side-2 layer as a true torus): V= 340 |E|=1016 |P|=1012  b1 = 2
+  periodic layers [16, 8, 4, 2]  apex=True  (Def 3.1 cells, side-2 layer as a true torus): V= 341 |E|=1020 |P|=1020  b1 = 0
+  periodic layers [12, 6, 3]     apex=False (Def 3.1 cells, side-2 layer as a true torus): V= 189 |E|= 558 |P|= 549  b1 = 2
+  periodic layers [12, 6, 3]     apex=True  (Def 3.1 cells, side-2 layer as a true torus): V= 190 |E|= 567 |P|= 567  b1 = 0
+  periodic layers [6, 3]         apex=False (Def 3.1 cells, side-2 layer as a true torus): V=  45 |E|= 126 |P|= 117  b1 = 2
+  periodic layers [6, 3]         apex=True  (Def 3.1 cells, side-2 layer as a true torus): V=  46 |E|= 135 |P|= 135  b1 = 0
+  periodic layers [8, 4, 2]      + apex, ONLY horizontal squares as 2-cells: V=  85 b1 = 87  (= (V-1) + #torus layers = 87)
+  periodic layers [16, 8, 4, 2]  + apex, ONLY horizontal squares as 2-cells: V= 341 b1 = 344  (= (V-1) + #torus layers = 344)
+  open pyramid L= 4 (v1.1 Def 3.1): all cells b1 = 0 ; only horizontal squares b1 = 18 (V - #layers = 18)
+  open pyramid L= 8 (v1.1 Def 3.1): all cells b1 = 0 ; only horizontal squares b1 = 81 (V - #layers = 81)
+  open pyramid L=16 (v1.1 Def 3.1): all cells b1 = 0 ; only horizontal squares b1 = 336 (V - #layers = 336)
+  single periodic 8x8 layer (the sig '2D torus mesh' of D.1): b1 = 2
+
+=== B. v1.1 Thm 6.2 R2 on the unfilled 4-ring (b1 = 1), mu_U = 0, flat vacuum phi = r0 e0, U = I
+  d=3 phi_0 . vee(skew H_gamma(0))    : |L(g.x) - L(x)| = 3.3e-16 ; max |dL| along pure-gauge directions = 4.3e-13 ; max |dL| along harmonic so(d-1) kernel directions = 1.414e+00
+  d=3 traces/transported products     : |L(g.x) - L(x)| = 2.7e-15 ; max |dL| along pure-gauge directions = 0.0e+00 ; max |dL| along harmonic so(d-1) kernel directions = 0.000e+00
+  d=3 harmonic direction: |Hess v| = 0.0e+00 (in the kernel); nullity = 12 = (6.5) + b1*C(d-1,2) = 12
+  d=4 traces/transported products     : |L(g.x) - L(x)| = 1.4e-15 ; max |dL| along pure-gauge directions = 8.9e-10 ; max |dL| along harmonic so(d-1) kernel directions = 0.000e+00
+  d=4 epsilon-tensor contractions     : |L(g.x) - L(x)| = 2.0e-15 ; max |dL| along pure-gauge directions = 2.8e-24 ; max |dL| along harmonic so(d-1) kernel directions = 0.000e+00
+  d=4 harmonic direction: |Hess v| = 0.0e+00 (in the kernel); nullity = 24 = (6.5) + b1*C(d-1,2) = 24
+
+=== C. adversarial search against Thm 6.8(b): lam_tan / min{kappa/2, c2 w_perp_min/2, lam_g/(1+r0^2)} >= 1
+  L=2: min ratio scalar params 1.000005 ; with per-edge multipliers (Powell) 1.000005 ; parameters (kappa, w_perp, w_h, beta, lam_g, r0) at optimum = [1.398  1.398  0.6442 0.0333 0.699  0.0025]
+  L=4: min ratio scalar params 1.000004 ; with per-edge multipliers (Powell) 1.000004 ; parameters (kappa, w_perp, w_h, beta, lam_g, r0) at optimum = [4.034288e+02 4.034288e+02 2.500000e-03 4.300000e-03 2.017156e+02
+ 2.500000e-03]
+  overall minimum ratio found: 1.000004 (theorem requires >= 1)
+  tightness, L=4, kappa=1e-4: lam_tan/(kappa/2) = 1.5238 ; 2*N0/V = 1.5238 (test vector xi = const)
+  tightness, L=8, kappa=1e-4: lam_tan/(kappa/2) = 1.5059 ; 2*N0/V = 1.5059 (test vector xi = const)

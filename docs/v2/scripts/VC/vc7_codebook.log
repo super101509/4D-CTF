@@ -1,0 +1,20 @@
+10! = 3628800 elements
+   d=10 FP32 :    1451520000 bytes = 1.452 GB = 1.352 GiB = 1384.3 MiB (-> '1.38 GB' if MiB/1000)
+   d=10 FP64 :    2903040000 bytes = 2.903 GB = 2.704 GiB = 2768.6 MiB (-> '2.77 GB' if MiB/1000)
+   d=11 FP32 :    1756339200 bytes = 1.756 GB = 1.636 GiB = 1675.0 MiB (-> '1.67 GB' if MiB/1000)
+   d=11 FP64 :    3512678400 bytes = 3.513 GB = 3.271 GiB = 3350.0 MiB (-> '3.35 GB' if MiB/1000)
+   compact storage (perm as 10 bytes): 36.3 MB
+brute-force nearest-codeword search (FP64, one query, numpy GEMV):
+   S8: codebook 26.1 MB, 1.6 ms per query, correct=True
+   S9: codebook 290.3 MB, 23.6 ms per query, correct=True
+   extrapolated S10 (d=11, 3.51 GB FP64) at the measured S9 rate: 285 ms per query
+codebook-free decoding of noisy rho(S10) < B11+ elements:
+   max rotation angle  5.0 deg : argmax correct 200/200 (5.0 us), Hungarian correct 200/200 (4.7 us)
+   max rotation angle 20.0 deg : argmax correct 200/200 (7.3 us), Hungarian correct 200/200 (7.2 us)
+   max rotation angle 30.0 deg : argmax correct 200/200 (7.7 us), Hungarian correct 200/200 (7.3 us)
+   structural membership check: True, 25.2 us
+   S7, 35-deg noise: Hungarian(top block) == brute-force nearest codeword in 300/300 cases
+exact nearest element of rho(S_k) without codebook (Hungarian + Murty for the other parity):
+   S5: Murty-based exact projection == brute-force codebook argmax in 300/300 heavy-noise cases (max Murty pops 5)
+   S7: Murty-based exact projection == brute-force codebook argmax in 150/150 heavy-noise cases (max Murty pops 6)
+   S10 (d=11), heavy noise: mean 0.19 ms per exact projection (max Murty pops 5), no codebook

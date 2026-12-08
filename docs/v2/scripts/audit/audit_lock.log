@@ -1,0 +1,95 @@
+eps_prov = 0.4896049605 at phi_opt = 21.628590 deg, s_opt = 0.5338516
+pi/8 bound sqrt2*g(pi/8) = 0.48853449
+phi_crit = 40.019425 deg, s_crit = 0.9877868, pi/(2 sqrt2) = 1.11072
+slope s_opt/eps_prov = 1.090372 ; small-eps slope of g-bound = 0.707107 ; coordinate-plane small-eps worst offset slope = 1/sqrt2 = 0.707107
+G(s)/s monotone decreasing on (0,s_opt]: True  min ratio = 0.917118 (=eps_prov/s_opt 0.917118)
+  eps=0.0125: s_-(eps) from g-bound = 0.008840, linear bound 1.090373*eps = 0.013630, coordinate-plane worst offset = 0.008840
+  eps=0.0166: s_-(eps) from g-bound = 0.011740, linear bound 1.090373*eps = 0.018100, coordinate-plane worst offset = 0.011740
+  eps=0.1000: s_-(eps) from g-bound = 0.071191, linear bound 1.090373*eps = 0.109037, coordinate-plane worst offset = 0.071191
+  eps=0.3000: s_-(eps) from g-bound = 0.227638, linear bound 1.090373*eps = 0.327112, coordinate-plane worst offset = 0.227512
+  eps=0.4500: s_-(eps) from g-bound = 0.399677, linear bound 1.090373*eps = 0.490668, coordinate-plane worst offset = 0.395898
+  eps=0.4896: s_-(eps) from g-bound = 0.532383, linear bound 1.090373*eps = 0.533847, coordinate-plane worst offset = 0.483124
+  d= 2 phi=0.0500 (2.86 deg): min (R-g)/phi^5 = +0.941553  -> min R-g = +2.942e-07
+  d= 2 phi=0.2000 (11.46 deg): min (R-g)/phi^5 = +0.922891  -> min R-g = +2.953e-04
+  d= 2 phi=0.3927 (22.50 deg): min (R-g)/phi^5 = +0.868118  -> min R-g = +8.107e-03
+  d= 2 phi=0.3775 (21.63 deg): min (R-g)/phi^5 = +0.873592  -> min R-g = +6.697e-03
+  d= 2 phi=0.5500 (31.51 deg): min (R-g)/phi^5 = +0.801439  -> min R-g = +4.034e-02
+  d= 2 phi=0.6985 (40.02 deg): min (R-g)/phi^5 = +0.724660  -> min R-g = +1.205e-01
+  d= 2 phi=1.0000 (57.30 deg): min (R-g)/phi^5 = +0.546097  -> min R-g = +5.461e-01
+  d= 2 phi=1.3000 (74.48 deg): min (R-g)/phi^5 = +0.368575  -> min R-g = +1.368e+00
+  d= 2 phi=1.5708 (90.00 deg): min (R-g)/phi^5 = +0.232293  -> min R-g = +2.221e+00
+  d= 3 phi=0.0500 (2.86 deg): min (R-g)/phi^5 = +0.941553  -> min R-g = +2.942e-07
+  d= 3 phi=0.2000 (11.46 deg): min (R-g)/phi^5 = +0.922891  -> min R-g = +2.953e-04
+  d= 3 phi=0.3927 (22.50 deg): min (R-g)/phi^5 = +0.868118  -> min R-g = +8.107e-03
+  d= 3 phi=0.3775 (21.63 deg): min (R-g)/phi^5 = +0.873592  -> min R-g = +6.697e-03
+  d= 3 phi=0.5500 (31.51 deg): min (R-g)/phi^5 = +0.801439  -> min R-g = +4.034e-02
+  d= 3 phi=0.6985 (40.02 deg): min (R-g)/phi^5 = +0.724660  -> min R-g = +1.205e-01
+  d= 3 phi=1.0000 (57.30 deg): min (R-g)/phi^5 = +0.546097  -> min R-g = +5.461e-01
+  d= 3 phi=1.3000 (74.48 deg): min (R-g)/phi^5 = +0.365379  -> min R-g = +1.357e+00
+  d= 3 phi=1.5708 (90.00 deg): min (R-g)/phi^5 = +0.182999  -> min R-g = +1.750e+00
+  d= 4 phi=0.0500 (2.86 deg): min (R-g)/phi^5 = +0.941553  -> min R-g = +2.942e-07
+  d= 4 phi=0.2000 (11.46 deg): min (R-g)/phi^5 = +0.922891  -> min R-g = +2.953e-04
+  d= 4 phi=0.3927 (22.50 deg): min (R-g)/phi^5 = +0.868118  -> min R-g = +8.107e-03
+  d= 4 phi=0.3775 (21.63 deg): min (R-g)/phi^5 = +0.873592  -> min R-g = +6.697e-03
+  d= 4 phi=0.5500 (31.51 deg): min (R-g)/phi^5 = +0.801439  -> min R-g = +4.034e-02
+  d= 4 phi=0.6985 (40.02 deg): min (R-g)/phi^5 = +0.724660  -> min R-g = +1.205e-01
+  d= 4 phi=1.0000 (57.30 deg): min (R-g)/phi^5 = +0.546097  -> min R-g = +5.461e-01
+  d= 4 phi=1.3000 (74.48 deg): min (R-g)/phi^5 = +0.365379  -> min R-g = +1.357e+00
+  d= 4 phi=1.5708 (90.00 deg): min (R-g)/phi^5 = +0.181896  -> min R-g = +1.739e+00
+  d= 5 phi=0.0500 (2.86 deg): min (R-g)/phi^5 = +0.941553  -> min R-g = +2.942e-07
+  d= 5 phi=0.2000 (11.46 deg): min (R-g)/phi^5 = +0.922891  -> min R-g = +2.953e-04
+  d= 5 phi=0.3927 (22.50 deg): min (R-g)/phi^5 = +0.868118  -> min R-g = +8.107e-03
+  d= 5 phi=0.3775 (21.63 deg): min (R-g)/phi^5 = +0.873592  -> min R-g = +6.697e-03
+  d= 5 phi=0.5500 (31.51 deg): min (R-g)/phi^5 = +0.801439  -> min R-g = +4.034e-02
+  d= 5 phi=0.6985 (40.02 deg): min (R-g)/phi^5 = +0.724660  -> min R-g = +1.205e-01
+  d= 5 phi=1.0000 (57.30 deg): min (R-g)/phi^5 = +0.546097  -> min R-g = +5.461e-01
+  d= 5 phi=1.3000 (74.48 deg): min (R-g)/phi^5 = +0.365379  -> min R-g = +1.357e+00
+  d= 5 phi=1.5708 (90.00 deg): min (R-g)/phi^5 = +0.182999  -> min R-g = +1.750e+00
+  d= 6 phi=0.0500 (2.86 deg): min (R-g)/phi^5 = +0.941553  -> min R-g = +2.942e-07
+  d= 6 phi=0.2000 (11.46 deg): min (R-g)/phi^5 = +0.922891  -> min R-g = +2.953e-04
+  d= 6 phi=0.3927 (22.50 deg): min (R-g)/phi^5 = +0.868118  -> min R-g = +8.107e-03
+  d= 6 phi=0.3775 (21.63 deg): min (R-g)/phi^5 = +0.873592  -> min R-g = +6.697e-03
+  d= 6 phi=0.5500 (31.51 deg): min (R-g)/phi^5 = +0.801439  -> min R-g = +4.034e-02
+  d= 6 phi=0.6985 (40.02 deg): min (R-g)/phi^5 = +0.724660  -> min R-g = +1.205e-01
+  d= 6 phi=1.0000 (57.30 deg): min (R-g)/phi^5 = +0.546097  -> min R-g = +5.461e-01
+  d= 6 phi=1.3000 (74.48 deg): min (R-g)/phi^5 = +0.368575  -> min R-g = +1.368e+00
+  d= 6 phi=1.5708 (90.00 deg): min (R-g)/phi^5 = +0.181896  -> min R-g = +1.739e+00
+  d= 8 phi=0.0500 (2.86 deg): min (R-g)/phi^5 = +0.941553  -> min R-g = +2.942e-07
+  d= 8 phi=0.2000 (11.46 deg): min (R-g)/phi^5 = +0.922891  -> min R-g = +2.953e-04
+  d= 8 phi=0.3927 (22.50 deg): min (R-g)/phi^5 = +0.868118  -> min R-g = +8.107e-03
+  d= 8 phi=0.3775 (21.63 deg): min (R-g)/phi^5 = +0.873592  -> min R-g = +6.697e-03
+  d= 8 phi=0.5500 (31.51 deg): min (R-g)/phi^5 = +0.801439  -> min R-g = +4.034e-02
+  d= 8 phi=0.6985 (40.02 deg): min (R-g)/phi^5 = +0.724660  -> min R-g = +1.205e-01
+  d= 8 phi=1.0000 (57.30 deg): min (R-g)/phi^5 = +0.546097  -> min R-g = +5.461e-01
+  d= 8 phi=1.3000 (74.48 deg): min (R-g)/phi^5 = +0.368575  -> min R-g = +1.368e+00
+  d= 8 phi=1.5708 (90.00 deg): min (R-g)/phi^5 = +0.189068  -> min R-g = +1.808e+00
+worst (R-g)/phi^5 over all = +0.181896 at d,phi=(4, 1.5707963267948966) ; worst R-g = +2.942e-07
+  coord plane phi=0.050: R-g=2.942e-07, closed form 2.942e-07, /phi^5=0.9416
+  coord plane phi=0.200: R-g=2.953e-04, closed form 2.953e-04, /phi^5=0.9229
+  coord plane phi=0.393: R-g=8.107e-03, closed form 8.107e-03, /phi^5=0.8681
+Beyond phi = pi/2 (outside proof domain):
+  d= 3 phi=1.70: min R-g = +1.9308 (g=-2.367)
+  d= 3 phi=2.00: min R-g = +2.2996 (g=-2.431)
+  d= 3 phi=2.20: min R-g = +2.0887 (g=-2.267)
+  d= 3 phi=2.50: min R-g = +1.2967 (g=-1.702)
+  d= 3 phi=3.00: min R-g = +0.0850 (g=-0.278)
+  d= 4 phi=1.70: min R-g = +1.8549 (g=-2.367)
+  d= 4 phi=2.00: min R-g = +1.9056 (g=-2.431)
+  d= 4 phi=2.20: min R-g = +1.8992 (g=-2.267)
+  d= 4 phi=2.50: min R-g = +1.2390 (g=-1.702)
+  d= 4 phi=3.00: min R-g = -0.1114 (g=-0.278)
+  d= 6 phi=1.70: min R-g = +1.8549 (g=-2.367)
+  d= 6 phi=2.00: min R-g = +1.8170 (g=-2.431)
+  d= 6 phi=2.20: min R-g = +1.5912 (g=-2.267)
+  d= 6 phi=2.50: min R-g = +1.0403 (g=-1.702)
+  d= 6 phi=3.00: min R-g = -0.3757 (g=-0.278)
+  d= 8 phi=1.70: min R-g = +1.8549 (g=-2.367)
+  d= 8 phi=2.00: min R-g = +1.8318 (g=-2.431)
+  d= 8 phi=2.20: min R-g = +1.6047 (g=-2.267)
+  d= 8 phi=2.50: min R-g = +0.9338 (g=-1.702)
+  d= 8 phi=3.00: min R-g = -0.5445 (g=-0.278)
+  d=12 phi=1.70: min R-g = +1.8696 (g=-2.367)
+  d=12 phi=2.00: min R-g = +1.8170 (g=-2.431)
+  d=12 phi=2.20: min R-g = +1.6855 (g=-2.267)
+  d=12 phi=2.50: min R-g = +0.9461 (g=-1.702)
+  d=12 phi=3.00: min R-g = -0.6342 (g=-0.278)

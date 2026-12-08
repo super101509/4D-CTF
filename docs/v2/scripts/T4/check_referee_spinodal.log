@@ -1,0 +1,36 @@
+(1) symbolic identities
+    d ln G/du - (phi psi - 1)/(phi u (1-u)) simplifies to: 0
+    psi'(u) + 1 + r(1+r)/(r+u)^2 simplifies to: 0
+    grid (w0, r): 2989 cases, 2270 with an unstable window; cases with >1 critical point of G: 0; with >1 sign change of phi*psi-1: 0; root-count anomalies (r=0: must be 1; r>0: 0 or 2): 0
+
+(2) ratio mu_c / mu_v1.1 = h(u_c)/h(w0)
+    r = 0: min ratio 1.0080 over 49 cases (always > 1)
+    r > 0: 157/2221 cases with ratio < 1; min ratio 0.5797 at w0 = 0.06, r = 0.02681, u_c = 0.01664
+    counterexample (w0 = 0.06, r = 0.026808292607874016, i.e. w_min = 0.02611, w_max = 1), corridor C:
+      exact window (mu_r, mu_c) = (0.10203, 0.13754); v1.1 explicit threshold mu_v1.1 = 0.23728
+      mu = 0.18741: smallest mean-zero Hessian eigenvalue (finite differences) = +9.0258e-01
+      mu = 0.13740: smallest mean-zero Hessian eigenvalue (finite differences) = -1.8156e-03
+      mu = 0.13768: smallest mean-zero Hessian eigenvalue (finite differences) = +1.8249e-03
+
+(3) global minimisers of the reduced energy (corridor C: L = 4, Delta^2 = 6, c = 1, w_max = 1, w0 = 0.88)
+  w_min = 0.0:
+    mu=0.2    : sorted minimiser w~ = [2.24e-06, 8.80e-01, 8.80e-01, 8.80e-01]; gates < 1e-3: 1; conductance 1/S = 2.239e-06 (minimum w_min/L = 0.000e+00); E(uniform) - E(min) = 1.892e-01
+    mu=0.05   : sorted minimiser w~ = [1.00e-14, 8.80e-01, 8.80e-01, 8.80e-01]; gates < 1e-3: 1; conductance 1/S = 1.000e-14 (minimum w_min/L = 0.000e+00); E(uniform) - E(min) = 2.862e-01
+    mu=0.01   : sorted minimiser w~ = [1.00e-14, 8.80e-01, 8.80e-01, 8.80e-01]; gates < 1e-3: 1; conductance 1/S = 1.000e-14 (minimum w_min/L = 0.000e+00); E(uniform) - E(min) = 6.361e-02
+    mu=0.001  : sorted minimiser w~ = [1.00e-14, 8.80e-01, 8.80e-01, 8.80e-01]; gates < 1e-3: 1; conductance 1/S = 1.000e-14 (minimum w_min/L = 0.000e+00); E(uniform) - E(min) = 6.361e-03
+    mu=0.0001 : sorted minimiser w~ = [1.00e-14, 8.80e-01, 8.80e-01, 8.80e-01]; gates < 1e-3: 1; conductance 1/S = 1.000e-14 (minimum w_min/L = 0.000e+00); E(uniform) - E(min) = 6.361e-04
+    mu=1e-05  : sorted minimiser w~ = [1.00e-14, 8.80e-01, 8.80e-01, 8.80e-01]; gates < 1e-3: 1; conductance 1/S = 1.000e-14 (minimum w_min/L = 0.000e+00); E(uniform) - E(min) = 6.361e-05
+  w_min = 0.001:
+    mu=0.2    : sorted minimiser w~ = [2.52e-06, 8.80e-01, 8.80e-01, 8.80e-01]; gates < 1e-3: 1; conductance 1/S = 9.991e-04 (minimum w_min/L = 2.500e-04); E(uniform) - E(min) = 1.864e-01
+    mu=0.05   : sorted minimiser w~ = [1.00e-14, 8.80e-01, 8.80e-01, 8.80e-01]; gates < 1e-3: 1; conductance 1/S = 9.966e-04 (minimum w_min/L = 2.500e-04); E(uniform) - E(min) = 2.839e-01
+    mu=0.01   : sorted minimiser w~ = [1.00e-14, 8.80e-01, 8.80e-01, 8.80e-01]; gates < 1e-3: 1; conductance 1/S = 9.966e-04 (minimum w_min/L = 2.500e-04); E(uniform) - E(min) = 6.137e-02
+    mu=0.001  : sorted minimiser w~ = [1.00e-14, 8.80e-01, 8.80e-01, 8.80e-01]; gates < 1e-3: 1; conductance 1/S = 9.966e-04 (minimum w_min/L = 2.500e-04); E(uniform) - E(min) = 4.121e-03
+    mu=0.0001 : sorted minimiser w~ = [1.00e-14, 1.00e-14, 1.00e-14, 1.00e-14]; gates < 1e-3: 4; conductance 1/S = 2.500e-04 (minimum w_min/L = 2.500e-04); E(uniform) - E(min) = -7.352e-15
+    mu=1e-05  : sorted minimiser w~ = [1.00e-14, 1.00e-14, 1.00e-14, 1.00e-14]; gates < 1e-3: 4; conductance 1/S = 2.500e-04 (minimum w_min/L = 2.500e-04); E(uniform) - E(min) = -7.479e-15
+  w_min = 0.1:
+    mu=0.2    : sorted minimiser w~ = [7.59e-01, 7.59e-01, 7.59e-01, 7.59e-01]; gates < 1e-3: 0; conductance 1/S = 1.958e-01 (minimum w_min/L = 2.500e-02); E(uniform) - E(min) = 0.000e+00
+    mu=0.05   : sorted minimiser w~ = [1.00e-14, 8.29e-01, 8.29e-01, 8.29e-01]; gates < 1e-3: 1; conductance 1/S = 7.383e-02 (minimum w_min/L = 2.500e-02); E(uniform) - E(min) = 1.251e-01
+    mu=0.01   : sorted minimiser w~ = [3.44e-07, 3.44e-07, 3.44e-07, 3.44e-07]; gates < 1e-3: 4; conductance 1/S = 2.500e-02 (minimum w_min/L = 2.500e-02); E(uniform) - E(min) = 2.776e-17
+    mu=0.001  : sorted minimiser w~ = [1.00e-14, 1.00e-14, 1.00e-14, 1.00e-14]; gates < 1e-3: 4; conductance 1/S = 2.500e-02 (minimum w_min/L = 2.500e-02); E(uniform) - E(min) = -5.343e-15
+    mu=0.0001 : sorted minimiser w~ = [1.00e-14, 1.00e-14, 1.00e-14, 1.00e-14]; gates < 1e-3: 4; conductance 1/S = 2.500e-02 (minimum w_min/L = 2.500e-02); E(uniform) - E(min) = -6.620e-15
+    mu=1e-05  : sorted minimiser w~ = [1.00e-14, 1.00e-14, 1.00e-14, 1.00e-14]; gates < 1e-3: 4; conductance 1/S = 2.500e-02 (minimum w_min/L = 2.500e-02); E(uniform) - E(min) = -6.745e-15

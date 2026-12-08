@@ -1,0 +1,40 @@
+=== constants (d = 16 values of eps4; conservative for d <= 16) ===
+s_out = 0.493585, s_acc = 0.692763, s_in = 0.968339, d_min = pi/sqrt2 = 2.221441, Voronoi radius = 1.110721
+delta_adm = s_acc - s_out = 0.199178 (single-plane angle 8.070 deg); delta_safe = d_min - s_in - s_out = 0.759517; undetectable threshold from rest: d_min - s_in = 1.253102
+
+=== (A) admissible writes, adversarially aligned, delta_n = delta_adm ===
+d= 6, N=3000: accepted 3000, rejected 0, wrong decodes 0, max post-write distance 0.692704 (<= s_acc 0.692763), max residual r_n 0.493527 (<= s_out), max regeneration steps 11 (certified <= 12 from s_acc, Thm 2.15)
+d= 8, N=2000: accepted 2000, rejected 0, wrong decodes 0, max post-write distance 0.692641 (<= s_acc 0.692763), max residual r_n 0.493463 (<= s_out), max regeneration steps 11 (certified <= 12 from s_acc, Thm 2.15)
+d=16, N=500: accepted 500, rejected 0, wrong decodes 0, max post-write distance 0.692558 (<= s_acc 0.692763), max residual r_n 0.493380 (<= s_out), max regeneration steps 11 (certified <= 12 from s_acc, Thm 2.15)
+
+=== (B) larger writes delta_n ~ U(delta_adm, delta_safe), aligned: fail-safe ===
+d=6, N=3000: accepted 1591, rejected 1409 {'ACCEPT': 1591, 'REJECT_DELTA4_OUT_OF_BASIN': 1409}, wrong decodes 0, max regeneration steps 21
+d=8, N=2000: accepted 1046, rejected 954 {'ACCEPT': 1046, 'REJECT_DELTA4_OUT_OF_BASIN': 954}, wrong decodes 0, max regeneration steps 21
+    (random, non-aligned directions)
+d=6, N=3000: accepted 2147, rejected 853, wrong decodes 0
+
+=== (C) undetectable failures beyond the safe radius (gates are blind to WHICH crystal point) ===
+quarter-turn construction: d_F(X+, intended I) = 1.253102; gate: REJECT_DELTA4_OUT_OF_BASIN; decoded WRONG point (quarter turn)
+quarter-turn construction: d_F(X+, intended I) = 1.254102; gate: ACCEPT; decoded WRONG point (quarter turn)
+=> with residual r_(n-1) = s_out, an aligned write error delta >= 0.759517 can be silently mis-decoded; with r = 0 the threshold is 1.253102
+rho(S_5) 3-cycle (d_F = 2.961922): closest gate-accepted state decoding to it lies at d_F = 2.183689 from I (proved lower bound 2 sqrt2 pi/3 - s_in = 1.993583)
+
+=== (D) write-ready threshold D_w: admissible write radius and certified extra steps ===
+D_w = 0.413 : residual r <= 0.493585; delta_adm = 0.199178 (8.07 deg single-plane); delta_safe = 0.759517; exit certified once S <= 0.454379
+D_w = 0.2   : residual r <= 0.327919; delta_adm = 0.364844 (14.78 deg single-plane); delta_safe = 0.925183; exit certified once S <= 0.316165
+D_w = 0.1   : residual r <= 0.227606; delta_adm = 0.465156 (18.85 deg single-plane); delta_safe = 1.025496; exit certified once S <= 0.223517
+D_w = 0.05  : residual r <= 0.159592; delta_adm = 0.533171 (21.60 deg single-plane); delta_safe = 1.093510; exit certified once S <= 0.157987
+D_w = 0.01  : residual r <= 0.071113; delta_adm = 0.621650 (25.19 deg single-plane); delta_safe = 1.181990; exit certified once S <= 0.070427
+D_w = 0.001 : residual r <= 0.023242; delta_adm = 0.669520 (27.13 deg single-plane); delta_safe = 1.229860; exit certified once S <= 0.021448
+stream with D_w = 0.01 and delta_n = delta_adm(0.01) (d=6, N=2000): accepted 2000, rejected 0, wrong 0, max steps 25, max residual 0.065664
+
+=== (E) fixed-time variant: regeneration-time condition (continuous flow, eta = 1, mu = 8) ===
+r* = 0.1000, delta_max = 0.3000: Delta t_regen >= T_cert(r*+delta -> r*) = 0.18705  (= 74.8 continuous-time units of h = 0.0025)
+r* = 0.3000, delta_max = 0.5000: Delta t_regen >= T_cert(r*+delta -> r*) = 0.20260  (= 81.0 continuous-time units of h = 0.0025)
+r* = 0.4936, delta_max = 0.1992: Delta t_regen >= T_cert(r*+delta -> r*) = 0.07448  (= 29.8 continuous-time units of h = 0.0025)
+r* = 0.2000, delta_max = 0.7000: Delta t_regen >= T_cert(r*+delta -> r*) = 0.33138  (= 132.6 continuous-time units of h = 0.0025)
+r* = 0.4000, delta_max = 0.5500: Delta t_regen >= T_cert(r*+delta -> r*) = 0.30876  (= 123.5 continuous-time units of h = 0.0025)
+
+=== (F) gate spoofing examples of v2.0 Thm B.3 ===
+scale spoof (8/7)^(1/4) diag(R(45deg), I_4): Delta4(X) = 0.285714 (passes the Delta4 test), Delta4(polar X) = 1.000000 (saddle), delta_perp = 0.1691 -> REJECT_ORTH_DEFECT
+reflection spoof diag(-1,1,...,1): Delta4 = 0.0, delta_perp = 0.0 -> REJECT_DET_NONPOS

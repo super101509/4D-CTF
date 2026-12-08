@@ -1,0 +1,26 @@
+five-phase odd-even transposition routing on the n^3 mesh (one payload per cell, <= 1 per directed edge/step)
+ n     N   perm        time  5n   lower bd  hops      5nN       sum dist  per-phase times
+ 4    64   random       20   20        8       510      1280        238  [4, 4, 4, 4, 4]
+ 4    64   random       20   20        7       460      1280        262  [4, 4, 4, 4, 4]
+ 4    64   antipodal    12   20        9       576      1280        384  [4, 4, 4, 0, 0]
+ 6   216   random       30   30       13      2728      6480       1206  [6, 6, 6, 6, 6]
+ 6   216   random       29   30       13      2788      6480       1294  [6, 6, 6, 5, 6]
+ 6   216   antipodal    18   30       15      3240      6480       1944  [6, 6, 6, 0, 0]
+ 8   512   random       40   40       17      8944     20480       4072  [8, 8, 8, 8, 8]
+ 8   512   random       40   40       18      8872     20480       4090  [8, 8, 8, 8, 8]
+ 8   512   antipodal    24   40       21     10752     20480       6144  [8, 8, 8, 0, 0]
+10  1000   random       50   50       25     22546     50000       9880  [10, 10, 10, 10, 10]
+10  1000   random       50   50       25     22550     50000       9974  [10, 10, 10, 10, 10]
+10  1000   antipodal    30   50       27     27000     50000      15000  [10, 10, 10, 0, 0]
+12  1728   random       60   60       30     47552    103680      20484  [12, 12, 12, 12, 12]
+12  1728   random       60   60       27     47446    103680      20600  [12, 12, 12, 12, 12]
+12  1728   antipodal    36   60       33     57024    103680      31104  [12, 12, 12, 0, 0]
+all assertions passed: time <= 5n = 5 N^(1/3), hops <= 5nN = 5 N^(4/3), final positions = pi
+stress test (odd / small n; structured permutations): max time / 5n and max hops / 5nN over all instances
+  n=1: 9 permutations, max T/(5n) = 0.000, max W/(5nN) = 0.000
+  n=2: 306 permutations, max T/(5n) = 0.500, max W/(5nN) = 0.475
+  n=3: 306 permutations, max T/(5n) = 1.000, max W/(5nN) = 0.444
+  n=5: 106 permutations, max T/(5n) = 1.000, max W/(5nN) = 0.544
+  n=7: 46 permutations, max T/(5n) = 1.000, max W/(5nN) = 0.588
+  n=9: 16 permutations, max T/(5n) = 1.000, max W/(5nN) = 0.612
+stress test passed

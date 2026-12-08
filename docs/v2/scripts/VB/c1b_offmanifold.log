@@ -1,0 +1,4 @@
+(P) max rel residual of Y^TY-I = T^T(X^TX-I)T + A^4/4: 2.06e-09; max delta_perp(Y)/bound = 1.000000 (<=1)
+(G) max generator deviation / bound = 0.195596 (<=1)
+(C) max ||polar(HT)-polar(T)|| / [2||(H-I)T||/(s_min(HT)+s_min(T))] = 0.194688 (<=1)
+Note: when H commutes with T2(A) the polar factor of H T2 equals polar(T2) = exp(Delta2(A)) exactly; the deviation is driven by [H, A + A^2/2] (first order in ||H-I|| and ||A||).

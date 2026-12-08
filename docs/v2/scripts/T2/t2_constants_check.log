@@ -1,0 +1,36 @@
+=== (1) signed-cycle contributions to d_F(I, W)^2 (units of pi^2) ===
+  l = 1, eps = +1: sum theta^2 / pi^2 = 0.000000   [formula (l^2-1)/(3l) = 0.000000]
+  l = 1, eps = -1: sum theta^2 / pi^2 = 1.000000   [contains eigenvalue -1]
+  l = 2, eps = +1: sum theta^2 / pi^2 = 1.000000   [contains eigenvalue -1]
+  l = 2, eps = -1: sum theta^2 / pi^2 = 0.500000   [formula (l^2-1)/(3l) = 0.500000]
+  l = 3, eps = +1: sum theta^2 / pi^2 = 0.888889   [formula (l^2-1)/(3l) = 0.888889]
+  l = 3, eps = -1: sum theta^2 / pi^2 = 1.222222   [contains eigenvalue -1]
+  l = 4, eps = +1: sum theta^2 / pi^2 = 1.500000   [contains eigenvalue -1]
+  l = 4, eps = -1: sum theta^2 / pi^2 = 1.250000   [formula (l^2-1)/(3l) = 1.250000]
+  l = 5, eps = +1: sum theta^2 / pi^2 = 1.600000   [formula (l^2-1)/(3l) = 1.600000]
+  l = 5, eps = -1: sum theta^2 / pi^2 = 1.800000   [contains eigenvalue -1]
+  l = 6, eps = +1: sum theta^2 / pi^2 = 2.111111   [contains eigenvalue -1]
+  l = 6, eps = -1: sum theta^2 / pi^2 = 1.944444   [formula (l^2-1)/(3l) = 1.944444]
+  l = 7, eps = +1: sum theta^2 / pi^2 = 2.285714   [formula (l^2-1)/(3l) = 2.285714]
+  l = 7, eps = -1: sum theta^2 / pi^2 = 2.428571   [contains eigenvalue -1]
+
+=== (2) sharpness of the fail-safe threshold ===
+d_min - s_in = 1.253102;  d_min - s_fwd(0.960 - eps4) = 1.253247;  gap = 1.443e-04
+  t = 1.2532456: Delta4 = 0.95992055  ->  REJECT
+  t = 1.2532476: Delta4 = 0.95991944  ->  ACCEPT
+
+=== (3) equiangular disjoint k-plane directions: sqrt(k) sin x - sin(sqrt(k) x) on sqrt(k) x in (0, pi) ===
+  k = 2: min = +2.357e-19
+  k = 3: min = +5.775e-19
+  k = 4: min = +9.999e-19
+  k = 8: min = +3.300e-18
+
+=== (4) protocol constants ===
+s_acc = 0.692763, s_out = 0.493585, delta_adm = 0.199178 (8.070 deg single-plane), delta_safe = 0.759517, theta_max at exit <= 19.9972 deg
+rho(S_k) bound: 2 sqrt2 pi/3 - s_in = 1.993583
+
+=== (5) directed rounding of the constants used as bounds (mpmath, 40 digits) ===
+eps4(16,1e-5) <= 0.0000800009;  s_in in [0.968339183, 0.968339184];  s_acc in [0.692762585, 0.692762586]
+D_w = 0.413: residual r <= 0.493585; delta_adm = s_acc - r >= 0.199177 (8.069 deg single-plane, rounded down); delta_safe >= 0.759517; theta_max <= 19.9973 deg
+D_w = 0.01 : residual r <= 0.071113; delta_adm = s_acc - r >= 0.621649 (25.185 deg single-plane, rounded down); delta_safe >= 1.181989; theta_max <= 2.8811 deg
+fail-safe threshold d_min - s_in >= 1.253102;  undetectable threshold d_min - s_fwd(0.96 - eps4) <= 1.253247;  3A bound 2 sqrt2 pi/3 - s_in >= 1.993582

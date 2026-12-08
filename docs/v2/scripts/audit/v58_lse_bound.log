@@ -1,0 +1,2 @@
+min (min_f - lower) = -1.421e-14  (>= 0 required); smallest relative slack (min_f-lower)/(lnM/b) = 2.765e-06
+min (upper - min_f) = -4.547e-13  (>= 0 required)

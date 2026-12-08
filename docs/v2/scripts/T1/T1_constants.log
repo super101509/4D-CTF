@@ -1,0 +1,124 @@
+=== 0. symbolic check of k', k'' (sympy) ===
+  simplify(diff(k) - k')  = 0
+  simplify(diff(k,2) - k'') = 0
+  h(a) = 2a(2-a)(1-a)^2 expanded: -2*x**4 + 8*x**3 - 10*x**2 + 4*x ; h'' = -4*(6*x**2 - 12*x + 5)
+  roots of 6a^2-12a+5: [1 - sqrt(6)/6, sqrt(6)/6 + 1] = [0.591751709536137, 1.4082482904638631]
+  2c^2(1-c^2) with c=cos(alpha) equals sin^2(2 alpha)/2: True
+
+=== 1. lock constants (Theorem 1.5 / Corollary 1.7) ===
+  phi_opt [rad]                                              = 0.37749011544419500881
+  phi_opt [deg]                                              = 21.628590422858588598
+  s_opt = sqrt2 phi_opt                                      = 0.53385164092296592867
+  eps_prov = max_s Gam(s) = 2 k(phi_opt)                     = 0.48960496045421300661
+  g(phi_opt) = eps_prov/sqrt2                                = 0.3462029876397454503
+  Gam(pi/(4 sqrt2)) = 2 k(pi/8)   [elementary pi/8 bound]    = 0.48853449252944749783
+  phi_crit [rad] (zero of k)                                 = 0.69847073400894277074
+  phi_crit [deg]                                             = 40.019425172117154286
+  s_crit = sqrt2 phi_crit                                    = 0.98778678495613746825
+  pi/(2 sqrt2) (coordinate-plane basin radius)               = 1.1107207345395915618
+  s_crit / (pi/(2 sqrt2))                                    = 0.88932055938
+  pi/(4 sqrt2) (v1.1 trapping radius s*)                     = 0.55536036726979578088
+  pi/sqrt2 (min distance between crystal points)             = 2.2214414690791831235
+  slope s_opt/eps_prov  (chord bound s_- <= slope*eps)       = 1.0903722062531896951
+  1/2 - eps_prov (gap to sharp coordinate-plane threshold)   = 0.0103950395458
+  relative gap (1/2 - eps_prov)/(1/2)                        = 0.0207900790916
+  g(pi/8) / (1/(2 sqrt2))  [proved fraction of (3.27)]       = 0.977068985058895
+  k''(phi) max on [0, pi/4] (must be < 0 except at 0)        = -0.0062831835
+  k''(pi/4)                                                  = -3.0
+  k(pi/4) (< 0)                                              = -0.142699081699
+  k'(phi_opt) residual                                       = -5.7397e-42
+  max k on [pi/4, pi/2] (grid of 4001)                       = -0.14269908
+
+=== 2. s_-(eps), s_+(eps) table (roots of Gam(s) = eps) ===
+       eps       s_-(eps)    eps/sqrt2    slope*eps     s_+(eps)
+    0.0125 0.008839755745 0.0088388348  0.013629653 0.9818016852
+    0.0166  0.01174013002  0.011737973  0.018100179 0.9798238415
+      0.05  0.03541454071  0.035355339   0.05451861 0.9634240135
+       0.1  0.07119108626  0.070710678   0.10903722 0.9378046869
+       0.2   0.1455049699   0.14142136   0.21807444 0.8815882653
+       0.3   0.2276376111   0.21213203   0.32711166 0.8151680607
+       0.4   0.3288888985   0.28284271   0.43614888 0.7277399143
+      0.45   0.3996767194   0.31819805   0.49066749 0.6632700718
+      0.47   0.4401744139   0.33234019   0.51247494 0.6252005592
+      0.48    0.468604723   0.33941125   0.52337866 0.5979641664
+     0.489   0.5176003505   0.34577522   0.53319201 0.5500318359
+
+=== 3. uniqueness threshold eps_uniq: H_lb(phi_-(eps)) = eps/2 (Theorem 1.10, H_lb of Proposition 1.9) ===
+  eps_uniq                                                   = 0.4770508217492185
+  phi_-(eps_uniq) [rad]                                      = 0.324659724542
+  s_-(eps_uniq)                                              = 0.459138185604
+  H_lb at that radius                                        = 0.238525410875
+  zero of H_lb [rad]                                         = 0.378943505929
+  zero of H_lb [deg]                                         = 21.7118635636
+  provable convexity radius s_cvx = sqrt2 * zero             = 0.535907045457
+  coordinate-plane convexity radius pi/(4 sqrt2)             = 0.55536036727
+  coordinate-plane Hessian zero pi/8 [deg]                   = 22.5
+  eps=0.0125: phi_-=0.0062506512, H_lb(phi_-)=0.99968745, eps/2=0.00625, strong-convexity modulus H_lb-eps/2 = 0.993437
+  eps=0.3: phi_-=0.1609641, H_lb(phi_-)=0.79787154, eps/2=0.15, strong-convexity modulus H_lb-eps/2 = 0.647872
+  eps=0.45: phi_-=0.28261412, H_lb(phi_-)=0.40860135, eps/2=0.225, strong-convexity modulus H_lb-eps/2 = 0.183601
+  eps=0.47: phi_-=0.31125031, H_lb(phi_-)=0.29435412, eps/2=0.235, strong-convexity modulus H_lb-eps/2 = 0.0593541
+  eps=0.475: phi_-=0.32044923, H_lb(phi_-)=0.25620461, eps/2=0.2375, strong-convexity modulus H_lb-eps/2 = 0.0187046
+
+=== 4. unloaded contraction (Corollary 1.11) ===
+  s0=0.968339: kappa(phi0)=k(phi0)/phi0 = 0.02928394166
+  s0=0.53385164: kappa(phi0)=k(phi0)/phi0 = 0.6485003718
+  s0=0.5: kappa(phi0)=k(phi0)/phi0 = 0.6887129828
+  T(s0=0.968339 -> s1=0.45442271) = 2.763297653 / (eta mu)
+  T(s0=0.53385164 -> s1=0.1) = 1.894095945 / (eta mu)
+  T(s0=0.968339 -> s1=0.001) = 9.037569626 / (eta mu)
+  write-regenerate (Corollary 1.12): minimal regeneration time T_eps(r* + delta -> r*) under ds/dt <= -(Gam(s)-eps)/sqrt2
+    eps=0, write error delta=0.5 (single-plane angle 20.2571 deg), residual r*=0.05: T = 2.6389398 / (eta mu)
+    eps=0, write error delta=0.9 (single-plane angle 36.4628 deg), residual r*=0.05: T = 4.6647059 / (eta mu)
+    eps=0.0125, write error delta=0.5 (single-plane angle 20.2571 deg), residual r*=0.05: T = 2.8331337 / (eta mu)
+    eps=0.3, write error delta=0.3 (single-plane angle 12.1543 deg), residual r*=0.3: T = 2.8564599 / (eta mu)
+
+=== 5. Delta4 thresholds (Theorem 1.15, Corollary 1.19) ===
+  Delta4 <= 0.96: d_F bound asin(sqrt D)/sqrt2               = 0.968339183303125
+  Delta4 <= 0.96: phi bound [deg]                            = 39.23152048359226
+  Delta4 <= 0.413: d_F bound asin(sqrt D)/sqrt2              = 0.4935273489504121
+  Delta4 <= 0.413: phi bound [deg]                           = 19.99488261284179
+  sin^2(2 phi_crit) = largest Delta4 threshold certifying d_F < s_crit = 0.9700777906506128
+  margin s_crit - d_F(0.960)                                 = 0.01944760165
+  sin^2(40 deg)                                              = 0.4131759111665348
+  max eps_4 with 0.413+eps_4 certifying theta_max < 20 deg   = 0.0001759111665
+  sqrt2 * 20 deg                                             = 0.493653659795374
+  Delta4 level reproducing outline d_F = 0.493649            = 0.413169421344
+    => implied eps_4 = that - 0.413                          = 0.000169421
+  s_exit,conv with eps_4 = 0: sqrt(0.413/2)                  = 0.4544227107000705
+  eps_4 implied by outline s_exit = 0.454379                 = 7.94487e-5
+  reverse bound: d_F <= s_exit => Delta4 <= 2 s_exit^2       = 0.4129205513
+  rounding interval of eps_4 implied by s_exit = 0.454379 +- 5e-7: 7.854e-5 .. 8.0357e-5
+  rounding interval of eps_4 implied by d_F = 0.493649 +- 5e-7: 0.00016872 .. 0.00017012
+  largest eps_4 keeping the IF1 claim d_F < 0.4936 (sin^2(sqrt2*0.4936) - 0.413) = 0.000101179
+  eps_4 at delta_inv = 1e-5, reading: sharp eta = 1-sqrt(1-delta), M = sqrt(1+delta)  [recommended]
+    d= 4: eps_4 = 4.00004e-5; s_exit,conv = sqrt((0.413-eps_4)/2) = 0.4544007; exit certificate d_F <= 0.49355607, theta_max <= 19.996046 deg; IF1 d_F < 0.4936: True
+    d= 6: eps_4 = 4.89903e-5; s_exit,conv = sqrt((0.413-eps_4)/2) = 0.45439576; exit certificate d_F <= 0.49356253, theta_max <= 19.996308 deg; IF1 d_F < 0.4936: True
+    d= 8: eps_4 = 5.65691e-5; s_exit,conv = sqrt((0.413-eps_4)/2) = 0.45439159; exit certificate d_F <= 0.49356797, theta_max <= 19.996528 deg; IF1 d_F < 0.4936: True
+    d=16: eps_4 = 8.00008e-5; s_exit,conv = sqrt((0.413-eps_4)/2) = 0.4543787; exit certificate d_F <= 0.49358479, theta_max <= 19.99721 deg; IF1 d_F < 0.4936: True
+  eps_4 at delta_inv = 1e-5, reading: loose eta = delta, M = 1                      [factor-2 loose]
+    d= 4: eps_4 = 8.0e-5; s_exit,conv = sqrt((0.413-eps_4)/2) = 0.4543787; exit certificate d_F <= 0.49358479, theta_max <= 19.99721 deg; IF1 d_F < 0.4936: True
+    d= 6: eps_4 = 9.79796e-5; s_exit,conv = sqrt((0.413-eps_4)/2) = 0.4543688; exit certificate d_F <= 0.4935977, theta_max <= 19.997733 deg; IF1 d_F < 0.4936: True
+    d= 8: eps_4 = 0.000113137; s_exit,conv = sqrt((0.413-eps_4)/2) = 0.45436046; exit certificate d_F <= 0.49360859, theta_max <= 19.998174 deg; IF1 d_F < 0.4936: False
+    d=16: eps_4 = 0.00016; s_exit,conv = sqrt((0.413-eps_4)/2) = 0.45433468; exit certificate d_F <= 0.49364224, theta_max <= 19.999537 deg; IF1 d_F < 0.4936: False
+  T(0.968339183 -> s_exit,conv(d=16, sharp)) * eta mu        = 2.763435042
+  equal-angle coordinate m-plane rotations (outline 10.2 item 4): Delta4 = m sin^2(2 psi) <= 0.96
+    m=1: max psi = 39.23152 deg, d_F = sqrt(2m) psi = 0.96833918
+    m=2: max psi = 21.926889 deg, d_F = sqrt(2m) psi = 0.76539283
+    m=3: max psi = 17.224951 deg, d_F = sqrt(2m) psi = 0.73639527
+    m=4: max psi = 14.666937 deg, d_F = sqrt(2m) psi = 0.72403872
+    m=8: max psi = 10.133951 deg, d_F = sqrt(2m) psi = 0.70748321
+  equal-angle coordinate m-plane rotations: exit gate Delta4 <= 0.413
+    m=1: max psi = 19.994883 deg, d_F = 0.49352735
+    m=2: max psi = 13.513898 deg, d_F = 0.47172404
+    m=3: max psi = 10.889719 deg, d_F = 0.46555356
+    m=4: max psi = 9.3715486 deg, d_F = 0.46262993
+  spoof examples (outline 4.2 item 3):
+    d=6: Delta4((8/7)^(1/4) diag(R45, I)) = 0.2857142857  (= (8-d)/7); singular values (8/7)^(1/4) = 1.142857143^(1/4) = 1.033946308
+    d=8: Delta4((8/7)^(1/4) diag(R45, I)) = 0.0  (= (8-d)/7); singular values (8/7)^(1/4) = 1.142857143^(1/4) = 1.033946308
+    d=16: Delta4((8/7)^(1/4) diag(R45, I)) = -1.142857143  (= (8-d)/7); singular values (8/7)^(1/4) = 1.142857143^(1/4) = 1.033946308
+    note: for d >= 9 the scaled matrix has Delta4 < 0 (still <= 0.96): the Delta4 test alone cannot reject it.
+
+=== 6. v1.1 coordinate-plane facts reused ===
+  coordinate-plane capacity max = 1/2 at phi = pi/8, s =     = 0.5553603672697958
+  eps_perp = 2 sqrt6/9                                       = 0.5443310539518174
+  v2.0 IF5 calibrated eps = 0.0125: s_-(eps)                 = 0.008839755745

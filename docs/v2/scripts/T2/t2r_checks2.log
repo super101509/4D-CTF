@@ -1,0 +1,30 @@
+s_opt = 0.533851640923;  gamma > 0 certified on (0, 0.987786784956]
+
+=== (A) Remark 2.19: v2.0 schedule from the equiangular 3-plane gate radius s_3pl = sqrt6 * theta ===
+theta = 17.224951 deg, s_3pl = 0.73639527: proved: -> s_opt 33, -> 0.4936 38;  conj. 2.16: -> s_opt 31, -> 0.4936 37
+theta = 17.23 deg, s_3pl = 0.73661112: proved: -> s_opt 33, -> 0.4936 38;  conj. 2.16: -> s_opt 31, -> 0.4936 37
+
+=== (B) Corollary 2.9, discrete variant: steps from r*+delta_max down to r* (D_0 = 2 (r*+delta)^2) ===
+(r*, delta_max) = (0.1, 0.3): 3-shell: K = 18 (final Gram-defect bounds 2.64e-18, 1.87e-18);  h = 0.0113: K = 17 (final Gram-defect bounds 2.0e-19, 1.41e-19)
+(r*, delta_max) = (0.3, 0.5): 3-shell: K = 20 (final Gram-defect bounds 2.09e-14, 1.47e-14);  h = 0.0113: K = 20 (final Gram-defect bounds 1.43e-15, 1.01e-15)
+(r*, delta_max) = (0.4936, 0.1992): 3-shell: K = 11 (final Gram-defect bounds 8.76e-13, 6.2e-13);  h = 0.0113: K = 8 (final Gram-defect bounds 6.82e-14, 4.82e-14)
+(r*, delta_max) = (0.2, 0.7): 3-shell: K = 26 (final Gram-defect bounds 5.01e-11, 3.54e-11);  h = 0.0113: K = 34 (final Gram-defect bounds 4.75e-17, 3.36e-17)
+(r*, delta_max) = (0.4, 0.55): 3-shell: K = 30 (final Gram-defect bounds 3.53e-9, 2.5e-9);  h = 0.0113: K = 42 (final Gram-defect bounds 1.64e-14, 1.16e-14)
+
+=== (C) low-precision storage: fraction of states with dperp_F <= 1e-5 after rounding ===
+d= 8 s=0      : FP16 pass 100.0% (dperp in [0.00e+00, 0.00e+00]);  BF16 pass 100.0% (dperp in [0.00e+00, 0.00e+00])
+d= 8 s=0.0001 : FP16 pass 100.0% (dperp in [4.46e-09, 1.19e-07]);  BF16 pass 100.0% (dperp in [4.51e-09, 8.46e-08])
+d= 8 s=0.0003 : FP16 pass 100.0% (dperp in [4.07e-08, 2.25e-07]);  BF16 pass 100.0% (dperp in [3.89e-08, 6.71e-07])
+d= 8 s=0.001  : FP16 pass 100.0% (dperp in [3.94e-07, 5.95e-07]);  BF16 pass 100.0% (dperp in [4.54e-07, 1.55e-06])
+d= 8 s=0.002  : FP16 pass 100.0% (dperp in [1.54e-06, 1.82e-06]);  BF16 pass 100.0% (dperp in [1.85e-06, 6.85e-06])
+d= 8 s=0.003  : FP16 pass 100.0% (dperp in [3.34e-06, 4.17e-06]);  BF16 pass 100.0% (dperp in [4.11e-06, 8.70e-06])
+d= 8 s=0.01   : FP16 pass   0.0% (dperp in [3.67e-05, 4.36e-05]);  BF16 pass   0.0% (dperp in [3.94e-05, 5.60e-05])
+d= 8 s=0.05   : FP16 pass   0.0% (dperp in [6.47e-04, 9.79e-04]);  BF16 pass   0.0% (dperp in [9.13e-04, 1.06e-03])
+d=16 s=0      : FP16 pass 100.0% (dperp in [0.00e+00, 0.00e+00]);  BF16 pass 100.0% (dperp in [0.00e+00, 0.00e+00])
+d=16 s=0.0001 : FP16 pass 100.0% (dperp in [3.32e-09, 8.44e-08]);  BF16 pass 100.0% (dperp in [3.42e-09, 4.35e-08])
+d=16 s=0.0003 : FP16 pass 100.0% (dperp in [3.10e-08, 1.84e-07]);  BF16 pass 100.0% (dperp in [3.08e-08, 3.79e-07])
+d=16 s=0.001  : FP16 pass 100.0% (dperp in [3.89e-07, 4.96e-07]);  BF16 pass 100.0% (dperp in [5.21e-07, 1.67e-06])
+d=16 s=0.002  : FP16 pass 100.0% (dperp in [1.15e-06, 1.31e-06]);  BF16 pass 100.0% (dperp in [1.66e-06, 4.07e-06])
+d=16 s=0.003  : FP16 pass 100.0% (dperp in [2.44e-06, 2.64e-06]);  BF16 pass 100.0% (dperp in [3.49e-06, 6.01e-06])
+d=16 s=0.01   : FP16 pass   0.0% (dperp in [2.57e-05, 2.78e-05]);  BF16 pass   0.0% (dperp in [3.13e-05, 3.78e-05])
+d=16 s=0.05   : FP16 pass   0.0% (dperp in [6.38e-04, 6.94e-04]);  BF16 pass   0.0% (dperp in [6.44e-04, 7.20e-04])

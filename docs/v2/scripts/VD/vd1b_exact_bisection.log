@@ -1,0 +1,12 @@
+L= 4 periodic=False vf=1: straight cut=  12  MILP opt=12.00000000000094  dual bound=12.00000000000094  (0.1s; Optimization terminated successfully. (HiGHS Status 7: Optimal))  L*log2L=8
+L= 4 periodic=False vf=2: straight cut=  16  MILP opt=16.0  dual bound=16.0  (0.0s; Optimization terminated successfully. (HiGHS Status 7: Optimal))  L*log2L=8
+L= 4 periodic=True  vf=1: straight cut=  16  MILP opt=16.0  dual bound=16.0  (0.1s; Optimization terminated successfully. (HiGHS Status 7: Optimal))  L*log2L=8
+L= 4 periodic=True  vf=2: straight cut=  20  MILP opt=19.999999999999947  dual bound=19.999999999999947  (0.1s; Optimization terminated successfully. (HiGHS Status 7: Optimal))  L*log2L=8
+L= 8 periodic=False vf=1: straight cut=  32  MILP opt=32.00000000000002  dual bound=32.00000000000002  (2.6s; Optimization terminated successfully. (HiGHS Status 7: Optimal))  L*log2L=24
+L= 8 periodic=False vf=2: straight cut=  40  MILP opt=40.00000000000001  dual bound=40.00000000000001  (1.1s; Optimization terminated successfully. (HiGHS Status 7: Optimal))  L*log2L=24
+L= 8 periodic=True  vf=1: straight cut=  48  MILP opt=47.99999999999986  dual bound=47.99999999999986  (5.3s; Optimization terminated successfully. (HiGHS Status 7: Optimal))  L*log2L=24
+L= 8 periodic=True  vf=2: straight cut=  56  MILP opt=56.00000000000005  dual bound=56.00000000000005  (2.3s; Optimization terminated successfully. (HiGHS Status 7: Optimal))  L*log2L=24
+L=16 periodic=False vf=1: straight cut=  80  MILP opt=80.00000000000004  dual bound=80.00000000000004  (15.9s; Optimization terminated successfully. (HiGHS Status 7: Optimal))  L*log2L=64
+L=16 periodic=False vf=2: straight cut=  96  MILP opt=96.00000000000026  dual bound=96.00000000000026  (6.5s; Optimization terminated successfully. (HiGHS Status 7: Optimal))  L*log2L=64
+L=16 periodic=True  vf=1: straight cut= 128  MILP opt=127.99999999999997  dual bound=84.0  (150.0s; Time limit reached. (HiGHS Status 13: Time limit reached))  L*log2L=64
+L=16 periodic=True  vf=2: straight cut= 144  MILP opt=144.00000000000009  dual bound=144.00000000000009  (20.9s; Optimization terminated successfully. (HiGHS Status 7: Optimal))  L*log2L=64

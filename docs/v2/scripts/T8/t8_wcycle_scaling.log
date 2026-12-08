@@ -1,0 +1,25 @@
+columns: rho_TG (exact, Thm 8.5) | rho_W plain | rho_W scaled | kappa_cyc(scaled) | work/cycle in fine matvecs (scalar impl.)
+
+--- delta=1/L^2 (xi=L) ---
+ L=   8 lev=3 delta=1.56e-02: rho_TG=0.3932 | rho_W plain=0.5643 | rho_W scaled=0.4591 | kappa_cyc=     88.9x | W=14.40 fine matvecs/cycle | omega_z=[0.14, 0.279, 0.555] (0.0s)
+ L=  16 lev=4 delta=3.91e-03: rho_TG=0.4629 | rho_W plain=0.7341 | rho_W scaled=0.5795 | kappa_cyc=    249.3x | W=17.60 fine matvecs/cycle | omega_z=[0.14, 0.28, 0.559, 1.115] (0.0s)
+ L=  32 lev=5 delta=9.77e-04: rho_TG=0.4845 | rho_W plain=0.8502 | rho_W scaled=0.6668 | kappa_cyc=    741.0x | W=20.07 fine matvecs/cycle | omega_z=[0.14, 0.28, 0.56, 1.119, 2.234] (0.1s)
+ L=  64 lev=6 delta=2.44e-04: rho_TG=0.4927 | rho_W plain=0.9192 | rho_W scaled=0.7261 | kappa_cyc=   2340.7x | W=20.94 fine matvecs/cycle | omega_z=[0.14, 0.28, 0.56, 1.12, 2.239, 4.474] (0.6s)
+ L= 128 lev=7 delta=6.10e-05: rho_TG=0.4968 | rho_W plain=0.9577 | rho_W scaled=0.7676 | kappa_cyc=   7736.8x | W=20.40 fine matvecs/cycle | omega_z=[0.14, 0.28, 0.56, 1.12, 2.24, 4.479, 8.954] (2.6s)
+ L= 256 lev=8 delta=1.53e-05: rho_TG=0.4989 | rho_W plain=0.9783 | rho_W scaled=0.7980 | kappa_cyc=  26413.2x | W=21.58 fine matvecs/cycle | omega_z=[0.14, 0.28, 0.56, 1.12, 2.24, 4.48, 8.958, 17.914] (18.6s)
+
+--- delta=1e-4 (xi=100) ---
+ L=   8 lev=3 delta=1.00e-04: rho_TG=0.4043 | rho_W plain=0.5771 | rho_W scaled=0.4721 | kappa_cyc=  13401.0x | W=14.40 fine matvecs/cycle | omega_z=[0.14, 0.28, 0.56] (0.0s)
+ L=  16 lev=4 delta=1.00e-04: rho_TG=0.4721 | rho_W plain=0.7418 | rho_W scaled=0.5893 | kappa_cyc=   9442.1x | W=17.60 fine matvecs/cycle | omega_z=[0.14, 0.28, 0.56, 1.12] (0.1s)
+ L=  32 lev=5 delta=1.00e-04: rho_TG=0.4925 | rho_W plain=0.8544 | rho_W scaled=0.6745 | kappa_cyc=   7031.4x | W=19.20 fine matvecs/cycle | omega_z=[0.14, 0.28, 0.56, 1.12, 2.239] (0.1s)
+ L=  64 lev=6 delta=1.00e-04: rho_TG=0.4954 | rho_W plain=0.9208 | rho_W scaled=0.7306 | kappa_cyc=   5605.8x | W=20.00 fine matvecs/cycle | omega_z=[0.14, 0.28, 0.56, 1.12, 2.239, 4.478] (0.4s)
+ L= 128 lev=7 delta=1.00e-04: rho_TG=0.4957 | rho_W plain=0.9568 | rho_W scaled=0.7634 | kappa_cyc=   4821.1x | W=20.40 fine matvecs/cycle | omega_z=[0.14, 0.28, 0.56, 1.12, 2.239, 4.478, 8.95] (3.2s)
+ L= 256 lev=8 delta=1.00e-04: rho_TG=0.4957 | rho_W plain=0.9742 | rho_W scaled=0.7692 | kappa_cyc=   4685.2x | W=20.60 fine matvecs/cycle | omega_z=[0.14, 0.28, 0.56, 1.12, 2.239, 4.478, 8.95, 17.88] (21.0s)
+
+--- delta=0.01 (xi=10) ---
+ L=   8 lev=3 delta=1.00e-02: rho_TG=0.3971 | rho_W plain=0.5689 | rho_W scaled=0.4638 | kappa_cyc=    137.1x | W=14.90 fine matvecs/cycle | omega_z=[0.14, 0.28, 0.557] (0.0s)
+ L=  16 lev=4 delta=1.00e-02: rho_TG=0.4489 | rho_W plain=0.7219 | rho_W scaled=0.5643 | kappa_cyc=    102.1x | W=18.35 fine matvecs/cycle | omega_z=[0.14, 0.28, 0.557, 1.106] (0.1s)
+ L=  32 lev=5 delta=1.00e-02: rho_TG=0.4489 | rho_W plain=0.8080 | rho_W scaled=0.5948 | kappa_cyc=     92.7x | W=20.07 fine matvecs/cycle | omega_z=[0.14, 0.28, 0.557, 1.106, 2.182] (0.2s)
+ L=  64 lev=6 delta=1.00e-02: rho_TG=0.4493 | rho_W plain=0.8221 | rho_W scaled=0.5948 | kappa_cyc=     92.7x | W=20.94 fine matvecs/cycle | omega_z=[0.14, 0.28, 0.557, 1.106, 2.182, 4.248] (0.8s)
+ L= 128 lev=7 delta=1.00e-02: rho_TG=0.4493 | rho_W plain=0.8221 | rho_W scaled=0.5948 | kappa_cyc=     92.7x | W=21.37 fine matvecs/cycle | omega_z=[0.14, 0.28, 0.557, 1.106, 2.182, 4.248, 8.064] (4.6s)
+ L= 256 lev=8 delta=1.00e-02: rho_TG=0.4494 | rho_W plain=0.8221 | rho_W scaled=0.5948 | kappa_cyc=     92.7x | W=21.58 fine matvecs/cycle | omega_z=[0.14, 0.28, 0.557, 1.106, 2.182, 4.248, 8.064, 14.639] (46.5s)

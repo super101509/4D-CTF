@@ -1,0 +1,28 @@
+M0-regen chain check (3-shell schedule, mu = 8, m = 1, delta_inv = 1e-5, eps4 at d = 16):
+  start (S, D, delta, delta') = (s_acc, 0.960, delta_inv, delta_inv); exit when 2 S^2 + eps4(16, delta) <= target
+  target 0.413 beta=0    : certified exit K = 12, S_K <= 0.436263, Gram defects at exit <= (4.642e-13, 3.282e-13); excess over beta <= 4.642e-13; max over steps (1.000e-05, 1.000e-05); chain closes (both <= delta_inv): True
+  target 0.413 beta=1e-7 : certified exit K = 12, S_K <= 0.436265, Gram defects at exit <= (1.000e-07, 1.000e-07); excess over beta <= 5.914e-13; max over steps (1.000e-05, 1.000e-05); chain closes (both <= delta_inv): True
+  target 0.413 beta=1e-6 : certified exit K = 12, S_K <= 0.436283, Gram defects at exit <= (1.000e-06, 1.000e-06); excess over beta <= 2.412e-12; max over steps (1.000e-05, 1.000e-05); chain closes (both <= delta_inv): True
+  target 0.413 beta=5e-6 : certified exit K = 12, S_K <= 0.436361, Gram defects at exit <= (5.000e-06, 5.000e-06); excess over beta <= 2.521e-11; max over steps (1.000e-05, 1.000e-05); chain closes (both <= delta_inv): True
+  target 0.413 beta=9e-6 : certified exit K = 12, S_K <= 0.436439, Gram defects at exit <= (9.000e-06, 9.000e-06); excess over beta <= 7.201e-11; max over steps (1.000e-05, 1.000e-05); chain closes (both <= delta_inv): True
+  target 0.413 beta=1e-5 : certified exit K = 12, S_K <= 0.436459, Gram defects at exit <= (1.000e-05, 1.000e-05); excess over beta <= 8.747e-11; max over steps (1.000e-05, 1.000e-05); chain closes (both <= delta_inv): False
+  target 0.01  beta=0    : certified exit K = 26, S_K <= 0.047279, Gram defects at exit <= (9.858e-16, 6.970e-16); excess over beta <= 9.858e-16; max over steps (1.000e-05, 1.000e-05); chain closes (both <= delta_inv): True
+  target 0.01  beta=1e-7 : certified exit K = 26, S_K <= 0.047280, Gram defects at exit <= (1.000e-07, 1.000e-07); excess over beta <= 1.401e-14; max over steps (1.000e-05, 1.000e-05); chain closes (both <= delta_inv): True
+  target 0.01  beta=1e-6 : certified exit K = 26, S_K <= 0.047291, Gram defects at exit <= (1.000e-06, 1.000e-06); excess over beta <= 8.062e-13; max over steps (1.000e-05, 1.000e-05); chain closes (both <= delta_inv): True
+  target 0.01  beta=5e-6 : certified exit K = 26, S_K <= 0.047340, Gram defects at exit <= (5.000e-06, 5.000e-06); excess over beta <= 1.903e-11; max over steps (1.000e-05, 1.000e-05); chain closes (both <= delta_inv): True
+  target 0.01  beta=9e-6 : certified exit K = 26, S_K <= 0.047389, Gram defects at exit <= (9.000e-06, 9.000e-06); excess over beta <= 6.125e-11; max over steps (1.000e-05, 1.000e-05); chain closes (both <= delta_inv): True
+  target 0.01  beta=1e-5 : certified exit K = 26, S_K <= 0.047401, Gram defects at exit <= (1.000e-05, 1.000e-05); excess over beta <= 7.556e-11; max over steps (1.000e-05, 1.000e-05); chain closes (both <= delta_inv): False
+  target 0.0001 beta=0    : certified exit K = 31, S_K <= 0.005099, Gram defects at exit <= (1.896e-23, 1.341e-23); excess over beta <= 1.896e-23; max over steps (1.000e-05, 1.000e-05); chain closes (both <= delta_inv): True
+  target 0.0001 beta=1e-7 : certified exit K = 31, S_K <= 0.005100, Gram defects at exit <= (1.000e-07, 1.000e-07); excess over beta <= 7.501e-15; max over steps (1.000e-05, 1.000e-05); chain closes (both <= delta_inv): True
+  target 0.0001 beta=1e-6 : certified exit K = 31, S_K <= 0.005106, Gram defects at exit <= (1.000e-06, 1.000e-06); excess over beta <= 7.500e-13; max over steps (1.000e-05, 1.000e-05); chain closes (both <= delta_inv): True
+  target 0.0001 beta=5e-6 : certified exit K = 31, S_K <= 0.005133, Gram defects at exit <= (5.000e-06, 5.000e-06); excess over beta <= 1.875e-11; max over steps (1.000e-05, 1.000e-05); chain closes (both <= delta_inv): True
+  target 0.0001 beta=9e-6 : certified exit K = 32, S_K <= 0.003323, Gram defects at exit <= (9.000e-06, 9.000e-06); excess over beta <= 6.075e-11; max over steps (1.000e-05, 1.000e-05); chain closes (both <= delta_inv): True
+  target 0.0001 beta=1e-5 : certified exit K = 33, S_K <= 0.002153, Gram defects at exit <= (1.000e-05, 1.000e-05); excess over beta <= 7.500e-11; max over steps (1.000e-05, 1.000e-05); chain closes (both <= delta_inv): False
+tail bound at beta_max = 9e-6: max over steps K(0) <= k <= 40 of (Gram defect_k - beta_max)
+  target 0.413 : K(0) = 12, tail excess <= 7.201e-11
+  target 0.01  : K(0) = 26, tail excess <= 6.125e-11
+  target 0.0001: K(0) = 31, tail excess <= 6.075e-11
+certified delta_adm(d, tau) (lower bound; 6-decimal value rounded down):
+  d= 6 (eps4 = 4.899028e-05): tau=0.413: 0.19922244 -> 0.199222; tau=0.01: 0.62178203 -> 0.621782; tau=0.0001: 0.68415370 -> 0.684153
+  d= 8 (eps4 = 5.656911e-05): tau=0.413: 0.19921153 -> 0.199211; tau=0.01: 0.62174970 -> 0.621749; tau=0.0001: 0.68393141 -> 0.683931
+  d=16 (eps4 = 8.000080e-05): tau=0.413: 0.19917779 -> 0.199177; tau=0.01: 0.62164981 -> 0.621649; tau=0.0001: 0.68327545 -> 0.683275

@@ -1,0 +1,17 @@
+(1) best worst-case margin of a linear 1-of-5 readout (label g(0)); > 0 means 120/120 exact possible
+   1+ + 1- + 4+   best worst margin = +0.5590
+   1+ + 5+        best worst margin = -0.0000
+   1+ + 1- + 4-   best worst margin = -0.0000
+   2*4+           best worst margin = +0.5590
+   4+ + 4-        best worst margin = +0.5590
+   2*4-           best worst margin = -0.0000
+(2) C_skew and the readiness statistic on the non-monomial 4(+)4 classes (random orthonormal bases)
+   2*4+           basis #0: C_skew eigenvalues [1.5 1.5 1.5 1.5 1.5 1.5 1.5 1.5] ; min_n sigma_min(Q4^T R_n Q4) = 0.010
+   2*4+           basis #1: C_skew eigenvalues [1.5 1.5 1.5 1.5 1.5 1.5 1.5 1.5] ; min_n sigma_min(Q4^T R_n Q4) = 0.004
+   2*4+           basis #2: C_skew eigenvalues [1.5 1.5 1.5 1.5 1.5 1.5 1.5 1.5] ; min_n sigma_min(Q4^T R_n Q4) = 0.013
+   4+ + 4-        basis #0: C_skew eigenvalues [1.5 1.5 1.5 1.5 1.5 1.5 1.5 1.5] ; min_n sigma_min(Q4^T R_n Q4) = 0.000
+   4+ + 4-        basis #1: C_skew eigenvalues [1.5 1.5 1.5 1.5 1.5 1.5 1.5 1.5] ; min_n sigma_min(Q4^T R_n Q4) = 0.022
+   4+ + 4-        basis #2: C_skew eigenvalues [1.5 1.5 1.5 1.5 1.5 1.5 1.5 1.5] ; min_n sigma_min(Q4^T R_n Q4) = 0.010
+   3*1+ + 1- + 4+ basis #0: C_skew eigenvalues [-0.   0.   0.   0.   1.5  1.5  1.5  1.5] ; min_n sigma_min(Q4^T R_n Q4) = 1.000
+   3*1+ + 1- + 4+ basis #1: C_skew eigenvalues [-0.  -0.   0.   0.   1.5  1.5  1.5  1.5] ; min_n sigma_min(Q4^T R_n Q4) = 1.000
+   3*1+ + 1- + 4+ basis #2: C_skew eigenvalues [-0.  -0.   0.   0.   1.5  1.5  1.5  1.5] ; min_n sigma_min(Q4^T R_n Q4) = 1.000

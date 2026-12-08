@@ -1,0 +1,17 @@
+[G(10,14) trans] SAT certificates 146, base-non-simple 47
+[G(10,14) uniform] SAT certificates 142, base-non-simple 75
+[G(12,18) uniform] SAT certificates 142, base-non-simple 81
+[grid 4x4 uniform] SAT certificates 150, base-non-simple 0
+
+all families: SAT 580 (simple 377, non-simple 203)
+Lemma (a) g_i != g_j at the repeated vertex:                    203/203
+Lemma (b) shortcut in-domain, shorter, opened edges, wrong product:203/203
+Lemma (c) closed sub-walk holonomy != I:                         203/203
+Lemma (d) min strain > 0 (pins s,t / pin s only):               203/203   min over cases: 1.3714 / 0.4000
+R1 v1.1 base-edge gate readout exact:  simple 377/377,  non-simple 0/203
+R2 path-ordered readout exact:         580/580
+R3 slot-level gate readout exact:      580/580
+R4 base gates, others soft-closed w_min=0.001 : exact (1e-9) 18/377; max ||polar-g||_F = 2.577e-02; nearest-element snap recovers g_target 377/377; max dev/(w_min L) = 2.981
+R4 base gates, others soft-closed w_min=0.01  : exact (1e-9) 18/377; max ||polar-g||_F = 2.914e-01; nearest-element snap recovers g_target 377/377; max dev/(w_min L) = 3.265
+R4 base gates, others soft-closed w_min=0.1   : exact (1e-9) 18/377; max ||polar-g||_F = 3.275e+00; nearest-element snap recovers g_target 322/377; max dev/(w_min L) = 5.459
+R4 base gates, others soft-closed w_min=0.3   : exact (1e-9) 14/377; max ||polar-g||_F = 4.036e+00; nearest-element snap recovers g_target 144/377; max dev/(w_min L) = 4.714

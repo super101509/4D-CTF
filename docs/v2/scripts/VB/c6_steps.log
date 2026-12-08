@@ -1,0 +1,101 @@
+=== 0. continuous-time references ===
+coordinate plane (dDelta4/dt = -2 mu Delta4(1-Delta4)): T = 0.220602 -> 88.24 steps of h1
+worst-case radial bound of Sec.4.1 (dphi/dt <= -mu g(phi)), d_F 0.968339 -> 0.454379: T = 0.345429 -> 138.2 steps of h1
+=== 1. check of the Sec.4.1 radial force inequality F_rad >= mu sqrt2 (cos^3 phi sin phi - phi sin^2 phi) ===
+  d=3 phi=0.100000: min_dir [F_rad/mu - sqrt2 g] = +9.377930e-06 (coordinate-plane value +9.377930e-06)
+  d=3 phi=0.300000: min_dir [F_rad/mu - sqrt2 g] = +2.183440e-03 (coordinate-plane value +2.183440e-03)
+  d=3 phi=0.500000: min_dir [F_rad/mu - sqrt2 g] = +2.576535e-02 (coordinate-plane value +2.576535e-02)
+  d=3 phi=0.600000: min_dir [F_rad/mu - sqrt2 g] = +6.040926e-02 (coordinate-plane value +6.040926e-02)
+  d=3 phi=0.650000: min_dir [F_rad/mu - sqrt2 g] = +8.713112e-02 (coordinate-plane value +8.713112e-02)
+  d=3 phi=0.684719: min_dir [F_rad/mu - sqrt2 g] = +1.102074e-01 (coordinate-plane value +1.102074e-01)
+  d=3 phi=0.690000: min_dir [F_rad/mu - sqrt2 g] = +1.140710e-01 (coordinate-plane value +1.140710e-01)
+  d=4 phi=0.100000: min_dir [F_rad/mu - sqrt2 g] = +9.377930e-06 (coordinate-plane value +9.377930e-06)
+  d=4 phi=0.300000: min_dir [F_rad/mu - sqrt2 g] = +2.183440e-03 (coordinate-plane value +2.183440e-03)
+  d=4 phi=0.500000: min_dir [F_rad/mu - sqrt2 g] = +2.576535e-02 (coordinate-plane value +2.576535e-02)
+  d=4 phi=0.600000: min_dir [F_rad/mu - sqrt2 g] = +6.040926e-02 (coordinate-plane value +6.040926e-02)
+  d=4 phi=0.650000: min_dir [F_rad/mu - sqrt2 g] = +8.713112e-02 (coordinate-plane value +8.713112e-02)
+  d=4 phi=0.684719: min_dir [F_rad/mu - sqrt2 g] = +1.102074e-01 (coordinate-plane value +1.102074e-01)
+  d=4 phi=0.690000: min_dir [F_rad/mu - sqrt2 g] = +1.140710e-01 (coordinate-plane value +1.140710e-01)
+  d=5 phi=0.100000: min_dir [F_rad/mu - sqrt2 g] = +9.377930e-06 (coordinate-plane value +9.377930e-06)
+  d=5 phi=0.300000: min_dir [F_rad/mu - sqrt2 g] = +2.183440e-03 (coordinate-plane value +2.183440e-03)
+  d=5 phi=0.500000: min_dir [F_rad/mu - sqrt2 g] = +2.576535e-02 (coordinate-plane value +2.576535e-02)
+  d=5 phi=0.600000: min_dir [F_rad/mu - sqrt2 g] = +6.040926e-02 (coordinate-plane value +6.040926e-02)
+  d=5 phi=0.650000: min_dir [F_rad/mu - sqrt2 g] = +8.713112e-02 (coordinate-plane value +8.713112e-02)
+  d=5 phi=0.684719: min_dir [F_rad/mu - sqrt2 g] = +1.102074e-01 (coordinate-plane value +1.102074e-01)
+  d=5 phi=0.690000: min_dir [F_rad/mu - sqrt2 g] = +1.140710e-01 (coordinate-plane value +1.140710e-01)
+  d=6 phi=0.100000: min_dir [F_rad/mu - sqrt2 g] = +9.377930e-06 (coordinate-plane value +9.377930e-06)
+  d=6 phi=0.300000: min_dir [F_rad/mu - sqrt2 g] = +2.183440e-03 (coordinate-plane value +2.183440e-03)
+  d=6 phi=0.500000: min_dir [F_rad/mu - sqrt2 g] = +2.576535e-02 (coordinate-plane value +2.576535e-02)
+  d=6 phi=0.600000: min_dir [F_rad/mu - sqrt2 g] = +6.040926e-02 (coordinate-plane value +6.040926e-02)
+  d=6 phi=0.650000: min_dir [F_rad/mu - sqrt2 g] = +8.713112e-02 (coordinate-plane value +8.713112e-02)
+  d=6 phi=0.684719: min_dir [F_rad/mu - sqrt2 g] = +1.102074e-01 (coordinate-plane value +1.102074e-01)
+  d=6 phi=0.690000: min_dir [F_rad/mu - sqrt2 g] = +1.140710e-01 (coordinate-plane value +1.140710e-01)
+  d=8 phi=0.100000: min_dir [F_rad/mu - sqrt2 g] = +9.377930e-06 (coordinate-plane value +9.377930e-06)
+  d=8 phi=0.300000: min_dir [F_rad/mu - sqrt2 g] = +2.183440e-03 (coordinate-plane value +2.183440e-03)
+  d=8 phi=0.500000: min_dir [F_rad/mu - sqrt2 g] = +2.576535e-02 (coordinate-plane value +2.576535e-02)
+  d=8 phi=0.600000: min_dir [F_rad/mu - sqrt2 g] = +6.040926e-02 (coordinate-plane value +6.040926e-02)
+  d=8 phi=0.650000: min_dir [F_rad/mu - sqrt2 g] = +8.713112e-02 (coordinate-plane value +8.713112e-02)
+  d=8 phi=0.684719: min_dir [F_rad/mu - sqrt2 g] = +1.102074e-01 (coordinate-plane value +1.102074e-01)
+  d=8 phi=0.690000: min_dir [F_rad/mu - sqrt2 g] = +1.140710e-01 (coordinate-plane value +1.140710e-01)
+  overall min gap: +9.378e-06   [8s]
+=== 2. Lojasiewicz ratio rho(U) = 2||skew(U^T U^{o3})||_F^2 / (Delta4(1-Delta4)) on Delta4 in [0.413, 0.96] ===
+    (rho = 1 on every coordinate-plane rotation; rho >= 1 everywhere would make the coordinate plane the slowest flow)
+  d=3 Delta4=0.413: min rho = 1.000000000
+  d=3 Delta4=0.6: min rho = 1.000000000
+  d=3 Delta4=0.8: min rho = 1.000000000
+  d=3 Delta4=0.9: min rho = 1.000000000
+  d=3 Delta4=0.96: min rho = 1.000000000
+  d=4 Delta4=0.413: min rho = 1.000000000
+  d=4 Delta4=0.6: min rho = 1.000000000
+  d=4 Delta4=0.8: min rho = 1.000000000
+  d=4 Delta4=0.9: min rho = 1.000000000
+  d=4 Delta4=0.96: min rho = 1.000000000
+  d=6 Delta4=0.413: min rho = 1.000000118
+  d=6 Delta4=0.6: min rho = 1.000000577
+  d=6 Delta4=0.8: min rho = 1.000912424
+  d=6 Delta4=0.9: min rho = 1.004048414
+  d=6 Delta4=0.96: min rho = 1.000039683
+  d=8 Delta4=0.413: min rho = 1.000470911
+  d=8 Delta4=0.6: min rho = 1.001911085
+  d=8 Delta4=0.8: min rho = 1.014520245
+  d=8 Delta4=0.9: min rho = 1.029546966
+  d=8 Delta4=0.96: min rho = 1.099860911
+  overall min rho found: 1.000000000   [189s]
+=== 3. structured starts on the boundary Delta4(Q0) = 0.960 (FP64, schedule 241/58/10) ===
+  1-plane coord 39.232 deg               d= 6: steps  89 (frac  88.703); Delta4(X0)=0.960000, dperp(X0)=1.3e-16, dperp(X1)<= 1.54e-17, final dperp 1.6e-16, final Delta4 0.4101
+  1-plane coord 39.15 deg                d= 6: steps  88 (frac  87.974); Delta4(X0)=0.958877, dperp(X0)=2.4e-17, dperp(X1)<= 1.58e-17, final dperp 2.7e-17, final Delta4 0.4127
+  1-plane coord 39.15 deg + 8e-6 off-manifold d= 6: steps  88 (frac  87.974); Delta4(X0)=0.958878, dperp(X0)=8.0e-06, dperp(X1)<= 2.27e-11, final dperp 3.1e-16, final Delta4 0.4127
+  3-plane equiangular coord 17.225 deg   d= 6: steps  27 (frac  26.876); Delta4(X0)=0.960000, dperp(X0)=9.7e-18, dperp(X1)<= 2.75e-16, final dperp 2.7e-16, final Delta4 0.4112
+  1-plane oblique random                 d= 6: steps  28 (frac  27.228); Delta4(X0)=0.960000, dperp(X0)=1.3e-16, dperp(X1)<= 3.09e-16, final dperp 3.0e-16, final Delta4 0.4021
+  coord plane + 0.3 random               d= 6: steps  56 (frac  55.270); Delta4(X0)=0.960000, dperp(X0)=3.9e-16, dperp(X1)<= 3.92e-16, final dperp 2.5e-16, final Delta4 0.4056
+  1-plane coord 39.232 deg               d= 8: steps  89 (frac  88.703); Delta4(X0)=0.960000, dperp(X0)=1.3e-16, dperp(X1)<= 1.54e-17, final dperp 1.6e-16, final Delta4 0.4101
+  1-plane coord 39.15 deg                d= 8: steps  88 (frac  87.974); Delta4(X0)=0.958877, dperp(X0)=2.4e-17, dperp(X1)<= 1.58e-17, final dperp 2.7e-17, final Delta4 0.4127
+  1-plane coord 39.15 deg + 8e-6 off-manifold d= 8: steps  88 (frac  87.974); Delta4(X0)=0.958871, dperp(X0)=8.0e-06, dperp(X1)<= 2.71e-11, final dperp 3.2e-16, final Delta4 0.4127
+  3-plane equiangular coord 17.225 deg   d= 8: steps  27 (frac  26.876); Delta4(X0)=0.960000, dperp(X0)=9.7e-18, dperp(X1)<= 2.75e-16, final dperp 2.7e-16, final Delta4 0.4112
+  4-plane equiangular coord 14.667 deg   d= 8: steps  26 (frac  25.055); Delta4(X0)=0.960000, dperp(X0)=2.3e-17, dperp(X1)<= 3.14e-16, final dperp 6.6e-18, final Delta4 0.3991
+  1-plane oblique random                 d= 8: steps  28 (frac  27.259); Delta4(X0)=0.960000, dperp(X0)=2.8e-16, dperp(X1)<= 6.58e-16, final dperp 4.4e-16, final Delta4 0.4026
+  coord plane + 0.3 random               d= 8: steps  54 (frac  53.852); Delta4(X0)=0.960000, dperp(X0)=1.7e-16, dperp(X1)<= 7.27e-16, final dperp 4.0e-16, final Delta4 0.4115
+  1-plane coord 39.232 deg               d=16: steps  89 (frac  88.703); Delta4(X0)=0.960000, dperp(X0)=1.3e-16, dperp(X1)<= 1.54e-17, final dperp 1.6e-16, final Delta4 0.4101
+  1-plane coord 39.15 deg                d=16: steps  88 (frac  87.974); Delta4(X0)=0.958877, dperp(X0)=2.4e-17, dperp(X1)<= 1.58e-17, final dperp 2.7e-17, final Delta4 0.4127
+  1-plane coord 39.15 deg + 8e-6 off-manifold d=16: steps  88 (frac  87.974); Delta4(X0)=0.958875, dperp(X0)=8.0e-06, dperp(X1)<= 1.69e-11, final dperp 5.9e-16, final Delta4 0.4127
+  3-plane equiangular coord 17.225 deg   d=16: steps  27 (frac  26.876); Delta4(X0)=0.960000, dperp(X0)=9.7e-18, dperp(X1)<= 2.75e-16, final dperp 2.7e-16, final Delta4 0.4112
+  4-plane equiangular coord 14.667 deg   d=16: steps  26 (frac  25.055); Delta4(X0)=0.960000, dperp(X0)=2.3e-17, dperp(X1)<= 3.14e-16, final dperp 6.6e-18, final Delta4 0.3991
+  1-plane oblique random                 d=16: steps  24 (frac  23.808); Delta4(X0)=0.960000, dperp(X0)=5.4e-16, dperp(X1)<= 1.21e-15, final dperp 1.2e-15, final Delta4 0.4100
+  coord plane + 0.3 random               d=16: steps  54 (frac  53.225); Delta4(X0)=0.960000, dperp(X0)=6.0e-16, dperp(X1)<= 1.23e-15, final dperp 1.0e-15, final Delta4 0.4051
+  [189s]
+=== 4. random boundary starts ===
+  d= 6: 400 random boundary starts: worst steps 89 (frac 88.703)   [190s]
+  d= 8: 400 random boundary starts: worst steps 89 (frac 88.703)   [191s]
+  d=16: 200 random boundary starts: worst steps 89 (frac 88.695)   [191s]
+=== 5. adversarial maximisation of the (fractional) step count over boundary directions ===
+  d= 6: adversarial worst steps 89 (frac 88.7026); start angles(deg) [39.232 39.232  0.     0.     0.     0.   ]; d_F(Q0,P0) = 0.968339   [241s]
+  d= 8: adversarial worst steps 89 (frac 88.7024); start angles(deg) [3.9232e+01 3.9232e+01 3.0000e-03 3.0000e-03 1.0000e-03 1.0000e-03]; d_F(Q0,P0) = 0.968339   [285s]
+  d=16: adversarial worst steps 46 (frac 45.2316); start angles(deg) [31.697 31.697  7.536  7.536  5.506  5.506]; d_F(Q0,P0) = 0.829022   [312s]
+=== 6. FP32 run, d = 8 (1-plane 39.15 deg with 8e-6 off-manifold perturbation, and boundary 39.2296 deg) ===
+  theta0=39.1500 deg dtype=float64: steps 88, dperp(X0)=8.00e-06, final dperp=2.239e-16, final Delta4=0.412748
+  theta0=39.1500 deg dtype=float32: steps 88, dperp(X0)=8.00e-06, final dperp=1.561e-07, final Delta4=0.412748
+    FP32 defect floor over 400 steps: median 1.65e-07, max(last 300) 2.40e-07
+  theta0=39.2315 deg dtype=float64: steps 89, dperp(X0)=8.00e-06, final dperp=3.846e-16, final Delta4=0.410107
+  theta0=39.2315 deg dtype=float32: steps 89, dperp(X0)=8.00e-06, final dperp=6.862e-08, final Delta4=0.410108
+    FP32 defect floor over 400 steps: median 1.18e-07, max(last 300) 1.93e-07
+done [312s]

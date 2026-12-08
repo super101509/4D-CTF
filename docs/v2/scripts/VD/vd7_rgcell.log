@@ -1,0 +1,6 @@
+ case=plain           : E(explicit flat configuration) = 8.871e-30;  min E over 3 L-BFGS starts = 2.156e-14
+ case=per_child_slot1 : E(explicit flat configuration) = 1.600e+01;  min E over 3 L-BFGS starts = 1.230e+01
+ case=psi_uniform     : E(explicit flat configuration) = 2.869e-30;  min E over 3 L-BFGS starts = 1.638e-14
+ case=psi_mismatch    : E(explicit flat configuration) = 8.755e-01;  min E over 3 L-BFGS starts = 8.667e-01
+ case=per_head_higgs  : E(explicit flat configuration) = 1.000e+00;  min E over 3 L-BFGS starts = 1.000e+00
+ case=level_radius    : E(explicit flat configuration) = 2.896e-01;  min E over 3 L-BFGS starts = 8.428e-02

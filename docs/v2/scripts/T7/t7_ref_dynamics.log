@@ -1,0 +1,58 @@
+==============================================================================
+R6. exact-G linearisation on the quotient by ker S (toy: periodic 4x4, comp+mem, d=3)
+  equilibrium: |grad E| after Newton polish = 1.1e-15
+  minimum: Hessian asymmetry 5.5e-12; |A_exact(s=1) - A_FD|/|A| = 6.1e-11; ker S: 51 (|mu| just below / above the cut: 8.3e-11 / 7.5e-02, |mu|max 7.20); quotient dim 365
+    s=    0.0: |lambda|max      2.68; max Re -3.7500e-02; min|Re| 3.7500e-02; #Re>=0 0; Lyapunov quotient |Re - (-|Cw|^2/w*Sw)|max = 1.0e-14; #(|Cw|=0) 0
+    s=    1.0: |lambda|max      5.76; max Re -1.1066e-02; min|Re| 1.1066e-02; #Re>=0 0; Lyapunov quotient |Re - (-|Cw|^2/w*Sw)|max = 8.2e-15; #(|Cw|=0) 0
+    s=    3.0: |lambda|max      15.8; max Re -1.5790e-03; min|Re| 1.5790e-03; #Re>=0 0; Lyapunov quotient |Re - (-|Cw|^2/w*Sw)|max = 1.4e-14; #(|Cw|=0) 0
+    s=   10.0: |lambda|max        52; max Re -1.4702e-04; min|Re| 1.4702e-04; #Re>=0 0; Lyapunov quotient |Re - (-|Cw|^2/w*Sw)|max = 1.2e-14; #(|Cw|=0) 0
+    s=   30.0: |lambda|max       156; max Re -1.6385e-05; min|Re| 1.6385e-05; #Re>=0 0; Lyapunov quotient |Re - (-|Cw|^2/w*Sw)|max = 3.4e-14; #(|Cw|=0) 0
+    s=  100.0: |lambda|max       519; max Re -1.4752e-06; min|Re| 1.4752e-06; #Re>=0 0; Lyapunov quotient |Re - (-|Cw|^2/w*Sw)|max = 5.2e-14; #(|Cw|=0) 0
+    s=  300.0: |lambda|max  1.56e+03; max Re -1.6391e-07; min|Re| 1.6391e-07; #Re>=0 0; Lyapunov quotient |Re - (-|Cw|^2/w*Sw)|max = 1.2e-13; #(|Cw|=0) 0
+    s= 1000.0: |lambda|max  5.19e+03; max Re -1.4752e-08; min|Re| 1.4752e-08; #Re>=0 0; Lyapunov quotient |Re - (-|Cw|^2/w*Sw)|max = 3.8e-13; #(|Cw|=0) 0
+  saddle: Hessian asymmetry 0.0e+00; |A_exact(s=1) - A_FD|/|A| = 7.6e-11; ker S: 51 (|mu| just below / above the cut: 3.6e-15 / 7.5e-02, |mu|max 4.80); quotient dim 365
+    s=    0.0: |lambda|max      2.19; max Re +7.5692e-01; min|Re| 3.7500e-02; #Re>=0 6; Lyapunov quotient |Re - (-|Cw|^2/w*Sw)|max = 2.0e-14; #(|Cw|=0) 0
+    s=    1.0: |lambda|max      5.54; max Re +4.2064e-01; min|Re| 6.2177e-03; #Re>=0 6; Lyapunov quotient |Re - (-|Cw|^2/w*Sw)|max = 2.0e-14; #(|Cw|=0) 0
+    s=    3.0: |lambda|max      15.6; max Re +1.6750e-01; min|Re| 8.0846e-04; #Re>=0 6; Lyapunov quotient |Re - (-|Cw|^2/w*Sw)|max = 3.8e-14; #(|Cw|=0) 0
+    s=   10.0: |lambda|max      51.7; max Re +5.2092e-02; min|Re| 7.4227e-05; #Re>=0 6; Lyapunov quotient |Re - (-|Cw|^2/w*Sw)|max = 1.1e-13; #(|Cw|=0) 0
+    s=   30.0: |lambda|max       155; max Re +1.7490e-02; min|Re| 8.2621e-06; #Re>=0 6; Lyapunov quotient |Re - (-|Cw|^2/w*Sw)|max = 4.2e-13; #(|Cw|=0) 0
+    s=  100.0: |lambda|max       516; max Re +5.2585e-03; min|Re| 7.4374e-07; #Re>=0 6; Lyapunov quotient |Re - (-|Cw|^2/w*Sw)|max = 7.1e-12; #(|Cw|=0) 0
+    s=  300.0: |lambda|max  1.55e+03; max Re +1.7539e-03; min|Re| 8.2639e-08; #Re>=0 6; Lyapunov quotient |Re - (-|Cw|^2/w*Sw)|max = 7.5e-11; #(|Cw|=0) 0
+    s= 1000.0: |lambda|max  5.16e+03; max Re +5.2627e-04; min|Re| 7.4375e-09; #Re>=0 6; Lyapunov quotient |Re - (-|Cw|^2/w*Sw)|max = 7.0e-10; #(|Cw|=0) 0
+  minimum: slope of log(-max Re) vs log s: s=100->1000: 2.000; s=30->300: 2.000
+  2-DOF isotropic example z'' + (gamma + i s) z' + k z = 0 (k = 1, gamma = 0.3): slow root
+    s=    1.0: slow root -8.243149e-02 +6.099845e-01 i;  Re * (gamma^2+s^2)/(k gamma) = -0.299501
+    s=   10.0: slow root -2.910453e-03 +9.893473e-02 i;  Re * (gamma^2+s^2)/(k gamma) = -0.971024
+    s=  100.0: slow root -2.999073e-05 +9.998910e-03 i;  Re * (gamma^2+s^2)/(k gamma) = -0.999700
+    s= 1000.0: slow root -2.999991e-07 +9.999989e-04 i;  Re * (gamma^2+s^2)/(k gamma) = -0.999997
+==============================================================================
+R8. observed order of DG-Lie compositions (C stage = one explicit gradient step; T_end = 0.4)
+  Lie  M_h C_h            : |x_h - x_h/2| = 3.19e-02 / 1.34e-02 / 6.34e-03 / 3.12e-03 / 1.56e-03 / 7.77e-04; observed orders 1.25, 1.08, 1.02, 1.01, 1.00; L increases 0; 3.9 s
+  Sym  C_h/2 M_h C_h/2    : |x_h - x_h/2| = 2.02e-02 / 5.21e-03 / 1.41e-03 / 4.45e-04 / 1.74e-04 / 7.98e-05; observed orders 1.96, 1.88, 1.67, 1.35, 1.13; L increases 0; 4.2 s
+  Sym* C*_h/2 M_h C_h/2   : |x_h - x_h/2| = 2.00e-02 / 5.04e-03 / 1.26e-03 / 3.15e-04 / 7.89e-05 / 1.97e-05; observed orders 1.99, 2.00, 2.00, 2.00, 2.00; L increases 0; 5.6 s
+  M_h only (q,U frozen)   : |x_h - x_h/2| = 2.00e-02 / 5.04e-03 / 1.26e-03 / 3.15e-04 / 7.88e-05 / 1.97e-05; observed orders 1.99, 2.00, 2.00, 2.00, 2.00; L increases 0; 3.8 s
+==============================================================================
+R9. robustness of the reference DG-Lie implementation (t7_integrators.step_dg)
+  eq + 1e-03 noise: h=0.25: fail 0, identity-fallbacks 0, incr 0 (>8ulp: 0, max 0.0e+00); h=1.0: fail 0, identity-fallbacks 0, incr 0 (>8ulp: 0, max 0.0e+00); h=4.0: fail 0, identity-fallbacks 0, incr 0 (>8ulp: 0, max 0.0e+00)
+  eq + 1e-06 noise: h=0.25: fail 0, identity-fallbacks 0, incr 0 (>8ulp: 0, max 0.0e+00); h=1.0: fail 0, identity-fallbacks 0, incr 0 (>8ulp: 0, max 0.0e+00); h=4.0: fail 0, identity-fallbacks 0, incr 0 (>8ulp: 0, max 0.0e+00)
+  eq + 1e-09 noise: h=0.25: fail 0, identity-fallbacks 0, incr 0 (>8ulp: 0, max 0.0e+00); h=1.0: fail 0, identity-fallbacks 0, incr 0 (>8ulp: 0, max 0.0e+00); h=4.0: fail 0, identity-fallbacks 0, incr 0 (>8ulp: 0, max 0.0e+00)
+  eq + 1e-12 noise: h=0.25: fail 0, identity-fallbacks 0, incr 0 (>8ulp: 0, max 0.0e+00); h=1.0: fail 0, identity-fallbacks 0, incr 0 (>8ulp: 0, max 0.0e+00); h=4.0: fail 0, identity-fallbacks 4, incr 0 (>8ulp: 0, max 0.0e+00)
+  h= 2.0: seed 0: L 108.61->57.37, incr 0, fail 0, halvings 0, identity 0, 0.04 s/step; seed 1: L 108.02->55.91, incr 0, fail 0, halvings 0, identity 0, 0.04 s/step; seed 2: L 138.46->62.78, incr 0, fail 0, halvings 0, identity 0, 0.04 s/step
+  h= 8.0: seed 0: L 108.61->51.28, incr 0, fail 0, halvings 9, identity 0, 0.21 s/step; seed 1: L 108.02->48.08, incr 0, fail 0, halvings 9, identity 0, 0.24 s/step; seed 2: L 138.46->53.18, incr 0, fail 0, halvings 10, identity 0, 0.25 s/step
+  h=32.0: seed 0: L 108.61->20.06, incr 0, fail 0, halvings 35, identity 0, 0.75 s/step; seed 1: L 108.02->23.53, incr 0, fail 0, halvings 38, identity 0, 0.83 s/step; seed 2: L 138.46->32.53, incr 0, fail 0, halvings 36, identity 0, 0.79 s/step
+==============================================================================
+R10. explicit RDKD on quadratic energies: worst-case one-step growth rho(h) of L over all states
+  800 random instances (n = 1..6, K SPD cond <= 1e4, m in [0.1,10], Gamma SPD, gyroscope scale 1e-2..1e2): max over h in (0, h*] of rho(h) - 1 = +1.60e-12 (theorem: <= 0)
+  instances with double-precision rho - 1 > 0 at some h <= h*: 96; all re-evaluated at 50 digits: max rho - 1 = -1.615e-17
+  first h > h* with rho > 1 (grid factor 1.02, cap 1e4): min ratio h_crit/h* = 1.020, median 9.37, max 1613.9
+  1-DOF grid 15x25 (k in [1e-2,1e2], gamma in [1e-3,1e2], m = 1, factor 1.02, cap 1e3): min h_crit/h* = 1.195 (negative would mean a violation at h*)
+  1-DOF Strang map O(h/2) B(h/2) D(h) B(h/2) O(h/2), k = m = 1, state (x, v) = (0, 1), L = 1/2:
+    h=1.0, gamma=0.1: L' = 0.5547600532  (L' - L = +5.476e-02; criterion h^2 e^(-gh) + (1-h^2/2)^2 e^(-2gh) = 1.10952011 vs 1)
+    h=0.5, gamma=0.01: L' = 0.5033800119  (L' - L = +3.380e-03; criterion h^2 e^(-gh) + (1-h^2/2)^2 e^(-2gh) = 1.00676002 vs 1)
+    h=0.2, gamma=0.001: L' = 0.5000039588  (L' - L = +3.959e-06; criterion h^2 e^(-gh) + (1-h^2/2)^2 e^(-2gh) = 1.00000792 vs 1)
+    h=0.2, gamma=0.002: L' = 0.4998079952  (L' - L = -1.920e-04; criterion h^2 e^(-gh) + (1-h^2/2)^2 e^(-2gh) = 0.99961599 vs 1)
+==============================================================================
+R11. 6B: Schur complement S = 0 alone does not imply zero coordinate work
+  pull-back through A  (Thm 7.24 (c)): |S|_2 = 7.1e-15; |M_fc - M_ff P|_max = 0.00e+00; max coordinate work over 200 re-splittings = 1.421e-13
+  pull-back through A' = [P', I], P' != P: |S|_2 = 3.0e-14; |M_fc - M_ff P|_max = 1.64e+01; max coordinate work over 200 re-splittings = 4.111e+02
+runtime 53.9 s

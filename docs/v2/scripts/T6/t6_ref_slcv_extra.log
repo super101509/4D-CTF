@@ -1,0 +1,20 @@
+=== 1. Hoeffding variance formula vs brute-force enumeration (M = 3, K = 2, non-reversible replica kernels)
+  20 instances: max relative deviation formula vs enumeration (and |E U_F - Cov|) = 1.7e-15
+
+=== 2. non-exchangeable replicas (pi(.|b)-preserving, non-reversible kernels): Var U_F / Var U_G
+  (nb,na,K)=(2,3,2), 60 instances x M in {2,3,5,10,50}: max Var U_F/Var U_G = 0.960668 ; max zeta1^kl/zeta1 = 1.0000 ; max zeta2^kl/zeta2 = 1.0000 ; max |bias| = 5.6e-16 ; max non-reversibility 0.70
+  (nb,na,K)=(2,3,3), 60 instances x M in {2,3,5,10,50}: max Var U_F/Var U_G = 0.894608 ; max zeta1^kl/zeta1 = 1.0000 ; max zeta2^kl/zeta2 = 1.0000 ; max |bias| = 8.9e-16 ; max non-reversibility 1.15
+  (nb,na,K)=(3,4,2), 60 instances x M in {2,3,5,10,50}: max Var U_F/Var U_G = 0.940659 ; max zeta1^kl/zeta1 = 1.0000 ; max zeta2^kl/zeta2 = 1.0000 ; max |bias| = 1.3e-15 ; max non-reversibility 0.59
+  (nb,na,K)=(2,5,2), 60 instances x M in {2,3,5,10,50}: max Var U_F/Var U_G = 0.878225 ; max zeta1^kl/zeta1 = 1.0000 ; max zeta2^kl/zeta2 = 1.0000 ; max |bias| = 6.7e-16 ; max non-reversibility 0.39
+  deterministic cyclic-shift replicas (pi(.|b) uniform, a_{k+1} = a_k + s_b mod na):
+    200 instances, M in {2,3,10}: max Var U_F/Var U_G = 0.857601
+  adversarial hill-climbing (nb=2, na=3, K=2, M=2 and M=10; 4 restarts x 400 steps; |E| <= 3, kernels checked exactly):
+    M= 2: largest Var U_F/Var U_G found = 1.000000000, i.e. 1 -3.3e-16 (theorem: <= 1; equality when the replicas coincide)
+    M=10: largest Var U_F/Var U_G found = 1.000000000, i.e. 1 -1.1e-15 (theorem: <= 1; equality when the replicas coincide)
+
+=== 3. budget convention: Var U_F(M blocks, K replicas) / Var U_G(M*K blocks)  (> 1: Full is worse at equal sample count)
+  L,g functions of b only, (M,K)=( 2,2): Var U_F(M,K)/Var U_G(MK) = 6.0000
+  L,g functions of b only, (M,K)=( 4,2): Var U_F(M,K)/Var U_G(MK) = 4.6667
+  L,g functions of b only, (M,K)=( 4,4): Var U_F(M,K)/Var U_G(MK) = 20.0000
+  L,g functions of b only, (M,K)=(10,4): Var U_F(M,K)/Var U_G(MK) = 17.3333
+  200 random instances (nb=2, na=3, K=2, M=4, conditionally iid replicas): Var U_F/Var U_G(same M) in [0.330, 0.880] ; Var U_F/Var U_G(M*K) in [1.007, 2.473], fraction > 1: 1.00

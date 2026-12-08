@@ -1,0 +1,4 @@
+Ex1: in-domain reachable: False ; K_hom(domain) = 2 ; Protocol1B K_m=2: UNSAT ; unrestricted walk: [0, 2, 3, 0, 1]
+Ex2: in-domain reachable: False ; Protocol1B K_m=120: UNSAT ; unrestricted walk: [0, 1, 2, 3, 1]
+grid4x4 {'n': 250, 'sat': 67, 'unsat': 183, 'ovf': 0, 'unsat_wrong_domain': 0, 'sat_wrong_domain': 0, 'unsat_wrong_unrestricted': 0, 'sat_nonsimple': 0, 'km_small_ovf': 249, 'km_small_unsat_wrong_domain': 0}
+gnm10_14 {'n': 250, 'sat': 38, 'unsat': 212, 'ovf': 0, 'unsat_wrong_domain': 0, 'sat_wrong_domain': 0, 'unsat_wrong_unrestricted': 64, 'sat_nonsimple': 21, 'km_small_ovf': 231, 'km_small_unsat_wrong_domain': 0}

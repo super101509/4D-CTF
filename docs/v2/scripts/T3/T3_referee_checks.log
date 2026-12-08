@@ -1,0 +1,72 @@
+=== Part A: h_hat_max(eps; s_opt), independent recomputation ===
+phi_opt = 21.6285904229 deg, s_opt = 0.5338516409, eps_prov = 0.4896049605
+eps=0.0125 : h_hat_max = 0.609940 at s1 = 0.328249   (s_-(eps) = 0.00883976)
+eps=0.05   : h_hat_max = 0.526231 at s1 = 0.337594   (s_-(eps) = 0.03541454)
+eps=0.2    : h_hat_max = 0.285972 at s1 = 0.383686   (s_-(eps) = 0.14550497)
+eps=0.3    : h_hat_max = 0.174508 at s1 = 0.423014   (s_-(eps) = 0.22763761)
+eps=0.4    : h_hat_max = 0.081244 at s1 = 0.472486   (s_-(eps) = 0.32888890)
+eps=0.45   : h_hat_max = 0.036806 at s1 = 0.503605   (s_-(eps) = 0.39967672)
+eps=0.48   : h_hat_max = 0.009224 at s1 = 0.525870   (s_-(eps) = 0.46860472)
+
+=== Part B: greedy step-by-step adversary for discrete geodesic Euler (Prop. 3.6) ===
+eps=0.0125 h_hat = 1 x 0.609940: max_k d_F - s_opt = +0.000e+00; final d_F in [0.00884, 0.00884]
+eps=0.0125 h_hat = 2 x 0.609940: max_k d_F - s_opt = +0.000e+00; final d_F in [0.01382, 0.01382]
+eps=0.0125 h_hat = 3 x 0.609940: max_k d_F - s_opt = +0.000e+00; final d_F in [0.08560, 0.08769]
+eps=0.3    h_hat = 1 x 0.174508: max_k d_F - s_opt = +0.000e+00; final d_F in [0.22688, 0.23938]
+eps=0.3    h_hat = 2 x 0.174508: max_k d_F - s_opt = +0.000e+00; final d_F in [0.22155, 0.22758]
+eps=0.3    h_hat = 3 x 0.174508: max_k d_F - s_opt = +0.000e+00; final d_F in [0.22330, 0.22749]
+eps=0.45   h_hat = 1 x 0.036806: max_k d_F - s_opt = +0.000e+00; final d_F in [0.45316, 0.50013]
+eps=0.45   h_hat = 2 x 0.036806: max_k d_F - s_opt = +0.000e+00; final d_F in [0.40547, 0.47189]
+eps=0.45   h_hat = 3 x 0.036806: max_k d_F - s_opt = +0.000e+00; final d_F in [0.37973, 0.44957]
+
+=== Part C: adversarial search, equilibrium maximum principle under 5A + common-radius saturation (d = 3) ===
+saturated (5A, common radius): max over instances of max_i|phi_i|/r_bound = 1.000000; after Newton polish |grad| = 4.0e-14, ratio - 1 = -2.768e-08; at the maximising node lam r(r^2-r0^2) = 4.5916770349 <= <f, phi^> = 4.5916824839 <= F_max = 4.5916841127
+unsaturated (Psi = id, 5A): max over instances of max_i|phi_i|/r_bound = 0.996641; after Newton polish |grad| = 2.6e-14, ratio - 1 = -3.359e-03; at the maximising node lam r(r^2-r0^2) = -0.5232725054 <= <f, phi^> = 0.1118732925 <= F_max = 0.2046597244
+force-direction optimisation (4 saturated instances): max ratio = 0.994969
+
+=== Part D: F29 mechanism 1 -- Slot-1 parent mass alpha_1 alone, F_max = 0 (r_bound = r0 = 1) ===
+mode=unsat alpha1=  0.0 R=inf : max_c |x_c|/r_bound = 1.000000  (|grad| 3.5e-08, min Hessian eig +1.2192)
+mode=unsat alpha1=  2.0 R=inf : max_c |x_c|/r_bound = 1.051215  (|grad| 4.1e-08, min Hessian eig +1.6473)
+mode=unsat alpha1= 20.0 R=inf : max_c |x_c|/r_bound = 1.080706  (|grad| 1.7e-07, min Hessian eig +1.3900)
+mode=U     alpha1=  0.0 R=0.5 : max_c |x_c|/r_bound = 1.000000  (|grad| 3.1e-08, min Hessian eig +1.9125)
+mode=U     alpha1=  0.0 R=1.0 : max_c |x_c|/r_bound = 1.000000  (|grad| 3.3e-08, min Hessian eig +1.6763)
+mode=U     alpha1=  0.0 R=3.0 : max_c |x_c|/r_bound = 1.000000  (|grad| 3.4e-08, min Hessian eig +1.3092)
+mode=U     alpha1=  2.0 R=0.5 : max_c |x_c|/r_bound = 1.002474  (|grad| 3.7e-08, min Hessian eig +1.9728)
+mode=U     alpha1=  2.0 R=1.0 : max_c |x_c|/r_bound = 1.014715  (|grad| 4.1e-08, min Hessian eig +1.8567)
+mode=U     alpha1=  2.0 R=3.0 : max_c |x_c|/r_bound = 1.042786  (|grad| 4.1e-08, min Hessian eig +1.6769)
+mode=U     alpha1= 20.0 R=0.5 : max_c |x_c|/r_bound = 1.004459  (|grad| 1.7e-07, min Hessian eig +1.9503)
+mode=U     alpha1= 20.0 R=1.0 : max_c |x_c|/r_bound = 1.025549  (|grad| 1.7e-07, min Hessian eig +1.7350)
+mode=U     alpha1= 20.0 R=3.0 : max_c |x_c|/r_bound = 1.068754  (|grad| 1.7e-07, min Hessian eig +1.4289)
+mode=S     alpha1=  0.0 R=0.5 : max_c |x_c|/r_bound = 1.000000  (|grad| 3.0e-08, min Hessian eig +1.9125)
+mode=S     alpha1=  0.0 R=1.0 : max_c |x_c|/r_bound = 1.000000  (|grad| 3.2e-08, min Hessian eig +1.6763)
+mode=S     alpha1=  0.0 R=3.0 : max_c |x_c|/r_bound = 1.000000  (|grad| 3.5e-08, min Hessian eig +1.3092)
+mode=S     alpha1=  2.0 R=0.5 : max_c |x_c|/r_bound = 1.002587  (|grad| 4.2e-08, min Hessian eig +1.9715)
+mode=S     alpha1=  2.0 R=1.0 : max_c |x_c|/r_bound = 1.015115  (|grad| 4.1e-08, min Hessian eig +1.8524)
+mode=S     alpha1=  2.0 R=3.0 : max_c |x_c|/r_bound = 1.042971  (|grad| 4.1e-08, min Hessian eig +1.6753)
+mode=S     alpha1= 20.0 R=0.5 : max_c |x_c|/r_bound = 1.004460  (|grad| 1.5e-07, min Hessian eig +1.9502)
+mode=S     alpha1= 20.0 R=1.0 : max_c |x_c|/r_bound = 1.025553  (|grad| 1.7e-07, min Hessian eig +1.7349)
+mode=S     alpha1= 20.0 R=3.0 : max_c |x_c|/r_bound = 1.068755  (|grad| 1.6e-07, min Hessian eig +1.4289)
+
+=== Part E: overdamped flow after a 100x surge (5A + saturation, one cell + 2x2 horizontal links) ===
+r_bound = 1.324718; initial max|phi| = 100x; max increase of max|phi| while above r_bound = +0.000e+00; first time max|phi| <= r_bound: t = 0.44218; final max|phi|/r_bound = 0.945890
+time to reach max|phi| <= (1+0.01) r_bound: observed 0.42658 <= comparison bound 0.95828 (from max|phi|(0) = 105.977); bound uniform in the surge amplitude: 0.95833
+time to reach max|phi| <= (1+0.1) r_bound: observed 0.32410 <= comparison bound 0.44318 (from max|phi|(0) = 105.977); bound uniform in the surge amplitude: 0.44323
+
+=== Part F: side-effect arithmetic with the v2.0 scaling laws (v2.0 2.2) ===
+margin definitions at eps = 0.0125: eps_prov/eps = 39.1684; distance ratio s_opt/s_-(eps) = 60.3921
+alpha_tau = 0.0:
+  z=0: omega_ang unsat = 3.1623e-01, sat = 2.2361e-01 (ratio 7.0711e-01);  radial: coupling k_rad = 1.250e-02 vs Higgs 2 lam r*^2 = 2.0
+  z=1: omega_ang unsat = 3.1623e-01, sat = 1.4142e-01 (ratio 4.4721e-01);  radial: coupling k_rad = 3.200e-03 vs Higgs 2 lam r*^2 = 2.0
+  z=2: omega_ang unsat = 3.1623e-01, sat = 7.6696e-02 (ratio 2.4254e-01);  radial: coupling k_rad = 3.257e-04 vs Higgs 2 lam r*^2 = 2.0
+  z=3: omega_ang unsat = 3.1623e-01, sat = 3.9223e-02 (ratio 1.2403e-01);  radial: coupling k_rad = 2.330e-05 vs Higgs 2 lam r*^2 = 2.0
+  z=4: omega_ang unsat = 3.1623e-01, sat = 1.9726e-02 (ratio 6.2378e-02);  radial: coupling k_rad = 1.508e-06 vs Higgs 2 lam r*^2 = 2.0
+  z=5: omega_ang unsat = 3.1623e-01, sat = 9.8773e-03 (ratio 3.1235e-02);  radial: coupling k_rad = 9.509e-08 vs Higgs 2 lam r*^2 = 2.0
+  z=6: omega_ang unsat = 3.1623e-01, sat = 4.9405e-03 (ratio 1.5623e-02);  radial: coupling k_rad = 5.956e-09 vs Higgs 2 lam r*^2 = 2.0
+alpha_tau = 0.2:
+  z=0: omega_ang unsat = 3.1623e-01, sat = 2.2361e-01 (ratio 7.0711e-01);  radial: coupling k_rad = 1.250e-02 vs Higgs 2 lam r*^2 = 2.0
+  z=1: omega_ang unsat = 2.5891e-01, sat = 1.1579e-01 (ratio 4.4721e-01);  radial: coupling k_rad = 3.200e-03 vs Higgs 2 lam r*^2 = 2.0
+  z=2: omega_ang unsat = 2.1197e-01, sat = 5.1411e-02 (ratio 2.4254e-01);  radial: coupling k_rad = 3.257e-04 vs Higgs 2 lam r*^2 = 2.0
+  z=3: omega_ang unsat = 1.7355e-01, sat = 2.1526e-02 (ratio 1.2403e-01);  radial: coupling k_rad = 2.330e-05 vs Higgs 2 lam r*^2 = 2.0
+  z=4: omega_ang unsat = 1.4209e-01, sat = 8.8633e-03 (ratio 6.2378e-02);  radial: coupling k_rad = 1.508e-06 vs Higgs 2 lam r*^2 = 2.0
+  z=5: omega_ang unsat = 1.1633e-01, sat = 3.6337e-03 (ratio 3.1235e-02);  radial: coupling k_rad = 9.509e-08 vs Higgs 2 lam r*^2 = 2.0
+  z=6: omega_ang unsat = 9.5246e-02, sat = 1.4880e-03 (ratio 1.5623e-02);  radial: coupling k_rad = 5.956e-09 vs Higgs 2 lam r*^2 = 2.0

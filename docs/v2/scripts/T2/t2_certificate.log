@@ -1,0 +1,61 @@
+=== constants (d = 16, delta_inv = 1e-5, mu = 8) ===
+s_in = 0.968339; exit guaranteed once S <= 0.454379; eps4 = 8.0001e-05
+monotonicity of Psi_h needs h mu < 1/2  ->  h < 0.0625
+
+=== (A) outline schedule h = (0.0025 x 241, 0.020 x 58, 0.045 x 10), m = 1 ===
+[proved  R >= g] [(241, 0.0025), (58, 0.02), (10, 0.045)]: S after shells = [0.079511, 3e-06, 0.0]; certified exit by step 147  (CERTIFIED)
+[proved  R >= g] [(241, 0.0025), (58, 0.02), (9, 0.035)]: S after shells = [0.079511, 3e-06, 0.0]; certified exit by step 147  (CERTIFIED)
+[conject. R >= Rcp] [(241, 0.0025), (58, 0.02), (10, 0.045)]: S after shells = [0.028589, 1e-06, 0.0]; certified exit by step 97  (CERTIFIED)
+[conject. R >= Rcp] [(241, 0.0025), (58, 0.02), (9, 0.035)]: S after shells = [0.028589, 1e-06, 0.0]; certified exit by step 97  (CERTIFIED)
+[proved, beta=1e-06] outline schedule: certified exit by step 147
+[proved, beta=1e-05] outline schedule: certified exit by step 149
+
+steps of constant h from s_in to level L (proved bound):
+  h = 0.0025: levels (0.9, 0.8, 0.7, 0.6, 0.454379) reached after [60, 91, 110, 126, 147]
+  h = 0.0040: levels (0.9, 0.8, 0.7, 0.6, 0.454379) reached after [40, 60, 73, 83, 96]
+  h = 0.0060: levels (0.9, 0.8, 0.7, 0.6, 0.454379) reached after [30, 44, 52, 59, 68]
+  h = 0.0080: levels (0.9, 0.8, 0.7, 0.6, 0.454379) reached after [26, 37, 43, 48, 55]
+
+=== (B) greedy step-size choice (minimises S_(k+1) at every step; near-optimal variable schedule) ===
+[proved  R >= g] greedy certified count = 31;  h used: first 0.0071, after 25% 0.0096, 50% 0.0155, last 0.0624
+[conject. R >= Rcp] greedy certified count = 10;  h used: first 0.0335, after 25% 0.0404, 50% 0.0522, last 0.0624
+
+=== (C) best constant-h and best 3-shell schedules (proved bound) ===
+[proved] best single h = 0.0113: 46 steps
+[conjectural] best single h = 0.0121: 22 steps
+[proved] best 3-shell: h = (0.007, 0.015, 0.035), counts 10+12+11 = 33
+      re-check by fixed-index schedule: S after shells = [0.956734, 0.903797, 0.43941], certified exit by step 33
+[conjectural] best 3-shell: h = (0.003, 0.01, 0.045), counts 0+0+10 = 10
+      re-check by fixed-index schedule: S after shells = [0.968339, 0.968339, 0.439704], certified exit by step 10
+
+=== (D) robustness of the certified 3-shell count (proved bound) ===
+beta = 0e+00: schedule [(10, 0.007), (14, 0.015), (9, 0.045)] certified exit by step 33; continuing with the last h: certified exit by step 33
+beta = 1e-12: schedule [(10, 0.007), (14, 0.015), (9, 0.045)] certified exit by step 33; continuing with the last h: certified exit by step 33
+beta = 1e-08: schedule [(10, 0.007), (14, 0.015), (9, 0.045)] certified exit by step 33; continuing with the last h: certified exit by step 33
+beta = 1e-06: schedule [(10, 0.007), (14, 0.015), (9, 0.045)] certified exit by step 33; continuing with the last h: certified exit by step 33
+beta = 1e-05: schedule [(10, 0.007), (14, 0.015), (9, 0.045)] certified exit by step None; continuing with the last h: certified exit by step 34
+m = 1 NS sweeps: certified exit by step 33
+m = 2 NS sweeps: certified exit by step 33
+
+=== (E) readings of the outline's 's_3pl -> s_opt: 219', 's_3pl -> 0.4936: 221' ===
+start s_in=0.968339                       : outline schedule -> s_opt: proved 136, conj 85; -> 0.4936: proved 142, conj 91
+start s_crit-1e-3                         : outline schedule -> s_opt: proved None, conj 93; -> 0.4936: proved None, conj 98
+start 0.95                                : outline schedule -> s_opt: proved 109, conj 79; -> 0.4936: proved 115, conj 84
+start 0.90                                : outline schedule -> s_opt: proved 76, conj 64; -> 0.4936: proved 82, conj 70
+start 3-plane boundary (sqrt6*17.23deg)   : outline schedule -> s_opt: proved 33, conj 31; -> 0.4936: proved 38, conj 37
+
+=== (F) envelope monotonicity, protocol starts, write-ready threshold ===
+3-shell: envelope S_k non-increasing up to exit: True; S_0..S_3 = [0.968339, 0.967539, 0.966669, 0.965731]; S at exit = 0.434806 (k = 33)
+outline: envelope S_k non-increasing up to exit: True; S_0..S_3 = [0.968339, 0.967877, 0.967396, 0.966901]; S at exit = 0.453402 (k = 147)
+start s_in                       -> Delta4 <= 0.413: certified steps 3-shell 33, outline schedule 147
+start s_in                       -> Delta4 <= 0.01: certified steps 3-shell 38, outline schedule 242
+start s_acc (admissible writes)  -> Delta4 <= 0.413: certified steps 3-shell 12, outline schedule 37
+start s_acc (admissible writes)  -> Delta4 <= 0.01: certified steps 3-shell 26, outline schedule 137
+load limit for the whole gate region: Gam(s_in) = 0.040102; exit reachable under load iff eps < Gam(0.454379) = 0.475424
+one-step bound in additive form at the entry radius (proved, h = 0.0025, D = 0.96):
+   decrease h mu g = 0.000567; remainder <= h^2 mu^2 (min(s^2,D/2) - g^2)/(2 s (1 - h mu)) = 0.000101; net certified decrease = 0.000468
+
+=== (G) largest per-step perturbation beta (added to S and to the Gram defect) keeping a certificate ===
+3-shell: certificate survives any beta < 1.225e-04 (~2^-13.0); with beta = 6.12e-05 the certified count is 35
+outline: certificate survives any beta < 3.031e-04 (~2^-11.7); with beta = 1.52e-04 the certified count is 174
+loads: Gam(s_acc = 0.692763) = 0.429647; Gam(s_in) = 0.040102

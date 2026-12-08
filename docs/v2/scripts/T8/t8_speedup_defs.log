@@ -1,0 +1,76 @@
+rho_bare = (1-0.14*0.01)^4 = 0.994412;  kappa_cyc(rho) = ln rho / ln rho_bare = -178.4464 * ln rho
+
+=== v1.1 Table 4: recomputed kappa_cyc = ln rho_W / ln rho_bare ===
+  flat            L=8-64  rho_W 0.488..0.662 ->   73.6.. 128.0x   printed 73.7..110.8x   <-- INCONSISTENT (min rho_W implies max speedup)
+  scrambled flat  L=8     rho_2G=0.374 rho_W=0.535 ->  111.6x   printed 111.6x
+  scrambled flat  L=64    rho_2G=0.446 rho_W=0.670 ->   71.5x   printed 71.5x
+  uniform pi      L=8     rho_2G=0.397 rho_W=0.447 ->  143.7x   printed 143.6x
+  uniform pi      L=16    rho_2G=0.443 rho_W=0.540 ->  110.0x   printed 109.9x
+  uniform pi      L=32    rho_2G=0.528 rho_W=0.625 ->   83.9x   printed 84.0x
+  uniform pi      L=64    rho_2G=0.439 rho_W=0.564 ->  102.2x   printed 102.3x
+  scrambled pi    L=8     rho_2G=0.397 rho_W=0.447 ->  143.7x   printed 143.5x
+  scrambled pi    L=16    rho_2G=0.443 rho_W=0.541 ->  109.6x   printed 109.7x
+  scrambled pi    L=32    rho_2G=0.446 rho_W=0.570 ->  100.3x   printed 100.2x
+  scrambled pi    L=64    rho_2G=0.440 rho_W=0.565 ->  101.9x   printed 101.8x
+  domain wall     L=16    rho_2G=0.436 rho_W=0.653 ->   76.0x   printed 76.0x
+  domain wall     L=32    rho_2G=0.456 rho_W=0.761 ->   48.7x   printed 48.8x
+  rough 0.25      L=16    rho_2G=0.466 rho_W=0.662 ->   73.6x   printed 73.5x
+  rough 0.25      L=32    rho_2G=0.488 rho_W=0.692 ->   65.7x   printed 65.8x
+  rough 0.60      L=16    rho_2G=0.660 rho_W=0.745 ->   52.5x   printed 52.4x
+  rough 0.60      L=32    rho_2G=0.741 rho_W=0.804 ->   38.9x   printed 39.0x
+  haar glass      L=8-32  rho_W 0.708..0.775 ->   45.5..  61.6x   printed 45.5..61.5x
+
+=== D14: any block-rank-d_h (1-slot or static) prolongator on pi-flux ===
+  Theorem 8.9 (Xu-Zikatanov + block Gram (4/L^2) I): rho_TG >= 2 rho_bare - 1 = 0.988823 (linearised 1 - 8 omega delta = 0.988800)  ->  kappa_cyc <= 2.0056x; exact (converged 1-slot / Landau-gauge static) rho = rho_bare -> 1.000x (t8_twogrid_bounds.py)
+  Table 4 rho_Stat/rho_1-Slot entry 0.949 would mean 9.34x  (impossible as an asymptotic rate)
+  Table 4 rho_Stat/rho_1-Slot entry 0.953 would mean 8.59x  (impossible as an asymptotic rate)
+  Table 4 rho_Stat/rho_1-Slot entry 0.965 would mean 6.36x  (impossible as an asymptotic rate)
+  Table 4 rho_Stat/rho_1-Slot entry 0.976 would mean 4.33x  (impossible as an asymptotic rate)
+  Table 4 rho_Stat/rho_1-Slot entry 0.980 would mean 3.61x  (impossible as an asymptotic rate)
+
+=== work normalisation: kappa_work = kappa_cyc * W_bare / W_W ===
+  units: W in fine matvecs; also in fine-level visits (4 smooth + 1 residual + R + P), and per 4-sweep bare step
+  generic   : dense 8x8 coarse blocks (40 nnz/row), dense block-QR P (8 nnz/row); fine 5 nnz/row (uniform Landau) or 17 (scrambled)
+  canonical : uniform pi-flux in the canonical basis (Lemma 8.4 + Remark 8.8: A_1 = (delta + Delta/(2sqrt2)) (x) I_8): coarse 5 nnz/row,
+              P_0 = P_canon (x) I_4 (2 nnz/row), flat aggregation below (1 nnz/row)
+  L=  8: uniform generic  54.6 matvecs =  6.66 visits = x13.65 bare -> kappa_work= 10.5x | scrambled  19.6 = 3.30 visits = x4.90 ->  29.3x | uniform canonical  14.4 = x3.60 ->  39.9x
+  L= 16: uniform generic  74.6 matvecs =  9.10 visits = x18.65 bare -> kappa_work=  5.9x | scrambled  25.5 = 4.29 visits = x6.37 ->  17.2x | uniform canonical  15.5 = x3.88 ->  28.4x
+  L= 32: uniform generic  84.6 matvecs = 10.32 visits = x21.15 bare -> kappa_work=  4.0x | scrambled  28.4 = 4.78 visits = x7.10 ->  14.1x | uniform canonical  16.1 = x4.01 ->  20.9x
+  L= 64: uniform generic  89.6 matvecs = 10.93 visits = x22.40 bare -> kappa_work=  4.6x | scrambled  29.9 = 5.03 visits = x7.47 ->  13.6x | uniform canonical  16.3 = x4.08 ->  25.1x
+
+=== v1.1 Table 11 (Mode II): kappa_it = Bare/Iters vs kappa_cyc(rho_MG) ===
+  flat L=16 static         rho_MG=0.484: kappa_it= 138.2x  kappa_cyc= 129.5x  ratio=1.068
+  flat L=16 Tier-1         rho_MG=0.501: kappa_it= 131.7x  kappa_cyc= 123.3x  ratio=1.068
+  flat L=16 Tier-2 8v      rho_MG=0.451: kappa_it= 153.6x  kappa_cyc= 142.1x  ratio=1.081
+  DW L=8 Tier-1            rho_MG=0.472: kappa_it= 145.4x  kappa_cyc= 134.0x  ratio=1.085
+  DW L=8 Tier-2            rho_MG=0.432: kappa_it= 162.5x  kappa_cyc= 149.8x  ratio=1.085
+  DW L=16 Tier-1           rho_MG=0.571: kappa_it= 110.4x  kappa_cyc= 100.0x  ratio=1.104
+  DW L=16 Tier-2           rho_MG=0.511: kappa_it= 131.4x  kappa_cyc= 119.8x  ratio=1.097
+  pi L=8 Over-QR12         rho_MG=0.368: kappa_it= 139.7x  kappa_cyc= 178.4x  ratio=0.783
+  pi L=16 Over-QR12        rho_MG=0.451: kappa_it= 108.7x  kappa_cyc= 142.1x  ratio=0.765
+  pi L=20 Over-QR12        rho_MG=0.614: kappa_it=  67.4x  kappa_cyc=  87.0x  ratio=0.775
+  pi 3-grid 12v            rho_MG=0.711: kappa_it=  47.7x  kappa_cyc=  60.9x  ratio=0.784
+  haar Tier-2 (rho .828)   rho_MG=0.828: kappa_it=  32.6x  kappa_cyc=  33.7x  ratio=0.968
+  haar Tier-2 (rho .871)   rho_MG=0.871: kappa_it=  24.1x  kappa_cyc=  24.6x  ratio=0.979
+  bare iteration counts 1956-2765 vs ln(1e-6)/ln(rho_bare) = 2465 (4-sweep Richardson): baseline solver unspecified
+
+=== v2.0 numbers: implied quantities ===
+  kappa_cyc =   84.0x  <->  rho_W = 0.6245
+  kappa_cyc =   83.6x  <->  rho_W = 0.6259
+  kappa_cyc =  143.5x  <->  rho_W = 0.4475
+  kappa_cyc =  143.6x  <->  rho_W = 0.4472
+  rho_W = 0.4636 (after drift)  <->  kappa_cyc = 137.2x   (cold Table 4: L=8 0.447 -> 143.6x, L=16 0.540 -> 109.9x)
+  Haar glass '24-61x' = Table 11 Mode II kappa_it 24.1-32.3x  U  Table 4 Mode I kappa_cyc 45.5-61.5x (two definitions)
+  scrambled 83.6x with generic-work ratios: L=32 -> 11.8x, L=64 -> 11.2x work-normalised; uniform 84.0x (L=32): generic 4.0x, canonical 20.9x
+
+=== v1.1 Thm 4.8(2): claimed rho_2G 0.44-0.49, rho_W 0.54-0.69, 66-143x for flat/scr.flat/pi/DW/rough<=0.3 ===
+  outside claimed ranges: flat            L=8-64  rho_2G (0.377, 0.449); rho_W (0.488, 0.662)
+  outside claimed ranges: scrambled flat  L=8     rho_2G 0.374; rho_W 0.535
+  outside claimed ranges: uniform pi      L=8     rho_2G 0.397; rho_W 0.447; speedup 143.6
+  outside claimed ranges: uniform pi      L=32    rho_2G 0.528
+  outside claimed ranges: uniform pi      L=64    rho_2G 0.439
+  outside claimed ranges: scrambled pi    L=8     rho_2G 0.397; rho_W 0.447; speedup 143.5
+  outside claimed ranges: domain wall     L=16    rho_2G 0.436
+  outside claimed ranges: domain wall     L=32    rho_W 0.761; speedup 48.8
+  outside claimed ranges: rough 0.25      L=32    rho_W 0.692; speedup 65.8
+  actual ranges over the claimed class: rho_2G 0.374-0.528, rho_W 0.447-0.761, printed speedup 48.8-143.6x

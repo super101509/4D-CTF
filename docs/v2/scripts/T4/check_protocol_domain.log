@@ -1,0 +1,79 @@
+==============================================================================
+Part A. v1.1 counterexamples (verdicts-en D15/D16) under the v2.0 declared domain
+==============================================================================
+Ex.1 (re-enter s): unrestricted witness [0, 2, 3, 0, 1] (len 4); in-domain products reaching t (brute force): [0] ; g_target in them: False
+   K_hom(D) = 2 (excluding t: 2); K_hom per v1.1 Thm 4.3 = 2
+   K_m=  1: OVERFLOW_INCOMPLETE  overflow=True
+   K_m=  2: UNSAT_IN_DOMAIN      overflow=False
+   K_m=  4: UNSAT_IN_DOMAIN      overflow=False
+   K_m=120: UNSAT_IN_DOMAIN      overflow=False
+Ex.2 (pass through t): unrestricted witness [0, 1, 2, 3, 1] (len 4); in-domain products reaching t (brute force): [0] ; g_target in them: False
+   K_hom(D) = 1 (excluding t: 1); K_hom per v1.1 Thm 4.3 = 1
+   K_m=  1: UNSAT_IN_DOMAIN      overflow=False
+   K_m=  2: UNSAT_IN_DOMAIN      overflow=False
+   K_m=  4: UNSAT_IN_DOMAIN      overflow=False
+   K_m=120: UNSAT_IN_DOMAIN      overflow=False
+Lollipop (D16): SAT, chain [0, 2, 3, 4, 2, 1], sound=True, base-simple=False
+
+==============================================================================
+Part B. random instances: Protocol 1B (v2.0 output) vs reference BFS on G~_D
+==============================================================================
+
+[G(10,14) trans-labels H=9] 150 instances; K_hom(D) quartiles [1, 8, 16, 24, 110]
+   K_m=120 UNSAT_IN_DOMAIN verdicts having an UNRESTRICTED witness (outside D): 8/63;  K_hom(D) < K_hom(v1.1 Thm 4.3) in 107/150 instances (never >)
+   K_m=120: SAT  87 UNSAT_IN_DOMAIN  63 OVERFLOW   0 | reachable  87; SAT despite overflow   0; OVERFLOW on reachable   0; SAT longer than shortest  0
+   K_m= 24: SAT  79 UNSAT_IN_DOMAIN  52 OVERFLOW  19 | reachable  87; SAT despite overflow  18; OVERFLOW on reachable   8; SAT longer than shortest  0
+   K_m=  8: SAT  52 UNSAT_IN_DOMAIN  20 OVERFLOW  78 | reachable  87; SAT despite overflow  27; OVERFLOW on reachable  35; SAT longer than shortest  0
+   K_m=  4: SAT  30 UNSAT_IN_DOMAIN   4 OVERFLOW 116 | reachable  87; SAT despite overflow  26; OVERFLOW on reachable  57; SAT longer than shortest  0
+   K_m=  2: SAT  16 UNSAT_IN_DOMAIN   2 OVERFLOW 132 | reachable  87; SAT despite overflow  14; OVERFLOW on reachable  71; SAT longer than shortest  0
+   K_m=  1: SAT   8 UNSAT_IN_DOMAIN   2 OVERFLOW 140 | reachable  87; SAT despite overflow   7; OVERFLOW on reachable  79; SAT longer than shortest  0
+
+[G(10,14) uniform H=9] 150 instances; K_hom(D) quartiles [1, 20, 31, 59, 120]
+   K_m=120 UNSAT_IN_DOMAIN verdicts having an UNRESTRICTED witness (outside D): 29/57;  K_hom(D) < K_hom(v1.1 Thm 4.3) in 113/150 instances (never >)
+   K_m=120: SAT  93 UNSAT_IN_DOMAIN  57 OVERFLOW   0 | reachable  93; SAT despite overflow   0; OVERFLOW on reachable   0; SAT longer than shortest  0
+   K_m= 24: SAT  72 UNSAT_IN_DOMAIN  20 OVERFLOW  58 | reachable  93; SAT despite overflow  37; OVERFLOW on reachable  21; SAT longer than shortest  0
+   K_m=  8: SAT  36 UNSAT_IN_DOMAIN   3 OVERFLOW 111 | reachable  93; SAT despite overflow  29; OVERFLOW on reachable  57; SAT longer than shortest  0
+   K_m=  4: SAT  23 UNSAT_IN_DOMAIN   3 OVERFLOW 124 | reachable  93; SAT despite overflow  18; OVERFLOW on reachable  70; SAT longer than shortest  0
+   K_m=  2: SAT  12 UNSAT_IN_DOMAIN   2 OVERFLOW 136 | reachable  93; SAT despite overflow   8; OVERFLOW on reachable  81; SAT longer than shortest  0
+   K_m=  1: SAT   9 UNSAT_IN_DOMAIN   2 OVERFLOW 139 | reachable  93; SAT despite overflow   5; OVERFLOW on reachable  84; SAT longer than shortest  0
+
+[G(12,20) uniform H=8] 100 instances; K_hom(D) quartiles [1, 75, 100, 114, 120]
+   K_m=120 UNSAT_IN_DOMAIN verdicts having an UNRESTRICTED witness (outside D): 13/18;  K_hom(D) < K_hom(v1.1 Thm 4.3) in 74/100 instances (never >)
+   K_m=120: SAT  82 UNSAT_IN_DOMAIN  18 OVERFLOW   0 | reachable  82; SAT despite overflow   0; OVERFLOW on reachable   0; SAT longer than shortest  0
+   K_m= 24: SAT  21 UNSAT_IN_DOMAIN   2 OVERFLOW  77 | reachable  82; SAT despite overflow  20; OVERFLOW on reachable  61; SAT longer than shortest  0
+   K_m=  8: SAT   7 UNSAT_IN_DOMAIN   2 OVERFLOW  91 | reachable  82; SAT despite overflow   6; OVERFLOW on reachable  75; SAT longer than shortest  0
+   K_m=  4: SAT   3 UNSAT_IN_DOMAIN   2 OVERFLOW  95 | reachable  82; SAT despite overflow   2; OVERFLOW on reachable  79; SAT longer than shortest  0
+   K_m=  2: SAT   3 UNSAT_IN_DOMAIN   2 OVERFLOW  95 | reachable  82; SAT despite overflow   2; OVERFLOW on reachable  79; SAT longer than shortest  0
+   K_m=  1: SAT   3 UNSAT_IN_DOMAIN   2 OVERFLOW  95 | reachable  82; SAT despite overflow   2; OVERFLOW on reachable  79; SAT longer than shortest  0
+
+[grid 4x4 uniform H=9] 100 instances; K_hom(D) quartiles [57, 80, 87, 91, 98]
+   K_m=120 UNSAT_IN_DOMAIN verdicts having an UNRESTRICTED witness (outside D): 0/36;  K_hom(D) < K_hom(v1.1 Thm 4.3) in 92/100 instances (never >)
+   K_m=120: SAT  64 UNSAT_IN_DOMAIN  36 OVERFLOW   0 | reachable  64; SAT despite overflow   0; OVERFLOW on reachable   0; SAT longer than shortest  0
+   K_m= 24: SAT  31 UNSAT_IN_DOMAIN   0 OVERFLOW  69 | reachable  64; SAT despite overflow  31; OVERFLOW on reachable  33; SAT longer than shortest  0
+   K_m=  8: SAT   7 UNSAT_IN_DOMAIN   0 OVERFLOW  93 | reachable  64; SAT despite overflow   7; OVERFLOW on reachable  57; SAT longer than shortest  0
+   K_m=  4: SAT   4 UNSAT_IN_DOMAIN   0 OVERFLOW  96 | reachable  64; SAT despite overflow   4; OVERFLOW on reachable  60; SAT longer than shortest  0
+   K_m=  2: SAT   2 UNSAT_IN_DOMAIN   0 OVERFLOW  98 | reachable  64; SAT despite overflow   2; OVERFLOW on reachable  62; SAT longer than shortest  0
+   K_m=  1: SAT   0 UNSAT_IN_DOMAIN   0 OVERFLOW 100 | reachable  64; SAT despite overflow   0; OVERFLOW on reachable  64; SAT longer than shortest  0
+
+[G(8,11) uniform H=7 +brute] 120 instances; K_hom(D) quartiles [1, 8, 12, 19, 63]
+   K_m=120 UNSAT_IN_DOMAIN verdicts having an UNRESTRICTED witness (outside D): 11/46;  K_hom(D) < K_hom(v1.1 Thm 4.3) in 99/120 instances (never >)
+   K_m=120: SAT  74 UNSAT_IN_DOMAIN  46 OVERFLOW   0 | reachable  74; SAT despite overflow   0; OVERFLOW on reachable   0; SAT longer than shortest  0
+   K_m= 24: SAT  73 UNSAT_IN_DOMAIN  39 OVERFLOW   8 | reachable  74; SAT despite overflow  10; OVERFLOW on reachable   1; SAT longer than shortest  0
+   K_m=  8: SAT  53 UNSAT_IN_DOMAIN  14 OVERFLOW  53 | reachable  74; SAT despite overflow  35; OVERFLOW on reachable  21; SAT longer than shortest  0
+   K_m=  4: SAT  21 UNSAT_IN_DOMAIN   3 OVERFLOW  96 | reachable  74; SAT despite overflow  20; OVERFLOW on reachable  53; SAT longer than shortest  0
+   K_m=  2: SAT   9 UNSAT_IN_DOMAIN   0 OVERFLOW 111 | reachable  74; SAT despite overflow   8; OVERFLOW on reachable  65; SAT longer than shortest  0
+   K_m=  1: SAT   5 UNSAT_IN_DOMAIN   0 OVERFLOW 115 | reachable  74; SAT despite overflow   4; OVERFLOW on reachable  69; SAT longer than shortest  0
+
+Summary over all families (both t-rules, all K_m):
+   runs                 7440
+   unsound              0
+   false_unsat          0
+   exact_viol           0
+   short_viol           0
+   ovf_char_viol        0
+   ovf_char_viol_ref    0
+   km120_mismatch       0
+   km120_runs           620
+   brute_mismatch       0
+   brute_runs           120
+elapsed 7.3 s

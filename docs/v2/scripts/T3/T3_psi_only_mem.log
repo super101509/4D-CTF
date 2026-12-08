@@ -1,0 +1,35 @@
+=== Part A: comp conditioning and convexity ===
+graph Laplacian of the 4x4 open grid: cond (nonzero part) = 11.6569
+   saturated, r/R= 0.0: cond(Hess, nonzero part) =      11.6569; predicted cond(L)(1+r^2/R^2)^2 =      11.6569; linear: 11.6569
+   saturated, r/R= 0.5: cond(Hess, nonzero part) =      18.2138; predicted cond(L)(1+r^2/R^2)^2 =      18.2138; linear: 11.6569
+   saturated, r/R= 1.0: cond(Hess, nonzero part) =      46.6274; predicted cond(L)(1+r^2/R^2)^2 =      46.6274; linear: 11.6569
+   saturated, r/R= 2.0: cond(Hess, nonzero part) =     291.4214; predicted cond(L)(1+r^2/R^2)^2 =     291.4214; linear: 11.6569
+   saturated, r/R= 4.0: cond(Hess, nonzero part) =    3368.8309; predicted cond(L)(1+r^2/R^2)^2 =    3368.8309; linear: 11.6569
+   FD check of the Kronecker Hessian at r/R=2: max abs error = 5.12e-09
+   d^2/dx^2 (1/2)psi_R(x)^2: max |FD - R^4(R^2-3x^2)/(R^2+x^2)^3| = 4.59e-08; min value -0.250000 at x = 1.0000 (closed form: minimum -1/4 at x = R); sign change at x = R/sqrt3 = 0.577350
+   pair energy 1/2(psi(x)-psi(y))^2 at (x,y)=(2,0.3), R=1: Hessian eigenvalues [-0.062005  1.217505]
+
+=== Part B: sig chain, two-tone drive at node 0, spectrum at the last node ===
+drive 0.002: output amplitude (tone 1) linear 1.3766e-03, saturated 1.3765e-03; IMD3/fundamental linear = 4.07e-16, saturated (R=1) = 1.18e-05; (saturated IMD3/fund) / (A_out/R)^2 = 6.209
+drive 0.01: output amplitude (tone 1) linear 6.8828e-03, saturated 6.8819e-03; IMD3/fundamental linear = 5.18e-16, saturated (R=1) = 2.91e-04; (saturated IMD3/fund) / (A_out/R)^2 = 6.141
+drive 0.05: output amplitude (tone 1) linear 3.4414e-02, saturated 6.9328e-03; IMD3/fundamental linear = 5.73e-16, saturated (R=1) = 4.60e-01; (saturated IMD3/fund) / (A_out/R)^2 = 9578.300
+static map, a1=a2=0.01: IMD3 amplitude 3.7488e-07  vs (3/8) a^3 = 3.7500e-07
+static map, a1=a2=0.05: IMD3 amplitude 4.6512e-05  vs (3/8) a^3 = 4.6875e-05
+static map, a1=a2=0.1: IMD3 amplitude 3.6363e-04  vs (3/8) a^3 = 3.7500e-04
+
+=== Part C: hippocampal retrieval with and without query saturation ===
+beta=12, query saturation R= none: argmax Top-1 = 1.0000, mean posterior p* = 0.975358, mean reconstruction error = 2.699e-02, bound p* <= 1/(1+(M-1)e^(-2 beta R)) holds: True
+beta=12, query saturation R=    2: argmax Top-1 = 1.0000, mean posterior p* = 0.955913, mean reconstruction error = 4.738e-02, bound p* <= 1/(1+(M-1)e^(-2 beta R)) holds: True
+beta=12, query saturation R=    1: argmax Top-1 = 1.0000, mean posterior p* = 0.867318, mean reconstruction error = 1.380e-01, bound p* <= 1/(1+(M-1)e^(-2 beta R)) holds: True
+beta=12, query saturation R=  0.5: argmax Top-1 = 1.0000, mean posterior p* = 0.471587, mean reconstruction error = 5.362e-01, bound p* <= 1/(1+(M-1)e^(-2 beta R)) holds: True
+beta=12, query saturation R= 0.25: argmax Top-1 = 1.0000, mean posterior p* = 0.121986, mean reconstruction error = 8.847e-01, bound p* <= 1/(1+(M-1)e^(-2 beta R)) holds: True
+beta=12, query saturation R=0.125: argmax Top-1 = 1.0000, mean posterior p* = 0.039366, mean reconstruction error = 9.665e-01, bound p* <= 1/(1+(M-1)e^(-2 beta R)) holds: True
+beta=20, query saturation R= none: argmax Top-1 = 1.0000, mean posterior p* = 0.998948, mean reconstruction error = 1.298e-03, bound p* <= 1/(1+(M-1)e^(-2 beta R)) holds: True
+beta=20, query saturation R=    2: argmax Top-1 = 1.0000, mean posterior p* = 0.997737, mean reconstruction error = 2.755e-03, bound p* <= 1/(1+(M-1)e^(-2 beta R)) holds: True
+beta=20, query saturation R=    1: argmax Top-1 = 1.0000, mean posterior p* = 0.990382, mean reconstruction error = 1.091e-02, bound p* <= 1/(1+(M-1)e^(-2 beta R)) holds: True
+beta=20, query saturation R=  0.5: argmax Top-1 = 1.0000, mean posterior p* = 0.891238, mean reconstruction error = 1.142e-01, bound p* <= 1/(1+(M-1)e^(-2 beta R)) holds: True
+beta=20, query saturation R= 0.25: argmax Top-1 = 1.0000, mean posterior p* = 0.381083, mean reconstruction error = 6.273e-01, bound p* <= 1/(1+(M-1)e^(-2 beta R)) holds: True
+beta=20, query saturation R=0.125: argmax Top-1 = 1.0000, mean posterior p* = 0.088257, mean reconstruction error = 9.184e-01, bound p* <= 1/(1+(M-1)e^(-2 beta R)) holds: True
+amplitude A=1: logit gap unsaturated 4.419 (~A^2), keys+query saturated (R=1) 2.2093 (< 2 beta R^2 = 24.0)
+amplitude A=10: logit gap unsaturated 441.9 (~A^2), keys+query saturated (R=1) 4.3748 (< 2 beta R^2 = 24.0)
+amplitude A=100: logit gap unsaturated 4.419e+04 (~A^2), keys+query saturated (R=1) 4.4181 (< 2 beta R^2 = 24.0)

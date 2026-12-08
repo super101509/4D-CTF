@@ -1,0 +1,9 @@
+C (L=4, D2=6)        wc=0.6434 mu_c=0.1337  explicit=0.0450  verdict=0.1337
+C wmin=1e-3          wc=0.6432 mu_c=0.1336  explicit=0.0449  verdict=0.1337
+B (L=6, D2=10)       wc=0.6434 mu_c=0.0991  explicit=0.0333  verdict=0.0991
+C w0=0.9             wc=0.6671 mu_c=0.1248  explicit=0.0375  verdict=0.1248
+C wmin=0.1,w0=0.1    wc=None mu_c=None  explicit=0.1688  verdict=None
+C 0.05/0.05          wc=None mu_c=None  explicit=0.1781  verdict=None
+L=9, D2=14           wc=0.6434 mu_c=0.0616  explicit=0.0207  verdict=0.0615
+L=8, D2=6            wc=0.6434 mu_c=0.0334  explicit=0.0112  verdict=0.0334
+L=6, D2=14           wc=0.6434 mu_c=0.1387  explicit=0.0467  verdict=0.1384

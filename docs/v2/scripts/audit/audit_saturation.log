@@ -1,0 +1,2 @@
+random: max torque/(R^2/sqrt2) = 1.000000 (<1 required); max radial force at larger-norm end = -3.868e-16 (<=0 required)
+adversarial: max torque ratio = 1.000000 ; max radial force at larger-norm end = +4.676e-31

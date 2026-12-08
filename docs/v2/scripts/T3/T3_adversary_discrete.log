@@ -1,0 +1,60 @@
+=== Part A: feedback adversary, saturated coupling (c^2 w = kappa, eps_eff = kappa |Psi|^2 / mu) ===
+d=3 kappa=0.1 R=1.0 |phi|=100: eps_eff=0.01249875  max_t d_F=0.00883887  s_-(eps_eff)=0.00883887  coordinate-plane equilibrium 0.00883887  s_-(eps_max=0.0125)=0.00883976  pointer changed: False
+d=3 kappa=0.1 R=1.0 |phi|=10000: eps_eff=0.01250000  max_t d_F=0.00883976  s_-(eps_eff)=0.00883976  coordinate-plane equilibrium 0.00883976  s_-(eps_max=0.0125)=0.00883976  pointer changed: False
+d=3 kappa=0.4 R=0.5 |phi|=100: eps_eff=0.01249969  max_t d_F=0.00883953  s_-(eps_eff)=0.00883953  coordinate-plane equilibrium 0.00883953  s_-(eps_max=0.0125)=0.00883976  pointer changed: False
+d=3 kappa=0.4 R=0.5 |phi|=10000: eps_eff=0.01250000  max_t d_F=0.00883976  s_-(eps_eff)=0.00883976  coordinate-plane equilibrium 0.00883976  s_-(eps_max=0.0125)=0.00883976  pointer changed: False
+d=3 kappa=1.6 R=0.25 |phi|=100: eps_eff=0.01249992  max_t d_F=0.00883970  s_-(eps_eff)=0.00883970  coordinate-plane equilibrium 0.00883970  s_-(eps_max=0.0125)=0.00883976  pointer changed: False
+d=3 kappa=1.6 R=0.25 |phi|=10000: eps_eff=0.01250000  max_t d_F=0.00883976  s_-(eps_eff)=0.00883976  coordinate-plane equilibrium 0.00883976  s_-(eps_max=0.0125)=0.00883976  pointer changed: False
+d=4 kappa=0.1 R=1.0 |phi|=100: eps_eff=0.01249875  max_t d_F=0.00883887  s_-(eps_eff)=0.00883887  coordinate-plane equilibrium 0.00883887  s_-(eps_max=0.0125)=0.00883976  pointer changed: False
+d=4 kappa=0.1 R=1.0 |phi|=10000: eps_eff=0.01250000  max_t d_F=0.00883976  s_-(eps_eff)=0.00883976  coordinate-plane equilibrium 0.00883976  s_-(eps_max=0.0125)=0.00883976  pointer changed: False
+d=4 kappa=0.4 R=0.5 |phi|=100: eps_eff=0.01249969  max_t d_F=0.00883953  s_-(eps_eff)=0.00883953  coordinate-plane equilibrium 0.00883953  s_-(eps_max=0.0125)=0.00883976  pointer changed: False
+d=4 kappa=0.4 R=0.5 |phi|=10000: eps_eff=0.01250000  max_t d_F=0.00883976  s_-(eps_eff)=0.00883976  coordinate-plane equilibrium 0.00883976  s_-(eps_max=0.0125)=0.00883976  pointer changed: False
+d=4 kappa=1.6 R=0.25 |phi|=100: eps_eff=0.01249992  max_t d_F=0.00883970  s_-(eps_eff)=0.00883970  coordinate-plane equilibrium 0.00883970  s_-(eps_max=0.0125)=0.00883976  pointer changed: False
+d=4 kappa=1.6 R=0.25 |phi|=10000: eps_eff=0.01250000  max_t d_F=0.00883976  s_-(eps_eff)=0.00883976  coordinate-plane equilibrium 0.00883976  s_-(eps_max=0.0125)=0.00883976  pointer changed: False
+d=8 kappa=0.1 R=1.0 |phi|=100: eps_eff=0.01249875  max_t d_F=0.00883887  s_-(eps_eff)=0.00883887  coordinate-plane equilibrium 0.00883887  s_-(eps_max=0.0125)=0.00883976  pointer changed: False
+d=8 kappa=0.1 R=1.0 |phi|=10000: eps_eff=0.01250000  max_t d_F=0.00883976  s_-(eps_eff)=0.00883976  coordinate-plane equilibrium 0.00883976  s_-(eps_max=0.0125)=0.00883976  pointer changed: False
+d=8 kappa=0.4 R=0.5 |phi|=100: eps_eff=0.01249969  max_t d_F=0.00883953  s_-(eps_eff)=0.00883953  coordinate-plane equilibrium 0.00883953  s_-(eps_max=0.0125)=0.00883976  pointer changed: False
+d=8 kappa=0.4 R=0.5 |phi|=10000: eps_eff=0.01250000  max_t d_F=0.00883976  s_-(eps_eff)=0.00883976  coordinate-plane equilibrium 0.00883976  s_-(eps_max=0.0125)=0.00883976  pointer changed: False
+d=8 kappa=1.6 R=0.25 |phi|=100: eps_eff=0.01249992  max_t d_F=0.00883970  s_-(eps_eff)=0.00883970  coordinate-plane equilibrium 0.00883970  s_-(eps_max=0.0125)=0.00883976  pointer changed: False
+d=8 kappa=1.6 R=0.25 |phi|=10000: eps_eff=0.01250000  max_t d_F=0.00883976  s_-(eps_eff)=0.00883976  coordinate-plane equilibrium 0.00883976  s_-(eps_max=0.0125)=0.00883976  pointer changed: False
+
+=== Part B: feedback adversary, UNsaturated coupling ===
+d=3 kappa=0.1 |phi|=1: eps_eff=0.0125  max_t d_F=0.00884  final d_F=0.00884  pointer changed: False
+d=3 kappa=0.1 |phi|=3: eps_eff=0.1125  max_t d_F=0.08024  final d_F=0.08024  pointer changed: False
+d=3 kappa=0.1 |phi|=100: eps_eff=125  max_t d_F=4.38396  final d_F=4.37212  pointer changed: True
+d=3 kappa=0.4 |phi|=1: eps_eff=0.05  max_t d_F=0.03541  final d_F=0.03541  pointer changed: False
+d=3 kappa=0.4 |phi|=3: eps_eff=0.45  max_t d_F=0.39590  final d_F=0.39590  pointer changed: False
+d=3 kappa=0.4 |phi|=100: eps_eff=500  max_t d_F=4.15984  final d_F=4.15984  pointer changed: True
+d=4 kappa=0.1 |phi|=1: eps_eff=0.0125  max_t d_F=0.00884  final d_F=0.00884  pointer changed: False
+d=4 kappa=0.1 |phi|=3: eps_eff=0.1125  max_t d_F=0.08024  final d_F=0.08024  pointer changed: False
+d=4 kappa=0.1 |phi|=100: eps_eff=125  max_t d_F=4.38396  final d_F=4.37212  pointer changed: True
+d=4 kappa=0.4 |phi|=1: eps_eff=0.05  max_t d_F=0.03541  final d_F=0.03541  pointer changed: False
+d=4 kappa=0.4 |phi|=3: eps_eff=0.45  max_t d_F=0.39590  final d_F=0.39590  pointer changed: False
+d=4 kappa=0.4 |phi|=100: eps_eff=500  max_t d_F=4.15984  final d_F=4.15984  pointer changed: True
+d=8 kappa=0.1 |phi|=1: eps_eff=0.0125  max_t d_F=0.00884  final d_F=0.00884  pointer changed: False
+d=8 kappa=0.1 |phi|=3: eps_eff=0.1125  max_t d_F=0.08024  final d_F=0.08024  pointer changed: False
+d=8 kappa=0.1 |phi|=100: eps_eff=125  max_t d_F=4.38396  final d_F=4.37212  pointer changed: True
+d=8 kappa=0.4 |phi|=1: eps_eff=0.05  max_t d_F=0.03541  final d_F=0.03541  pointer changed: False
+d=8 kappa=0.4 |phi|=3: eps_eff=0.45  max_t d_F=0.39590  final d_F=0.39590  pointer changed: False
+d=8 kappa=0.4 |phi|=100: eps_eff=500  max_t d_F=4.15984  final d_F=4.15984  pointer changed: True
+
+=== Part C: discrete-time geodesic Euler (Proposition 3.6) ===
+eps=0.0125: h_hat_max = eta*dt*mu <= 0.609940 (optimal s1 = 0.328249, s_-(eps) = 0.008840)
+eps=0.05: h_hat_max = eta*dt*mu <= 0.526231 (optimal s1 = 0.337594, s_-(eps) = 0.035415)
+eps=0.2: h_hat_max = eta*dt*mu <= 0.285972 (optimal s1 = 0.383686, s_-(eps) = 0.145505)
+eps=0.3: h_hat_max = eta*dt*mu <= 0.174508 (optimal s1 = 0.423014, s_-(eps) = 0.227638)
+eps=0.4: h_hat_max = eta*dt*mu <= 0.081244 (optimal s1 = 0.472486, s_-(eps) = 0.328889)
+eps=0.45: h_hat_max = eta*dt*mu <= 0.036806 (optimal s1 = 0.503605, s_-(eps) = 0.399677)
+eps=0.48: h_hat_max = eta*dt*mu <= 0.009224 (optimal s1 = 0.525870, s_-(eps) = 0.468605)
+eps=0.0125 h_hat=0.6099 (1 x bound): max_k d_F - s_opt = +3.331e-16, final d_F range [0.00884, 0.00884] (s_-=0.00884), pointer changed: False
+eps=0.0125 h_hat=1.2199 (2 x bound): max_k d_F - s_opt = +2.220e-16, final d_F range [0.00884, 0.00884] (s_-=0.00884), pointer changed: False
+eps=0.0125 h_hat=1.8298 (3 x bound): max_k d_F - s_opt = +4.441e-16, final d_F range [0.00884, 0.00884] (s_-=0.00884), pointer changed: False
+eps=0.0125 h_hat=2.4398 (4 x bound): max_k d_F - s_opt = +3.656e-01, final d_F range [0.47633, 0.89947] (s_-=0.00884), pointer changed: False
+eps=0.3 h_hat=0.1745 (1 x bound): max_k d_F - s_opt = +3.331e-16, final d_F range [0.22751, 0.22751] (s_-=0.22764), pointer changed: False
+eps=0.3 h_hat=0.3490 (2 x bound): max_k d_F - s_opt = +3.331e-16, final d_F range [0.22751, 0.22751] (s_-=0.22764), pointer changed: False
+eps=0.3 h_hat=0.5235 (3 x bound): max_k d_F - s_opt = +2.220e-16, final d_F range [0.22751, 0.22751] (s_-=0.22764), pointer changed: False
+eps=0.3 h_hat=0.6980 (4 x bound): max_k d_F - s_opt = +0.000e+00, final d_F range [0.22751, 0.22751] (s_-=0.22764), pointer changed: False
+eps=0.45 h_hat=0.0368 (1 x bound): max_k d_F - s_opt = +3.331e-16, final d_F range [0.37731, 0.39590] (s_-=0.39968), pointer changed: False
+eps=0.45 h_hat=0.0736 (2 x bound): max_k d_F - s_opt = +3.331e-16, final d_F range [0.39590, 0.39590] (s_-=0.39968), pointer changed: False
+eps=0.45 h_hat=0.1104 (3 x bound): max_k d_F - s_opt = +2.220e-16, final d_F range [0.39590, 0.39590] (s_-=0.39968), pointer changed: False
+eps=0.45 h_hat=0.1472 (4 x bound): max_k d_F - s_opt = +4.441e-16, final d_F range [0.39590, 0.39590] (s_-=0.39968), pointer changed: False

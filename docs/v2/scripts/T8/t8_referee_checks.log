@@ -1,0 +1,109 @@
+=== (1) Corollary 8.6 on 0 < delta <= 1/omega - 2 sqrt2 ===
+  320 values of delta in [1e-9, 4.3144]: max(rho_inf - B1) = 5.551e-17 (<= 0 required)
+  sup B1 = 0.500937 (limit delta->0: 0.500937);  sup B2 = 0.512293 at delta = 4.3144  (so the 0.5009 bound must be quoted for B1, not B2)
+  outside the range, delta = 5.0 (omega lam_max = 1.492): rho_inf = 0.058576, B1 = 0.033338
+  outside the range, delta = 6.0 (omega lam_max = 1.632): rho_inf = 0.159499, B1 = 0.080077
+  outside the range, delta = 8.0 (omega lam_max = 1.912): rho_inf = 0.691675, B1 = 0.345941
+
+=== (2) Davis-Kahan on K vs on the re-shifted A (d_h = 4, uniform pi-flux, dense) ===
+  columns: L kind eps | Delta_g | eps_K, 4 max||dU||, ratio | eps_A | sin Theta | DK bound on K | DK bound on A | sinT/boundK
+  L=  8 random    eps=0.002 | 0.37894 | 5.6083e-03 8.0000e-03 0.701 | 6.0177e-03 | 3.0047e-03 |    0.0150 |    0.0161 | 0.2000
+  L=  8 random    eps=0.010 | 0.37894 | 2.7715e-02 4.0000e-02 0.693 | 2.8764e-02 | 1.5564e-02 |    0.0789 |    0.0821 | 0.1972
+  L=  8 random    eps=0.040 | 0.37894 | 1.1224e-01 1.5999e-01 0.702 | 1.2518e-01 | 5.8699e-02 |    0.4208 |    0.4933 | 0.1395
+  L=  8 coherent  eps=0.002 | 0.37894 | 5.6569e-03 8.0000e-03 0.707 | 5.6585e-03 | 2.1073e-08 |    0.0152 |    0.0152 | 0.0000
+  L=  8 coherent  eps=0.010 | 0.37894 | 2.8284e-02 4.0000e-02 0.707 | 2.8305e-02 | 3.3320e-08 |    0.0807 |    0.0807 | 0.0000
+  L=  8 coherent  eps=0.040 | 0.37894 | 1.1311e-01 1.5999e-01 0.707 | 1.1316e-01 | 3.3320e-08 |    0.4255 |    0.4258 | 0.0000
+  L=  8 staggered eps=0.002 | 0.37894 | 5.6569e-03 8.0000e-03 0.707 | 5.6569e-03 | 1.0000e-03 |    0.0152 |    0.0152 | 0.0660
+  L=  8 staggered eps=0.010 | 0.37894 | 2.8284e-02 4.0000e-02 0.707 | 2.8284e-02 | 5.0000e-03 |    0.0807 |    0.0807 | 0.0620
+  L=  8 staggered eps=0.040 | 0.37894 | 1.1313e-01 1.5999e-01 0.707 | 1.1313e-01 | 1.9999e-02 |    0.4256 |    0.4256 | 0.0470
+  L=  8 extremal rank-2, ||E|| = 3.789e-05 = 0.0001 Delta_g: sin Theta = 1.000000e-04, DK bound = 1.000100e-04, ratio = 0.999900
+  L=  8 extremal rank-2, ||E|| = 3.789e-03 = 0.0100 Delta_g: sin Theta = 9.998500e-03, DK bound = 1.010101e-02, ratio = 0.989852
+  L=  8 extremal rank-2, ||E|| = 7.579e-02 = 0.2000 Delta_g: sin Theta = 1.891075e-01, DK bound = 2.500000e-01, ratio = 0.756430
+  L=  8 extremal rank-2, ||E|| = 1.705e-01 = 0.4500 Delta_g: sin Theta = 3.582638e-01, DK bound = 8.181818e-01, ratio = 0.437878
+  L= 12 random    eps=0.002 | 0.18268 | 5.6069e-03 8.0000e-03 0.701 | 5.8478e-03 | 3.9359e-03 |    0.0317 |    0.0331 | 0.1243
+  L= 12 random    eps=0.010 | 0.18268 | 2.8249e-02 4.0000e-02 0.706 | 2.9498e-02 | 2.4179e-02 |    0.1829 |    0.1926 | 0.1322
+  L= 12 random    eps=0.040 | 0.18268 | 1.1225e-01 1.5999e-01 0.702 | 1.2022e-01 | 8.2591e-02 |    1.5939 |    1.9251 | 0.0518
+  L= 12 coherent  eps=0.002 | 0.18268 | 5.6569e-03 8.0000e-03 0.707 | 5.6570e-03 | 2.9802e-08 |    0.0320 |    0.0320 | 0.0000
+  L= 12 coherent  eps=0.010 | 0.18268 | 2.8284e-02 4.0000e-02 0.707 | 2.8285e-02 | 4.7122e-08 |    0.1832 |    0.1832 | 0.0000
+  L= 12 coherent  eps=0.040 | 0.18268 | 1.1311e-01 1.5999e-01 0.707 | 1.1323e-01 | 5.5755e-08 |    1.6258 |    1.6305 | 0.0000
+  L= 12 staggered eps=0.002 | 0.18268 | 5.6569e-03 8.0000e-03 0.707 | 5.6569e-03 | 1.0000e-03 |    0.0320 |    0.0320 | 0.0313
+  L= 12 staggered eps=0.010 | 0.18268 | 2.8284e-02 4.0000e-02 0.707 | 2.8284e-02 | 5.0000e-03 |    0.1832 |    0.1832 | 0.0273
+  L= 12 staggered eps=0.040 | 0.18268 | 1.1313e-01 1.5999e-01 0.707 | 1.1313e-01 | 1.9999e-02 |    1.6267 |    1.6267 | 0.0123
+  L= 12 extremal rank-2, ||E|| = 1.827e-05 = 0.0001 Delta_g: sin Theta = 9.999999e-05, DK bound = 1.000100e-04, ratio = 0.999900
+  L= 12 extremal rank-2, ||E|| = 1.827e-03 = 0.0100 Delta_g: sin Theta = 9.998500e-03, DK bound = 1.010101e-02, ratio = 0.989852
+  L= 12 extremal rank-2, ||E|| = 3.654e-02 = 0.2000 Delta_g: sin Theta = 1.891075e-01, DK bound = 2.500000e-01, ratio = 0.756430
+  L= 12 extremal rank-2, ||E|| = 8.220e-02 = 0.4500 Delta_g: sin Theta = 3.582638e-01, DK bound = 8.181818e-01, ratio = 0.437878
+  L= 16 random    eps=0.002 | 0.10552 | 5.7939e-03 8.0000e-03 0.724 | 6.0272e-03 | 5.5807e-03 |    0.0581 |    0.0606 | 0.0961
+  L= 16 random    eps=0.010 | 0.10552 | 2.7727e-02 4.0000e-02 0.693 | 2.8755e-02 | 2.4407e-02 |    0.3564 |    0.3746 | 0.0685
+  L= 16 random    eps=0.040 | 0.10552 | 1.1020e-01 1.5999e-01 0.689 | 1.1637e-01 | 1.2209e-01 |       inf |       inf | nan
+  L= 16 coherent  eps=0.002 | 0.10552 | 5.6569e-03 8.0000e-03 0.707 | 5.6572e-03 | 5.9605e-08 |    0.0566 |    0.0566 | 0.0000
+  L= 16 coherent  eps=0.010 | 0.10552 | 2.8284e-02 4.0000e-02 0.707 | 2.8287e-02 | 8.1617e-08 |    0.3662 |    0.3663 | 0.0000
+  L= 16 coherent  eps=0.040 | 0.10552 | 1.1311e-01 1.5999e-01 0.707 | 1.1311e-01 | 4.4703e-08 |       inf |       inf | nan
+  L= 16 staggered eps=0.002 | 0.10552 | 5.6569e-03 8.0000e-03 0.707 | 5.6569e-03 | 1.0000e-03 |    0.0566 |    0.0566 | 0.0177
+  L= 16 staggered eps=0.010 | 0.10552 | 2.8284e-02 4.0000e-02 0.707 | 2.8284e-02 | 5.0000e-03 |    0.3662 |    0.3662 | 0.0137
+  L= 16 staggered eps=0.040 | 0.10552 | 1.1313e-01 1.5999e-01 0.707 | 1.1313e-01 | 1.9999e-02 |       inf |       inf | nan
+  L= 16 extremal rank-2, ||E|| = 1.055e-05 = 0.0001 Delta_g: sin Theta = 1.000000e-04, DK bound = 1.000100e-04, ratio = 0.999900
+  L= 16 extremal rank-2, ||E|| = 1.055e-03 = 0.0100 Delta_g: sin Theta = 9.998500e-03, DK bound = 1.010101e-02, ratio = 0.989852
+  L= 16 extremal rank-2, ||E|| = 2.110e-02 = 0.2000 Delta_g: sin Theta = 1.891075e-01, DK bound = 2.500000e-01, ratio = 0.756430
+  L= 16 extremal rank-2, ||E|| = 4.748e-02 = 0.4500 Delta_g: sin Theta = 3.582638e-01, DK bound = 8.181818e-01, ratio = 0.437878
+  max over all cases of sin Theta / (eps_K/(Delta_g - eps_K)) = 0.999900 (<= 1 required)
+  admissible drift for the K-form (max||dU|| < Delta_g/8) vs the A-form (Delta_g/16):
+    L=   8: Delta_g = 3.789374e-01, Delta_g/8 = 4.737e-02 (= 3.031/L^2), Delta_g/16 = 2.368e-02
+    L=  12: Delta_g = 1.826758e-01, Delta_g/8 = 2.283e-02 (= 3.288/L^2), Delta_g/16 = 1.142e-02
+    L=  16: Delta_g = 1.055218e-01, Delta_g/8 = 1.319e-02 (= 3.377/L^2), Delta_g/16 = 6.595e-03
+    L=  32: Delta_g = 2.704192e-02, Delta_g/8 = 3.380e-03 (= 3.461/L^2), Delta_g/16 = 1.690e-03
+    L=  64: Delta_g = 6.801607e-03, Delta_g/8 = 8.502e-04 (= 3.482/L^2), Delta_g/16 = 4.251e-04
+    L= 128: Delta_g = 1.702969e-03, Delta_g/8 = 2.129e-04 (= 3.488/L^2), Delta_g/16 = 1.064e-04
+
+=== (3) tan Theta bound for one filtered subspace-iteration step ===
+  3000 random trials (random SPD, Chebyshev / random polynomials): max tanT(pX)/(gamma tanT(X)) = 0.983326 (<= 1)
+  extremal X: ratio = 1.000000000000 (= 1: the bound is attained)
+
+=== (4) Proposition 8.18: Gershgorin bound for lambda_max of the hybrid cell (free base, alpha_tau = 0) ===
+  eta=0.25 s_mu= 0.25 horiz=False L=32: lambda_max =   8.4409 <= Gershgorin rows   9.3750 <= analytic   9.5000  ok
+  eta=0.25 s_mu= 0.25 horiz=True  L=32: lambda_max =  32.7014 <= Gershgorin rows  34.0000 <= analytic  34.0000  ok
+  eta=0.25 s_mu= 1.00 horiz=False L=32: lambda_max =   8.4406 <= Gershgorin rows   9.3750 <= analytic   9.5000  ok
+  eta=0.25 s_mu= 1.00 horiz=True  L=32: lambda_max =   8.4406 <= Gershgorin rows   9.3750 <= analytic   9.5000  ok
+  eta=0.25 s_mu= 8.00 horiz=False L=32: lambda_max =   8.4405 <= Gershgorin rows   9.3750 <= analytic   9.5000  ok
+  eta=0.25 s_mu= 8.00 horiz=True  L=32: lambda_max =   8.4405 <= Gershgorin rows   9.3750 <= analytic   9.5000  ok
+  eta=0.50 s_mu= 0.25 horiz=False L=32: lambda_max =   8.9859 <= Gershgorin rows  10.7500 <= analytic  11.0000  ok
+  eta=0.50 s_mu= 0.25 horiz=True  L=32: lambda_max =  33.7274 <= Gershgorin rows  36.0000 <= analytic  36.0000  ok
+  eta=0.50 s_mu= 1.00 horiz=False L=32: lambda_max =   8.9844 <= Gershgorin rows  10.7500 <= analytic  11.0000  ok
+  eta=0.50 s_mu= 1.00 horiz=True  L=32: lambda_max =   8.9845 <= Gershgorin rows  10.7500 <= analytic  11.0000  ok
+  eta=0.50 s_mu= 8.00 horiz=False L=32: lambda_max =   8.9841 <= Gershgorin rows  10.7500 <= analytic  11.0000  ok
+  eta=0.50 s_mu= 8.00 horiz=True  L=32: lambda_max =   8.9841 <= Gershgorin rows  10.7500 <= analytic  11.0000  ok
+  eta=1.00 s_mu= 0.25 horiz=False L=32: lambda_max =  10.1433 <= Gershgorin rows  13.5000 <= analytic  14.0000  ok
+  eta=1.00 s_mu= 0.25 horiz=True  L=32: lambda_max =  35.8267 <= Gershgorin rows  40.0000 <= analytic  40.0000  ok
+  eta=1.00 s_mu= 1.00 horiz=False L=32: lambda_max =  10.1318 <= Gershgorin rows  13.5000 <= analytic  14.0000  ok
+  eta=1.00 s_mu= 1.00 horiz=True  L=32: lambda_max =  10.1319 <= Gershgorin rows  13.5000 <= analytic  14.0000  ok
+  eta=1.00 s_mu= 8.00 horiz=False L=32: lambda_max =  10.1301 <= Gershgorin rows  13.5000 <= analytic  14.0000  ok
+  eta=1.00 s_mu= 8.00 horiz=True  L=32: lambda_max =  10.1301 <= Gershgorin rows  13.5000 <= analytic  14.0000  ok
+  eta=2.00 s_mu= 0.25 horiz=False L=32: lambda_max =  14.7046 <= Gershgorin rows  19.0000 <= analytic  20.0000  ok
+  eta=2.00 s_mu= 0.25 horiz=True  L=32: lambda_max =  40.1896 <= Gershgorin rows  48.0000 <= analytic  48.0000  ok
+  eta=2.00 s_mu= 1.00 horiz=False L=32: lambda_max =  12.9167 <= Gershgorin rows  19.0000 <= analytic  20.0000  ok
+  eta=2.00 s_mu= 1.00 horiz=True  L=32: lambda_max =  13.0556 <= Gershgorin rows  19.0000 <= analytic  20.0000  ok
+  eta=2.00 s_mu= 8.00 horiz=False L=32: lambda_max =  12.7611 <= Gershgorin rows  19.0000 <= analytic  20.0000  ok
+  eta=2.00 s_mu= 8.00 horiz=True  L=32: lambda_max =  12.7612 <= Gershgorin rows  19.0000 <= analytic  20.0000  ok
+  144 configurations (eta, s_mu, eps, horizontal edges, L = 8/16/32): violations = 0
+
+=== (5) aggregation identity and the coarse operators of the ideal hierarchy ===
+  M=  4: P^T P = I (0.0e+00), max|P^T Delta_M P - Delta_(M/2)/2| = 0.00e+00
+  M=  6: P^T P = I (0.0e+00), max|P^T Delta_M P - Delta_(M/2)/2| = 0.00e+00
+  M=  8: P^T P = I (0.0e+00), max|P^T Delta_M P - Delta_(M/2)/2| = 0.00e+00
+  M= 16: P^T P = I (0.0e+00), max|P^T Delta_M P - Delta_(M/2)/2| = 0.00e+00
+  M= 32: P^T P = I (0.0e+00), max|P^T Delta_M P - Delta_(M/2)/2| = 0.00e+00
+  L=32, delta=0.01: max|spec(A_z) - spec(delta + 2^-z Delta/sqrt2 (x) I_2)|: z=1 (16x16): 6.9e-15; z=2 (8x8): 2.2e-15; z=3 (4x4): 5.6e-16; z=4 (2x2): 6.1e-16
+  L=64, delta=0.0001: max|spec(A_z) - spec(delta + 2^-z Delta/sqrt2 (x) I_2)|: z=1 (32x32): 1.9e-14; z=2 (16x16): 4.0e-15; z=3 (8x8): 1.0e-15; z=4 (4x4): 6.1e-16; z=5 (2x2): 4.7e-16
+
+=== (6) scaling family with site potential and chiral flux; pyramid-level consistency ===
+  family: {p_V: p_k + 2, p_beta: p_k - 2, p_chi: p_k + 1, p_eta: -p_k, p_m: p_k + 2, p_mu: p_k}
+  p_k = -2 (per-site normalisation, v1.1 matter sector): {'p_V': 0, 'p_beta': -4, 'p_chi': -1, 'p_eta': 2, 'p_m': 0, 'p_mu': -2}  (p_chi = -1: v1.1's kappa~/(2a) is in the family)
+  pyramid (D = 2, a_z = 2^z a_0, w(z) ~ 4^z, m(z) = 4^z tau0^2 e^(2 alpha z)): k a^2 / m ~ 4**z*exp(-2*alpha*z); z-independent iff alpha = [log(2)]
+  lambda_2 of the volume-matched pyramid at alpha_tau = ln 2 (eta = 0.5, w0 = tau0 = 1, free base):
+    L=   8: lambda_2 = 2.936062e-02, lambda_2 L^2 = 1.8791, Thm 8.16(ii) bounds [1.7578e-02, 3.1622e-02] ok; flat L x L lattice (same w0/tau0^2): 2(1-cos(pi/L)) L^2 = 9.7434
+    L=  16: lambda_2 = 7.217501e-03, lambda_2 L^2 = 1.8477, Thm 8.16(ii) bounds [4.3945e-03, 7.8355e-03] ok; flat L x L lattice (same w0/tau0^2): 2(1-cos(pi/L)) L^2 = 9.8379
+    L=  32: lambda_2 = 1.796519e-03, lambda_2 L^2 = 1.8396, Thm 8.16(ii) bounds [1.0986e-03, 1.9546e-03] ok; flat L x L lattice (same w0/tau0^2): 2(1-cos(pi/L)) L^2 = 9.8617
+    L=  64: lambda_2 = 4.486338e-04, lambda_2 L^2 = 1.8376, Thm 8.16(ii) bounds [2.7466e-04, 4.8837e-04] ok; flat L x L lattice (same w0/tau0^2): 2(1-cos(pi/L)) L^2 = 9.8676
+    L= 128: lambda_2 = 1.121273e-04, lambda_2 L^2 = 1.8371, Thm 8.16(ii) bounds [6.8665e-05, 1.2208e-04] ok; flat L x L lattice (same w0/tau0^2): 2(1-cos(pi/L)) L^2 = 9.8691
+
+(total 11.1s)

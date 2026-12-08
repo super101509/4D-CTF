@@ -1,0 +1,32 @@
+[A]/[B] junction family J(K): single-pass K_m-slot protocol vs bitset BFS
+  K= 3 (K_hom=3): SAT-instance  1:OVERFLOW 2:OVERFLOW 3:SAT 4:SAT
+           UNSAT-instance 1:OVERFLOW 2:OVERFLOW 3:UNSAT 4:UNSAT;  bitset BFS (120 bits/vertex): SAT
+  K= 5 (K_hom=5): SAT-instance  1:OVERFLOW 2:OVERFLOW 3:OVERFLOW 4:OVERFLOW 5:SAT 6:SAT
+           UNSAT-instance 1:OVERFLOW 2:OVERFLOW 3:OVERFLOW 4:OVERFLOW 5:UNSAT 6:UNSAT;  bitset BFS (120 bits/vertex): SAT
+  K= 8 (K_hom=8): SAT-instance  1:OVERFLOW 2:OVERFLOW 3:OVERFLOW 4:OVERFLOW 5:OVERFLOW 6:OVERFLOW 7:OVERFLOW 8:SAT 9:SAT
+           UNSAT-instance 1:OVERFLOW 2:OVERFLOW 3:OVERFLOW 4:OVERFLOW 5:OVERFLOW 6:OVERFLOW 7:OVERFLOW 8:UNSAT 9:UNSAT;  bitset BFS (120 bits/vertex): SAT
+  K=12 (K_hom=12): SAT-instance  1:OVERFLOW 2:OVERFLOW 3:OVERFLOW 4:OVERFLOW 5:OVERFLOW 6:OVERFLOW 7:OVERFLOW 8:OVERFLOW 9:OVERFLOW 10:OVERFLOW 11:OVERFLOW 12:SAT 13:SAT
+           UNSAT-instance 1:OVERFLOW 2:OVERFLOW 3:OVERFLOW 4:OVERFLOW 5:OVERFLOW 6:OVERFLOW 7:OVERFLOW 8:OVERFLOW 9:OVERFLOW 10:OVERFLOW 11:OVERFLOW 12:UNSAT 13:UNSAT;  bitset BFS (120 bits/vertex): SAT
+[A'] adversary over the downstream label c: for K_m < K the latched set at u misses some h_i,
+     and choosing c := g* h_i^{-1} makes a SAT instance that the pass cannot certify
+  K_m=2: |slots at u| = 2; outcomes over the K choices of c: ['SAT', 'SAT', 'OVERFLOW', 'OVERFLOW', 'OVERFLOW']
+  K_m=4: |slots at u| = 4; outcomes over the K choices of c: ['SAT', 'SAT', 'SAT', 'SAT', 'OVERFLOW']
+  K_m=5: |slots at u| = 5; outcomes over the K choices of c: ['SAT', 'SAT', 'SAT', 'SAT', 'SAT']
+[C] K_hom on random undirected S5-labelled 15x15 mazes (s, t = opposite corners, no horizon)
+  extra loops=  0, gated-edge fraction q=0.05: K_hom over 6 mazes = [1, 1, 1, 1, 1, 1]
+  extra loops=  0, gated-edge fraction q=0.30: K_hom over 6 mazes = [1, 1, 1, 1, 1, 1]
+  extra loops=  0, gated-edge fraction q=1.00: K_hom over 6 mazes = [1, 1, 1, 1, 1, 1]
+  extra loops=  3, gated-edge fraction q=0.05: K_hom over 6 mazes = [120, 12, 1, 1, 2, 120]
+  extra loops=  3, gated-edge fraction q=0.30: K_hom over 6 mazes = [120, 120, 4, 60, 24, 120]
+  extra loops=  3, gated-edge fraction q=1.00: K_hom over 6 mazes = [6, 120, 120, 120, 120, 120]
+  extra loops= 20, gated-edge fraction q=0.05: K_hom over 6 mazes = [120, 120, 120, 120, 120, 120]
+  extra loops= 20, gated-edge fraction q=0.30: K_hom over 6 mazes = [120, 120, 120, 120, 120, 120]
+  extra loops= 20, gated-edge fraction q=1.00: K_hom over 6 mazes = [120, 120, 120, 120, 120, 120]
+  extra loops=100, gated-edge fraction q=0.05: K_hom over 6 mazes = [120, 120, 120, 120, 120, 120]
+  extra loops=100, gated-edge fraction q=0.30: K_hom over 6 mazes = [120, 120, 120, 120, 120, 120]
+  extra loops=100, gated-edge fraction q=1.00: K_hom over 6 mazes = [120, 120, 120, 120, 120, 120]
+[D] K_hom with a hop horizon H (t-avoiding, s-avoiding walks of length <= H), 15x15 mazes, 20 extra loops, q=0.3
+  maze 0: d(s,t)=42; (H, K_hom(H)) = [(42, 44), (52, 117), (82, 120), (168, 120)]
+  maze 1: d(s,t)=42; (H, K_hom(H)) = [(42, 107), (52, 120), (82, 120), (168, 120)]
+  maze 2: d(s,t)=40; (H, K_hom(H)) = [(40, 105), (50, 120), (80, 120), (160, 120)]
+  maze 3: d(s,t)=42; (H, K_hom(H)) = [(42, 113), (52, 120), (82, 120), (168, 120)]

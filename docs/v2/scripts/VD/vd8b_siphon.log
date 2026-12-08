@@ -1,0 +1,8 @@
+(1) Langer unstable rate, 20000 random (n=2..5, M>0, heterogeneous Gamma, index-1 H_s, skew G): max lambda_+(G)/lambda_+(0) = 0.999999999
+(2) Langevin MFPT, E = (x^2-1)^2 + y^2, T = 0.25 (barrier/T = 4), M = I
+   gamma_x= 0.02 gamma_y= 2.0 b=0.0: MFPT =   1029.9 (escaped fraction 0.997)
+   gamma_x= 0.02 gamma_y= 2.0 b=0.5: MFPT =    320.0 (escaped fraction 1.000)
+   gamma_x= 0.02 gamma_y= 2.0 b=1.5: MFPT =    159.1 (escaped fraction 1.000)
+   gamma_x= 1.00 gamma_y= 1.0 b=0.0: MFPT =    170.6 (escaped fraction 1.000)
+   gamma_x= 1.00 gamma_y= 1.0 b=0.5: MFPT =    171.7 (escaped fraction 1.000)
+   gamma_x= 1.00 gamma_y= 1.0 b=1.5: MFPT =    195.0 (escaped fraction 1.000)

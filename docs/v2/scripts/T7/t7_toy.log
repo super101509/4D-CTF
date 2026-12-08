@@ -1,0 +1,2 @@
+toy self-test: directional derivative analytic 8.2708650448 vs FD 8.2708650474 (rel 3.18e-10); ||G+G^T||_max = 0.0e+00
+toy self-test: explicit edge-split gyro rotation |dK|/K = 1.1e-16

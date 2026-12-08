@@ -1,0 +1,16 @@
+bistable roots: s_- = -0.7042, s_0 = -0.4404, s_+ = 1.1446; c2 = 1.0, gamma = 1.5, m = 1.0
+  graph  0: |undirected comp| = 36, |directed reach| =  6, |excited| for kappa 0/2/10 = 36/36/36, max |s_end(kappa) - s_end(0)| = 3.32e-06
+  graph  1: |undirected comp| = 36, |directed reach| = 11, |excited| for kappa 0/2/10 = 36/36/36, max |s_end(kappa) - s_end(0)| = 9.80e-08
+  graph  2: |undirected comp| = 34, |directed reach| =  4, |excited| for kappa 0/2/10 = 34/34/34, max |s_end(kappa) - s_end(0)| = 4.04e-08
+  graph  3: |undirected comp| = 33, |directed reach| = 19, |excited| for kappa 0/2/10 = 33/33/33, max |s_end(kappa) - s_end(0)| = 1.12e-07
+  graph  4: |undirected comp| = 32, |directed reach| = 17, |excited| for kappa 0/2/10 = 32/32/32, max |s_end(kappa) - s_end(0)| = 1.22e-09
+  graph  5: |undirected comp| = 32, |directed reach| =  8, |excited| for kappa 0/2/10 = 32/32/32, max |s_end(kappa) - s_end(0)| = 2.21e-08
+  graph  6: |undirected comp| = 36, |directed reach| =  3, |excited| for kappa 0/2/10 = 36/36/36, max |s_end(kappa) - s_end(0)| = 5.15e-07
+  graph  7: |undirected comp| = 34, |directed reach| = 19, |excited| for kappa 0/2/10 = 34/34/34, max |s_end(kappa) - s_end(0)| = 2.23e-07
+  graph  8: |undirected comp| = 36, |directed reach| =  7, |excited| for kappa 0/2/10 = 36/36/36, max |s_end(kappa) - s_end(0)| = 4.52e-07
+  graph  9: |undirected comp| = 30, |directed reach| = 10, |excited| for kappa 0/2/10 = 30/30/30, max |s_end(kappa) - s_end(0)| = 1.16e-08
+  graph 10: |undirected comp| = 28, |directed reach| =  2, |excited| for kappa 0/2/10 = 28/28/28, max |s_end(kappa) - s_end(0)| = 8.82e-07
+  graph 11: |undirected comp| = 27, |directed reach| =  2, |excited| for kappa 0/2/10 = 27/27/27, max |s_end(kappa) - s_end(0)| = 7.96e-08
+excited set == undirected component: 36/36 runs; == directed-reachable set: 0/36
+graphs where directed reach is a proper subset of the undirected component: 12/12
+max final speed 5.10e-07; max end-state difference across kappa 3.32e-06; max energy increase between samples 7.11e-15 (dissipative: should be <= ~0)

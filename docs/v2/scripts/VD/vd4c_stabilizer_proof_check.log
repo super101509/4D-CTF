@@ -1,0 +1,18 @@
+=== (i) quartic Taylor coefficient of f(exp(tY)) ===
+ d=3: (f - quartic model)/t^6 at t=0.2,0.1,0.05 = [-1.982  -1.9984 -2.0025]  (bounded -> remainder is O(t^6))
+ d=4: (f - quartic model)/t^6 at t=0.2,0.1,0.05 = [-1.1746 -1.1834 -1.1857]  (bounded -> remainder is O(t^6))
+ d=6: (f - quartic model)/t^6 at t=0.2,0.1,0.05 = [-0.3021 -0.3033 -0.3036]  (bounded -> remainder is O(t^6))
+ d=8: (f - quartic model)/t^6 at t=0.2,0.1,0.05 = [-0.1721 -0.1726 -0.1727]  (bounded -> remainder is O(t^6))
+
+=== (ii) max of Q on ||Y||_F^2 = 2 (projected gradient ascent from random starts) ===
+ d= 3: max Q over 200 ascents = 5.0000000000 (target 5); maximiser has 2 nonzero entries (E_ab has 2), max |Y_ab| = 1.00000000; all ascent end-values >= 5-1e-9: 1.00 fraction; max over 20000 random Y = 5.0000
+ d= 4: max Q over 200 ascents = 5.0000000000 (target 5); maximiser has 2 nonzero entries (E_ab has 2), max |Y_ab| = 1.00000000; all ascent end-values >= 5-1e-9: 1.00 fraction; max over 20000 random Y = 4.9379
+ d= 5: max Q over 200 ascents = 5.0000000000 (target 5); maximiser has 2 nonzero entries (E_ab has 2), max |Y_ab| = 1.00000000; all ascent end-values >= 5-1e-9: 1.00 fraction; max over 20000 random Y = 4.3884
+ d= 6: max Q over 200 ascents = 5.0000000000 (target 5); maximiser has 2 nonzero entries (E_ab has 2), max |Y_ab| = 1.00000000; all ascent end-values >= 5-1e-9: 1.00 fraction; max over 20000 random Y = 4.0364
+ d= 8: max Q over 200 ascents = 5.0000000000 (target 5); maximiser has 2 nonzero entries (E_ab has 2), max |Y_ab| = 1.00000000; all ascent end-values >= 5-1e-9: 1.00 fraction; max over 20000 random Y = 2.1242
+ d=16: max Q over 200 ascents = 5.0000000000 (target 5); maximiser has 2 nonzero entries (E_ab has 2), max |Y_ab| = 1.00000000; all ascent end-values >= 5-1e-9: 1.00 fraction; max over 20000 random Y = 0.6550
+
+=== (iii) explicit gauge breaking by comp anchor and cell terms ===
+ d=3: anchor E(U;Ub) = 0.961024; after local gauge with Ub fixed = 1.879815; with Ub covariant = 0.961024; global diagonal g with Ub = I: 0.115243 vs 0.115243; cell factor <phi,e> = -2.1646 -> <g phi,e> = -2.0076
+ d=4: anchor E(U;Ub) = -0.051217; after local gauge with Ub fixed = 1.582581; with Ub covariant = -0.051217; global diagonal g with Ub = I: 1.506742 vs 1.506742; cell factor <phi,e> = -0.5563 -> <g phi,e> = -0.7098
+ d=6: anchor E(U;Ub) = 1.722452; after local gauge with Ub fixed = 2.222944; with Ub covariant = 1.722452; global diagonal g with Ub = I: -1.101985 vs -1.101985; cell factor <phi,e> = -0.9624 -> <g phi,e> = 0.3390

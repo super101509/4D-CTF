@@ -1,0 +1,51 @@
+=== structured initial states (FP64) ===
+--- d = 6
+1-plane coord        outline : Delta4(X0) = 0.959920, s0 = 0.968269, exit step 89, max_k [s_k - S_k] = -7.008e-05
+1-plane coord        3-shell : Delta4(X0) = 0.959920, s0 = 0.968269, exit step 21, max_k [s_k - S_k] = -7.008e-05
+3-plane equiangular  outline : Delta4(X0) = 0.959920, s0 = 0.736378, exit step 27, max_k [s_k - S_k] = -2.320e-01
+3-plane equiangular  3-shell : Delta4(X0) = 0.959920, s0 = 0.736378, exit step 10, max_k [s_k - S_k] = -2.320e-01
+1-plane oblique      outline : Delta4(X0) = 0.959920, s0 = 0.797984, exit step 38, max_k [s_k - S_k] = -1.704e-01
+1-plane oblique      3-shell : Delta4(X0) = 0.959920, s0 = 0.797984, exit step 12, max_k [s_k - S_k] = -1.704e-01
+1-plane 39.15 deg    outline : Delta4(X0) = 0.958877, exit step 88
+1-plane 39.15 deg    3-shell : Delta4(X0) = 0.958877, exit step 21
+--- d = 8
+1-plane coord        outline : Delta4(X0) = 0.959920, s0 = 0.968285, exit step 89, max_k [s_k - S_k] = -5.451e-05
+1-plane coord        3-shell : Delta4(X0) = 0.959920, s0 = 0.968285, exit step 21, max_k [s_k - S_k] = -5.451e-05
+3-plane equiangular  outline : Delta4(X0) = 0.959920, s0 = 0.736382, exit step 27, max_k [s_k - S_k] = -2.320e-01
+3-plane equiangular  3-shell : Delta4(X0) = 0.959920, s0 = 0.736382, exit step 10, max_k [s_k - S_k] = -2.320e-01
+1-plane oblique      outline : Delta4(X0) = 0.959920, s0 = 0.797989, exit step 38, max_k [s_k - S_k] = -1.704e-01
+1-plane oblique      3-shell : Delta4(X0) = 0.959920, s0 = 0.797989, exit step 12, max_k [s_k - S_k] = -1.704e-01
+1-plane 39.15 deg    outline : Delta4(X0) = 0.958877, exit step 88
+1-plane 39.15 deg    3-shell : Delta4(X0) = 0.958877, exit step 21
+--- d = 16
+1-plane coord        outline : Delta4(X0) = 0.959920, s0 = 0.968331, exit step 89, max_k [s_k - S_k] = -8.661e-06
+1-plane coord        3-shell : Delta4(X0) = 0.959920, s0 = 0.968331, exit step 21, max_k [s_k - S_k] = -8.661e-06
+3-plane equiangular  outline : Delta4(X0) = 0.959920, s0 = 0.736393, exit step 27, max_k [s_k - S_k] = -2.319e-01
+3-plane equiangular  3-shell : Delta4(X0) = 0.959920, s0 = 0.736393, exit step 10, max_k [s_k - S_k] = -2.319e-01
+1-plane oblique      outline : Delta4(X0) = 0.959920, s0 = 0.798003, exit step 38, max_k [s_k - S_k] = -1.703e-01
+1-plane oblique      3-shell : Delta4(X0) = 0.959920, s0 = 0.798003, exit step 12, max_k [s_k - S_k] = -1.703e-01
+1-plane 39.15 deg    outline : Delta4(X0) = 0.958877, exit step 88
+1-plane 39.15 deg    3-shell : Delta4(X0) = 0.958877, exit step 21
+
+=== random and adversarial directions on the gate boundary (FP64) ===
+d= 6 outline : worst exit step 89 (continuous surrogate 88.675); max over runs of [s_k - S_k] = -7.008e-05
+d= 6 3-shell : worst exit step 21 (continuous surrogate 20.363); max over runs of [s_k - S_k] = -7.008e-05
+d= 8 outline : worst exit step 89 (continuous surrogate 88.680); max over runs of [s_k - S_k] = -5.451e-05
+d= 8 3-shell : worst exit step 21 (continuous surrogate 20.364); max over runs of [s_k - S_k] = -5.451e-05
+d=16 outline : worst exit step 89 (continuous surrogate 88.697); max over runs of [s_k - S_k] = -8.661e-06
+d=16 3-shell : worst exit step 21 (continuous surrogate 20.367); max over runs of [s_k - S_k] = -8.661e-06
+
+=== FP32 replay (d = 8), worst 1-plane boundary state ===
+1-plane boundary           outline : FP64 exit 89 (final ||X^T X - I||_F = 2.69e-17); FP32 exit 89, final ||X^T X - I||_F = 8.90e-08, op = 7.97e-08, max|.| = 7.62e-08, decoded = I: True
+1-plane boundary           3-shell : FP64 exit 21 (final ||X^T X - I||_F = 4.07e-14); FP32 exit 21, final ||X^T X - I||_F = 4.40e-08, op = 3.88e-08, max|.| = 2.82e-08, decoded = I: True
+1-plane 39.15 deg          outline : FP64 exit 88 (final ||X^T X - I||_F = 3.41e-16); FP32 exit 88, final ||X^T X - I||_F = 1.19e-07, op = 1.19e-07, max|.| = 1.19e-07, decoded = I: True
+1-plane 39.15 deg          3-shell : FP64 exit 21 (final ||X^T X - I||_F = 3.98e-14); FP32 exit 21, final ||X^T X - I||_F = 1.50e-07, op = 1.19e-07, max|.| = 1.19e-07, decoded = I: True
+adversarial (FP64 worst)   outline : FP64 exit 89 (final ||X^T X - I||_F = 2.24e-16); FP32 exit 89, final ||X^T X - I||_F = 1.12e-07, op = 1.12e-07, max|.| = 1.08e-07, decoded = I: True
+adversarial (FP64 worst)   3-shell : FP64 exit 21 (final ||X^T X - I||_F = 4.05e-14); FP32 exit 21, final ||X^T X - I||_F = 2.83e-08, op = 2.00e-08, max|.| = 2.00e-08, decoded = I: True
+
+=== empirical worst exit step for constant h (d = 8; 1-plane boundary + 200 random boundary directions) ===
+h = 0.0025: worst exit step 89 (1-plane boundary: 89)
+h = 0.0070: worst exit step 32 (1-plane boundary: 32)
+h = 0.0113: worst exit step 20 (1-plane boundary: 20)
+h = 0.0450: worst exit step 6 (1-plane boundary: 6)
+h = 0.0624: worst exit step 5 (1-plane boundary: 5)

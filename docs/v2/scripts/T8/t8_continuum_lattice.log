@@ -1,0 +1,23 @@
+
+===== D = 2 (SO(3) colour, g = 1.3, c^2 w0 = 0.9, m_U = 0.7, c_U = 1.5, eta_A = 1.0) =====
+--- scaling 'corrected': finite-difference check of analytic link gradients (N = 6): max rel. dev 1.34e-08
+  N=  16 a=0.39270 | rel.err(lattice dA/dt vs corrected (3.22')) = 1.126e-01 | cos(lattice dA/dt, printed (3.22)) = -0.94081 | rms YM part 8.8158e-01, rms current part 2.3898e+00, ratio YM/current 3.6889e-01
+  N=  32 a=0.19635 | rel.err(lattice dA/dt vs corrected (3.22')) = 5.215e-02 | cos(lattice dA/dt, printed (3.22)) = -0.94595 | rms YM part 9.2998e-01, rms current part 2.4784e+00, ratio YM/current 3.7523e-01
+  N=  64 a=0.09817 | rel.err(lattice dA/dt vs corrected (3.22')) = 2.549e-02 | cos(lattice dA/dt, printed (3.22)) = -0.94743 | rms YM part 9.4226e-01, rms current part 2.5013e+00, ratio YM/current 3.7671e-01
+  N= 128 a=0.04909 | rel.err(lattice dA/dt vs corrected (3.22')) = 1.267e-02 | cos(lattice dA/dt, printed (3.22)) = -0.94792 | rms YM part 9.4534e-01, rms current part 2.5070e+00, ratio YM/current 3.7707e-01
+  N= 256 a=0.02454 | rel.err(lattice dA/dt vs corrected (3.22')) = 6.327e-03 | cos(lattice dA/dt, printed (3.22)) = -0.94811 | rms YM part 9.4611e-01, rms current part 2.5085e+00, ratio YM/current 3.7716e-01
+  local exponents (last two N): YM part ~ a^-0.001, current part ~ a^-0.001, ratio ~ a^-0.000, rel.err ~ a^1.002
+
+===== D = 3 (SO(3) colour, g = 1.3, c^2 w0 = 0.9, m_U = 0.7, c_U = 1.5, eta_A = 1.0) =====
+--- scaling 'corrected': finite-difference check of analytic link gradients (N = 6): max rel. dev 8.20e-08
+  N=   8 a=0.78540 | rel.err(lattice dA/dt vs corrected (3.22')) = 3.684e-01 | cos(lattice dA/dt, printed (3.22)) = -0.94832 | rms YM part 1.9983e+00, rms current part 2.0520e+00, ratio YM/current 9.7386e-01
+  N=  16 a=0.39270 | rel.err(lattice dA/dt vs corrected (3.22')) = 1.245e-01 | cos(lattice dA/dt, printed (3.22)) = -0.96298 | rms YM part 3.0698e+00, rms current part 2.4355e+00, ratio YM/current 1.2605e+00
+  N=  32 a=0.19635 | rel.err(lattice dA/dt vs corrected (3.22')) = 4.929e-02 | cos(lattice dA/dt, printed (3.22)) = -0.96468 | rms YM part 3.3638e+00, rms current part 2.5485e+00, ratio YM/current 1.3199e+00
+  N=  48 a=0.13090 | rel.err(lattice dA/dt vs corrected (3.22')) = 3.100e-02 | cos(lattice dA/dt, printed (3.22)) = -0.96498 | rms YM part 3.4176e+00, rms current part 2.5702e+00, ratio YM/current 1.3297e+00
+  local exponents (last two N): YM part ~ a^-0.039, current part ~ a^-0.021, ratio ~ a^-0.018, rel.err ~ a^1.144
+--- scaling 'v1.1': finite-difference check of analytic link gradients (N = 6): max rel. dev 1.67e-07
+  N=   8 a=0.78540 | rel.err(lattice dA/dt vs corrected (3.22')) = 4.119e-01 | cos(lattice dA/dt, printed (3.22)) = -0.95960 | rms YM part 1.5695e+00, rms current part 3.3265e+00, ratio YM/current 4.7181e-01
+  N=  16 a=0.39270 | rel.err(lattice dA/dt vs corrected (3.22')) = 2.382e+00 | cos(lattice dA/dt, printed (3.22)) = -0.92896 | rms YM part 1.2055e+00, rms current part 1.5793e+01, ratio YM/current 7.6332e-02
+  N=  32 a=0.19635 | rel.err(lattice dA/dt vs corrected (3.22')) = 1.200e+01 | cos(lattice dA/dt, printed (3.22)) = -0.91324 | rms YM part 6.6048e-01, rms current part 6.6103e+01, ratio YM/current 9.9916e-03
+  N=  48 a=0.13090 | rel.err(lattice dA/dt vs corrected (3.22')) = 2.813e+01 | cos(lattice dA/dt, printed (3.22)) = -0.91160 | rms YM part 4.4736e-01, rms current part 1.5000e+02, ratio YM/current 2.9824e-03
+  local exponents (last two N): YM part ~ a^0.961, current part ~ a^-2.021, ratio ~ a^2.982, rel.err ~ a^-2.102

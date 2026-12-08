@@ -1,0 +1,49 @@
+(1)-(3) bottleneck family B_K, H = 6
+  K= 3: K_hom(D)=3 (u:3, x_1:3, t:3); forward slots identical over all 3 targets: True
+      K_m= 1: SAT  1/3, OVERFLOW_INCOMPLETE  2, UNSAT_IN_DOMAIN 0  (pigeonhole predicts >= 2 non-SAT)
+      K_m= 2: SAT  2/3, OVERFLOW_INCOMPLETE  1, UNSAT_IN_DOMAIN 0  (pigeonhole predicts >= 1 non-SAT)
+      K_m= 3: SAT  3/3, OVERFLOW_INCOMPLETE  0, UNSAT_IN_DOMAIN 0  (pigeonhole predicts >= 0 non-SAT)
+  K= 5: K_hom(D)=5 (u:5, x_1:5, t:5); forward slots identical over all 5 targets: True
+      K_m= 1: SAT  1/5, OVERFLOW_INCOMPLETE  4, UNSAT_IN_DOMAIN 0  (pigeonhole predicts >= 4 non-SAT)
+      K_m= 2: SAT  2/5, OVERFLOW_INCOMPLETE  3, UNSAT_IN_DOMAIN 0  (pigeonhole predicts >= 3 non-SAT)
+      K_m= 4: SAT  4/5, OVERFLOW_INCOMPLETE  1, UNSAT_IN_DOMAIN 0  (pigeonhole predicts >= 1 non-SAT)
+      K_m= 5: SAT  5/5, OVERFLOW_INCOMPLETE  0, UNSAT_IN_DOMAIN 0  (pigeonhole predicts >= 0 non-SAT)
+  K= 8: K_hom(D)=8 (u:8, x_1:8, t:8); forward slots identical over all 8 targets: True
+      K_m= 1: SAT  1/8, OVERFLOW_INCOMPLETE  7, UNSAT_IN_DOMAIN 0  (pigeonhole predicts >= 7 non-SAT)
+      K_m= 4: SAT  4/8, OVERFLOW_INCOMPLETE  4, UNSAT_IN_DOMAIN 0  (pigeonhole predicts >= 4 non-SAT)
+      K_m= 7: SAT  7/8, OVERFLOW_INCOMPLETE  1, UNSAT_IN_DOMAIN 0  (pigeonhole predicts >= 1 non-SAT)
+      K_m= 8: SAT  8/8, OVERFLOW_INCOMPLETE  0, UNSAT_IN_DOMAIN 0  (pigeonhole predicts >= 0 non-SAT)
+  K=12: K_hom(D)=12 (u:12, x_1:12, t:12); forward slots identical over all 12 targets: True
+      K_m= 1: SAT  1/12, OVERFLOW_INCOMPLETE 11, UNSAT_IN_DOMAIN 0  (pigeonhole predicts >= 11 non-SAT)
+      K_m= 6: SAT  6/12, OVERFLOW_INCOMPLETE  6, UNSAT_IN_DOMAIN 0  (pigeonhole predicts >= 6 non-SAT)
+      K_m=11: SAT 11/12, OVERFLOW_INCOMPLETE  1, UNSAT_IN_DOMAIN 0  (pigeonhole predicts >= 1 non-SAT)
+      K_m=12: SAT 12/12, OVERFLOW_INCOMPLETE  0, UNSAT_IN_DOMAIN 0  (pigeonhole predicts >= 0 non-SAT)
+  K=24: K_hom(D)=24 (u:24, x_1:24, t:24); forward slots identical over all 24 targets: True
+      K_m= 1: SAT  1/24, OVERFLOW_INCOMPLETE 23, UNSAT_IN_DOMAIN 0  (pigeonhole predicts >= 23 non-SAT)
+      K_m=12: SAT 12/24, OVERFLOW_INCOMPLETE 12, UNSAT_IN_DOMAIN 0  (pigeonhole predicts >= 12 non-SAT)
+      K_m=23: SAT 23/24, OVERFLOW_INCOMPLETE  1, UNSAT_IN_DOMAIN 0  (pigeonhole predicts >= 1 non-SAT)
+      K_m=24: SAT 24/24, OVERFLOW_INCOMPLETE  0, UNSAT_IN_DOMAIN 0  (pigeonhole predicts >= 0 non-SAT)
+
+(4) T-pass schedule on B_K (pass p explores first hops x_j, j in block p of size K_m)
+  K= 5, K_m=2: T=3 passes (K_m*T=6 >= K): all 5 targets SAT & sound: True; overflow in any pass: False; absent target certified UNSAT_IN_DOMAIN: True
+  K= 8, K_m=3: T=3 passes (K_m*T=9 >= K): all 8 targets SAT & sound: True; overflow in any pass: False; absent target certified UNSAT_IN_DOMAIN: True
+  K=12, K_m=4: T=3 passes (K_m*T=12 >= K): all 12 targets SAT & sound: True; overflow in any pass: False; absent target certified UNSAT_IN_DOMAIN: True
+  K=24, K_m=5: T=5 passes (K_m*T=25 >= K): all 24 targets SAT & sound: True; overflow in any pass: False; absent target certified UNSAT_IN_DOMAIN: True
+
+(5) target-aware algorithm (outside the model): backward pass from (t, g_target), then a forward
+    pass that stores at v only elements from which (t, g_target) is reachable in the remaining hops
+  K= 5: targets solved 5/5; max registers needed per vertex = 1 (model bound for target-oblivious algorithms: K_m >= 5)
+  K=12: targets solved 12/12; max registers needed per vertex = 1 (model bound for target-oblivious algorithms: K_m >= 12)
+  K=24: targets solved 24/24; max registers needed per vertex = 1 (model bound for target-oblivious algorithms: K_m >= 24)
+
+(6a) overflow can make the SAT witness non-shortest (refined t-rule)
+  K_m=2: SAT, overflow=True, witness [0, 5, 6, 7, 1] (length 4); shortest in-domain witness length = 3; sound=True
+  K_m=3: SAT, overflow=False, witness [0, 5, 2, 1] (length 3); shortest in-domain witness length = 3; sound=True
+
+(6b) target-slot overflow under the v1.1 t-rule (K parallel 2-paths s-y_j-t, witness of length 3)
+  t-rule=v11      K_m=1: OVERFLOW_INCOMPLETE  overflow=True  (K_hom(D)=5, K_hom excluding t=1)
+  t-rule=v11      K_m=4: OVERFLOW_INCOMPLETE  overflow=True  (K_hom(D)=5, K_hom excluding t=1)
+  t-rule=v11      K_m=5: SAT                  overflow=False  (K_hom(D)=5, K_hom excluding t=1)
+  t-rule=refined  K_m=1: SAT                  overflow=False  (K_hom(D)=5, K_hom excluding t=1)
+  t-rule=refined  K_m=4: SAT                  overflow=False  (K_hom(D)=5, K_hom excluding t=1)
+  t-rule=refined  K_m=5: SAT                  overflow=False  (K_hom(D)=5, K_hom excluding t=1)

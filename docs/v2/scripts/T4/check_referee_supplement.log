@@ -1,0 +1,23 @@
+========================================================================================
+(A) single-loop lollipop: direct harmonic solve vs the random-walk closed form (Theorem 4.16)
+========================================================================================
+lollipops with pointer-group labels (300 in rho(S5)<B6+, 100 in rho(S7)<B8+), loop holonomy != I: 400 (m = n = 1, i.e. alpha_o = 0: 20)
+  X = n U_ta^T F U_as^T symmetric: max |X - X^T| = 1.1e-16; positive definite in 400/400
+  spectrum of X vs closed form alpha_s/(alpha_s+alpha_t+(1-cos theta)/(2 ell)): max error 1.1e-15
+  polar factor == shortcut product: 400/400; == g_target: 0/400
+  singular values not all equal: 400/400 (min sigma_max/sigma_min = 1.2500)
+  control h = -I (generic SO(6) labels, not a pointer group): equal singular values 40/40; polar factor == shortcut 40/40
+
+========================================================================================
+(B) IF4: SAT_LIVE_REVERIFIED does not preserve shortestness (Definition 4.18)
+========================================================================================
+explicit example: snapshot chain [0, 1, 2, 3] (length 3, shortest); live: gauge k = (01) at vertex 1 (edges {0,1}, {1,2} relabelled) and new edge {0,3} with U_30 = g_target
+  rule verdict SAT_LIVE_REVERIFIED; live product of the chain == g_target: True; live shortest length 1 < 3
+random census (G(10,15), rho(S5), H = 8; shortest snapshot witness; gauge at an interior chain vertex plus 1-2 added edges): runs 288, chain product preserved 288, verdict SAT_LIVE_REVERIFIED 288, of which no longer shortest 28
+
+========================================================================================
+(C) slot allocation restricted to the arriving head (head-diagonal mem coupling)
+========================================================================================
+diamond s-{a,b}-c-t, U_bs = (01), H = 3, K_hom(D) = 2, K_m = 2, g_target = (0, 1, 2, 3, 4): any-free-slot SAT (overflow False); same-head SAT (overflow True, max occupancy 1)
+diamond s-{a,b}-c-t, U_bs = (01), H = 3, K_hom(D) = 2, K_m = 2, g_target = (1, 0, 2, 3, 4): any-free-slot SAT (overflow False); same-head OVERFLOW_INCOMPLETE (overflow True, max occupancy 1)
+random G(10,14), rho(S5), H = 7, K_m = K_hom(D): runs 200; overflow with any-free-slot allocation 0; with same-head allocation 197 (instances with K_hom(D) >= 2: 197); same-head run identical to the K_m = 1 run in 200/200

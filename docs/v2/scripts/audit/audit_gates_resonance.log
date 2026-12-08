@@ -1,0 +1,23 @@
+Delta4<=0.960 -> phi<=39.231520 deg, d_F<=sqrt2*phi=0.968339
+Delta4<=0.413 -> phi<=19.994883 deg, d_F<=sqrt2*phi=0.493527
+s_exit,conv with eps4=0: sqrt(0.413/2)=0.454423 ; eps4 implied by 0.454379: 7.945e-05
+  equal 1-plane admitted max angle = 39.232 deg, s = 0.9683
+  equal 2-plane admitted max angle = 21.927 deg, s = 0.7654
+  equal 3-plane admitted max angle = 17.225 deg, s = 0.7364
+  equal 4-plane admitted max angle = 14.667 deg, s = 0.7240
+adversarial min Delta4 - sin^2(2phi) (phi<=pi/4, d=3..8): +1.110e-16
+adversarial max Delta4/(2 d_F^2): 0.999406 (must be <=1)
+single coordinate plane at exactly 45 deg: Delta4 = 1.000000000000
+rho(S5)<B6+ : max off-identity M = 0.5  values [np.float64(-0.166667), np.float64(0.0), np.float64(0.166667), np.float64(0.333333), np.float64(0.5)]
+rho(S5)<rho(S7)<B8+ : max off-identity M = 0.625  values [np.float64(0.125), np.float64(0.25), np.float64(0.375), np.float64(0.5), np.float64(0.625)]
+rho(S7)<B8+ : max off-identity M = 0.625  values [np.float64(-0.125), np.float64(0.0), np.float64(0.125), np.float64(0.25), np.float64(0.375), np.float64(0.5), np.float64(0.625)]
+rho(S15)<B16+ (3-cycle/transposition values) : 3-cycle M = 0.8125, transposition M = 0.7500
+3*1+ + 1- + 4+ (d=8): max off-identity M = 0.625
+note: 6/8=0.75 occurs e.g. for a transposition in S7 acting on 8 coords WITHOUT parity slot (det=-1, not in SO(8))
+Psi'(r) = R**3/(R**2 + r**2)**(3/2)  ; |Psi|<R: R
+k_rad - claim = 0 ; k_ang - claim = 0
+eps_max(z) = c^2 w(z) R_z^2/mu -> z-dependence: R**2*w0
+  Z=5 levels: R0 needed for r/R_Z<=1 at top: 32 ; eps_max scales as R0^2 -> factor 1024 over R0=1
+  Z=8 levels: R0 needed for r/R_Z<=1 at top: 256 ; eps_max scales as R0^2 -> factor 65536 over R0=1
+  Z=10 levels: R0 needed for r/R_Z<=1 at top: 1024 ; eps_max scales as R0^2 -> factor 1048576 over R0=1
+Delta E_blur (a<lam) = (a - lambda)**2/(4*lambda)  ; equals lam/4 only if a=0

@@ -1,0 +1,12 @@
+   uniform, all 120                   max|F3| on 4- = 4.51e-17 ; 4+: max F3 = 0.1875, worst angle of global maximisers to nearest simplex vertex = 0.00 deg
+   Zipf(1.2), random order #0         max|F3| on 4- = 3.74e-01 ; 4+: max F3 = 0.5437, worst angle of global maximisers to nearest simplex vertex = 0.10 deg
+   Zipf(1.2), random order #1         max|F3| on 4- = 2.97e-01 ; 4+: max F3 = 0.3895, worst angle of global maximisers to nearest simplex vertex = 0.60 deg
+   Zipf(1.2), random order #2         max|F3| on 4- = 2.72e-01 ; 4+: max F3 = 0.2755, worst angle of global maximisers to nearest simplex vertex = 52.06 deg
+   uniform on 10 random elements #0   max|F3| on 4- = 2.87e-01 ; 4+: max F3 = 0.4927, worst angle of global maximisers to nearest simplex vertex = 1.28 deg
+   uniform on 10 random elements #1   max|F3| on 4- = 3.34e-01 ; 4+: max F3 = 0.3910, worst angle of global maximisers to nearest simplex vertex = 0.98 deg
+   uniform on 20 random elements #0   max|F3| on 4- = 1.19e-01 ; 4+: max F3 = 0.2383, worst angle of global maximisers to nearest simplex vertex = 0.43 deg
+   uniform on 20 random elements #1   max|F3| on 4- = 1.91e-01 ; 4+: max F3 = 0.2896, worst angle of global maximisers to nearest simplex vertex = 1.27 deg
+   uniform on 40 random elements #0   max|F3| on 4- = 1.67e-01 ; 4+: max F3 = 0.2384, worst angle of global maximisers to nearest simplex vertex = 0.47 deg
+   uniform on 40 random elements #1   max|F3| on 4- = 1.47e-01 ; 4+: max F3 = 0.2385, worst angle of global maximisers to nearest simplex vertex = 0.79 deg
+   uniform on 80 random elements #0   max|F3| on 4- = 6.35e-02 ; 4+: max F3 = 0.2129, worst angle of global maximisers to nearest simplex vertex = 0.27 deg
+   uniform on 80 random elements #1   max|F3| on 4- = 6.48e-02 ; 4+: max F3 = 0.2002, worst angle of global maximisers to nearest simplex vertex = 0.25 deg

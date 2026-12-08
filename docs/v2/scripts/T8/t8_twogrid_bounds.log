@@ -1,0 +1,63 @@
+=== (0) exact symbolic block-symbol identities (sympy) ===
+  T^2 - s^2 I = Matrix([[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]])
+  C^T C - I = Matrix([[0, 0], [0, 0]])
+  C^T T C - s^2/(2 sqrt2) I = Matrix([[0, 0], [0, 0]])
+  => C^T Pi_lo C = (1+t)/2 I, coarse symbol = delta + 2sqrt2 (1 - t^2) = delta + (4 - 2cos theta_x - 2cos theta_y)/(2 sqrt2)
+
+=== (1) closed form R(t) vs dense block-symbol two-grid norm ===
+  6000 samples (delta in [1e-10, 1], omega*lam_max in [0.02, 1], nu in 1..3): max rel |exact - R(t)| = 9.68e-08; min eigenvalue of the Euclidean image = -8.53e-09 (E is A-psd: >= 0 up to round-off)
+
+=== (2) uniform bound R(t) <= (sigma_L+sigma_H)/2 <= (rho_bare + (1-omega lam_max)^{2nu})/2 under omega*(delta+2sqrt2) <= 1 ===
+  (hypothesis of Corollary 8.6: omega*lam_mid <= 1, lam_mid = delta + 2 sqrt2; this allows omega*lam_max up to ~2)
+  random (2e5): max [R - (sL+sH)/2] = 1.110e-16 at (t, delta, omega lam_max, nu) = (4.912e-07, 1.80e-10, 0.2777, 2); max R / final bound = 1.00000000
+  Nelder-Mead (90 starts) max [R(t) - (rho_bare + (1-omega lam_max)^(2nu))/2] = 4.441e-16  (must be <= 0)
+  omega = 0.14, nu = 2: sup_(delta > 0) bound = (1 + (1 - 4 sqrt2 * 0.14)^4)/2 = 0.500937; rho_inf(delta) -> this value as delta -> 0 (t -> 1):
+    delta = 1e-02: max_t R(t) = 0.44935637 at t = 0.96754907
+    delta = 1e-04: max_t R(t) = 0.49568368 at t = 0.99665790
+    delta = 1e-06: max_t R(t) = 0.50041044 at t = 0.99966483
+    delta = 1e-08: max_t R(t) = 0.50088399 at t = 0.99996647
+  omega*lam_max > 1 (allowed while omega*(delta+2sqrt2) <= 1, i.e. omega <= 0.3524) and beyond, delta = 0.01, nu = 2:
+    omega = 0.20 (omega lam_max = 1.133, omega (delta+2sqrt2) = 0.568): rho_inf = 0.438202, (rho_bare+(1-omega lam_max)^4)/2 = 0.496170, max_t[R - (sL+sH)/2] = +0.000e+00
+    omega = 0.25 (omega lam_max = 1.417, omega (delta+2sqrt2) = 0.710): rho_inf = 0.444617, (rho_bare+(1-omega lam_max)^4)/2 = 0.510096, max_t[R - (sL+sH)/2] = +0.000e+00
+    omega = 0.30 (omega lam_max = 1.700, omega (delta+2sqrt2) = 0.852): rho_inf = 0.543544, (rho_bare+(1-omega lam_max)^4)/2 = 0.614116, max_t[R - (sL+sH)/2] = +0.000e+00
+    omega = 0.34 (omega lam_max = 1.927, omega (delta+2sqrt2) = 0.965): rho_inf = 0.813942, (rho_bare+(1-omega lam_max)^4)/2 = 0.862028, max_t[R - (sL+sH)/2] = +0.000e+00
+    omega = 0.36 (omega lam_max = 2.040, omega (delta+2sqrt2) = 1.022): rho_inf = 1.170162, (rho_bare+(1-omega lam_max)^4)/2 = 1.077920, max_t[R - (sL+sH)/2] = +9.224e-02
+    omega = 0.40 (omega lam_max = 2.267, omega (delta+2sqrt2) = 1.135): rho_inf = 2.574852, (rho_bare+(1-omega lam_max)^4)/2 = 1.779474, max_t[R - (sL+sH)/2] = +7.954e-01
+
+=== (3) weak approximation constant and the Xu-Zikatanov bound ===
+  symbol check: max rel |C_symbol - [b^2/lam_lo + a^2/lam_hi]| = 3.75e-13
+  delta = 1.0e+00: sup_t C(t) = 0.26120387 (1/(2sqrt2) = 0.35355339); XZ bound 0.424902 >= exact rho_inf 0.112786
+  delta = 1.0e-02: sup_t C(t) = 0.35230779 (1/(2sqrt2) = 0.35355339); XZ bound 0.500031 >= exact rho_inf 0.449356
+  delta = 1.0e-04: sup_t C(t) = 0.35354089 (1/(2sqrt2) = 0.35355339); XZ bound 0.500928 >= exact rho_inf 0.495684
+  delta = 1.0e-08: sup_t C(t) = 0.35355339 (1/(2sqrt2) = 0.35355339); XZ bound 0.500937 >= exact rho_inf 0.500884
+  delta = 0.0e+00: sup_t C(t) = 0.35355339 (1/(2sqrt2) = 0.35355339); XZ bound 0.500937 >= exact rho_inf nan
+
+=== (4) D14: coarse spaces of block rank <= d_h per 2x2 aggregate ===
+  rho_bare = 0.994412; Theorem bound rho_TG >= 2 rho_bare - 1 = 0.988823; kappa_cyc <= ln(2rho_bare-1)/ln rho_bare = 2.0056
+  -- L = 8, d_h = 1, Landau gauge; ground eigenvalue spread 4.7e-16, gap to next 0.3789 --
+     block Gram of ground space: max |G_B - (4/L^2) I| = 3.4e-16
+     static constant-vector coarsening: rho_TG = 0.99441175 (rho_bare 0.99441175), min capture of ground space -2.78e-17
+     converged 1-slot (span of d_h ground vectors, block-QR): rho_TG = 0.99441175, min capture 1.02e-30
+     checkerboard 1-slot: rho_TG = 0.99138365 (bound 0.988823), min capture 0.5000, kappa_cyc = 1.5442
+     random block-rank-1 spaces (60): min rho_TG = 0.99306592, max min-capture = 0.2959 (<= 1/2 required)
+     Nelder-Mead over translation-invariant and checkerboard 1-slot spaces (12 starts): min rho_TG = 0.99138843 (bound 0.988823; margin 2.56e-03)
+  -- L = 12, d_h = 1, Landau gauge; ground eigenvalue spread 1.2e-15, gap to next 0.1827 --
+     block Gram of ground space: max |G_B - (4/L^2) I| = 3.7e-16
+     static constant-vector coarsening: rho_TG = 0.99441175 (rho_bare 0.99441175), min capture of ground space 1.39e-17
+     converged 1-slot (span of d_h ground vectors, block-QR): rho_TG = 0.99441175, min capture 1.55e-29
+     checkerboard 1-slot: rho_TG = 0.99138365 (bound 0.988823), min capture 0.5000, kappa_cyc = 1.5442
+     random block-rank-1 spaces (20): min rho_TG = 0.99335065, max min-capture = 0.2680 (<= 1/2 required)
+  -- L = 8, d_h = 2, scrambled SO(2) gauge; ground eigenvalue spread 2.0e-15, gap to next 0.3789 --
+     block Gram of ground space: max |G_B - (4/L^2) I| = 2.9e-16
+     static constant-vector coarsening: rho_TG = 0.99405831 (rho_bare 0.99441175), min capture of ground space 1.14e-01
+     converged 1-slot (span of d_h ground vectors, block-QR): rho_TG = 0.99441175, min capture -1.17e-16
+     checkerboard 1-slot: rho_TG = 0.99138365 (bound 0.988823), min capture 0.5000, kappa_cyc = 1.5442
+     random block-rank-2 spaces (60): min rho_TG = 0.99352164, max min-capture = 0.2174 (<= 1/2 required)
+
+=== (5) Lemma 8.10: rho_W >= rho_TG (symmetric W-cycle, gamma = 2) ===
+  L=  8 delta=1.00e-02: rho_W = 0.463783 >= rho_TG = 0.397149: True
+  L=  8 delta=1.56e-02: rho_W = 0.459114 >= rho_TG = 0.393175: True
+  L= 16 delta=1.00e-02: rho_W = 0.564344 >= rho_TG = 0.448914: True
+  L= 16 delta=3.91e-03: rho_W = 0.579530 >= rho_TG = 0.462922: True
+  L= 32 delta=1.00e-02: rho_W = 0.594761 >= rho_TG = 0.448914: True
+  L= 32 delta=9.77e-04: rho_W = 0.666794 >= rho_TG = 0.484536: True

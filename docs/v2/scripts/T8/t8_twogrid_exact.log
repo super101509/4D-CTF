@@ -1,0 +1,59 @@
+=== (2) block symbol facts at random block momenta ===
+ theta=[-2.017  0.879]: ||T^2 - s^2 I||=2.3e-16, cos(psi)=[0.933444 0.933444] vs cos(phi/2)=sqrt((1+t)/2)=0.933444, coarse symbol eig=[1.278536 1.278536] vs delta+2sqrt2(1-t^2)=1.278536
+ theta=[-0.206 -0.814]: ||T^2 - s^2 I||=7.4e-17, cos(psi)=[0.98927 0.98927] vs cos(phi/2)=sqrt((1+t)/2)=0.989270, coarse symbol eig=[0.246341 0.246341] vs delta+2sqrt2(1-t^2)=0.246341
+ theta=[-0.912  1.825]: ||T^2 - s^2 I||=4.1e-17, cos(psi)=[0.940272 0.940272] vs cos(phi/2)=sqrt((1+t)/2)=0.940272, coarse symbol eig=[1.169193 1.169193] vs delta+2sqrt2(1-t^2)=1.169193
+
+=== (1) closed form vs dense eigen-computation (delta=0.01, omega=0.14, 2+2 sweeps) ===
+L=  8: formula 0.3971486480 (t*=0.866025) | scalar canonical P 0.3971486480 | d_h=4 uniform   block-QR 0.3971486480 (lam1..8 spread 4.2e-17, lam9-lam8=0.378937) | d_h=4 scrambled block-QR 0.3971486480 (lam1..8 spread 2.3e-16, lam9-lam8=0.378937)
+L= 12: formula 0.4381540246 (t*=0.935414) | scalar canonical P 0.4381540246 | d_h=4 uniform   block-QR 0.4381540246 (lam1..8 spread 3.3e-17, lam9-lam8=0.182676) | d_h=4 scrambled block-QR 0.4381540246 (lam1..8 spread 2.3e-16, lam9-lam8=0.182676)
+L= 16: formula 0.4489140588 (t*=0.962692) | scalar canonical P 0.4489140588 | d_h=4 uniform   block-QR 0.4489140588 (lam1..8 spread 3.5e-17, lam9-lam8=0.105522) | d_h=4 scrambled block-QR 0.4489140588 (lam1..8 spread 1.3e-16, lam9-lam8=0.105522)
+
+=== (1b) closed form vs sparse Lanczos (scalar canonical P) ===
+L=  32: formula 0.4489140588 (t*=0.962692) | sparse Lanczos 0.4489140588 | diff 1.2e-15
+L=  64: formula 0.4493132495 (t*=0.968936) | sparse Lanczos 0.4493132495 | diff 1.1e-15
+L= 128: formula 0.4493250046 (t*=0.968736) | sparse Lanczos 0.4493250046 | diff 7.8e-16
+L=32 d_h=4 scrambled block-QR (sparse Lanczos): 0.4489140588  formula 0.4489140588
+L= 256: formula 0.4493563577 (t*=0.967568)
+L= 512: formula 0.4493563577 (t*=0.967568)
+L=1024: formula 0.4493563652 (t*=0.967546)
+L=inf : rho_inf(0.01) = 0.4493563654 at t*=0.967549
+
+=== (3) exact Galerkin coarse operator ===
+L=  8: max|P^T A P - (delta + Delta_(L/2)/(2sqrt2)) (x) I_2| = 2.22e-16
+L= 16: max|P^T A P - (delta + Delta_(L/2)/(2sqrt2)) (x) I_2| = 2.22e-16
+L= 32: max|P^T A P - (delta + Delta_(L/2)/(2sqrt2)) (x) I_2| = 2.22e-16
+L=  8 scrambled d_h=4: max|spec(A_1) - spec((delta + Delta/(2sqrt2)) (x) I_8)| = 6.66e-15, nnz/row of A_1 = 39.3
+L= 16 scrambled d_h=4: max|spec(A_1) - spec((delta + Delta/(2sqrt2)) (x) I_8)| = 1.52e-13, nnz/row of A_1 = 39.7
+
+=== (4) delta-uniform bounds (omega=0.14, nu=2) ===
+ delta     rho_bare     rho_inf(delta)  t*        bound (rho_bare+(1-w lam_max)^4)/2   XZ-bound 1-2sqrt2(1-(1-w lam_max)^4)/lam_max
+  1.0e+00  0.54700816  0.11278634     0.782248  0.27351480                          0.57511966
+  1.0e-01  0.94516506  0.34631270     0.904971  0.47329136                          0.50938181
+  1.0e-02  0.99441175  0.44935637     0.967549  0.49811753                          0.50179237
+  1.0e-03  0.99944012  0.48439392     0.989505  0.50065415                          0.50102230
+  1.0e-04  0.99994400  0.49568368     0.996658  0.50090836                          0.50094518
+  1.0e-06  0.99999944  0.50041044     0.999665  0.50093633                          0.50093670
+  1.0e-09  1.00000000  0.50091997     0.999989  0.50093661                          0.50093661
+ delta->0+ limit (formula needs delta>0): (1+(1-4sqrt2 omega)^4)/2 = 0.50093661
+ critical scaling delta = 1/L^2:
+   L=    8 delta=1.562e-02: rho_TG=0.39317454  rho_bare=0.99127867  kappa_cyc=ln rho_TG/ln rho_bare=     106.6
+   L=   16 delta=3.906e-03: rho_TG=0.46292213  rho_bare=0.99781429  kappa_cyc=ln rho_TG/ln rho_bare=     352.0
+   L=   32 delta=9.766e-04: rho_TG=0.48453556  rho_bare=0.99945324  kappa_cyc=ln rho_TG/ln rho_bare=    1324.8
+   L=   64 delta=2.441e-04: rho_TG=0.49271234  rho_bare=0.99986329  kappa_cyc=ln rho_TG/ln rho_bare=    5177.2
+   L=  128 delta=6.104e-05: rho_TG=0.49681708  rho_bare=0.99996582  kappa_cyc=ln rho_TG/ln rho_bare=   20466.3
+   L=  256 delta=1.526e-05: rho_TG=0.49888115  rho_bare=0.99999146  kappa_cyc=ln rho_TG/ln rho_bare=   81380.1
+   L=  512 delta=3.815e-06: rho_TG=0.49990885  rho_bare=0.99999786  kappa_cyc=ln rho_TG/ln rho_bare=  324557.4
+   L= 1024 delta=9.537e-07: rho_TG=0.50042264  rho_bare=0.99999947  kappa_cyc=ln rho_TG/ln rho_bare= 1296306.2
+ other (omega, nu):
+   omega=0.10 nu=1: rho_inf(0.01)=0.573150, rho_inf(1e-9)=0.594308, omega*lam_max=0.567
+   omega=0.14 nu=1: rho_inf(0.01)=0.489604, rho_inf(1e-9)=0.521630, omega*lam_max=0.793
+   omega=0.14 nu=2: rho_inf(0.01)=0.449356, rho_inf(1e-9)=0.500920, omega*lam_max=0.793
+   omega=0.17 nu=2: rho_inf(0.01)=0.442891, rho_inf(1e-9)=0.499983, omega*lam_max=0.963
+   omega=0.20 nu=2: rho_inf(0.01)=0.438202, rho_inf(1e-9)=0.500129, omega*lam_max=1.133
+   omega=0.30 nu=1: rho_inf(0.01)=0.694739, rho_inf(1e-9)=0.742928, omega*lam_max=1.700
+
+=== (5) weak approximation constant sup ||(I-PP^T)e||^2/<Ae,e> (scalar, canonical P) ===
+ L=  8 delta=1e-02: C_wap = 0.35230779   (bound 1/(2sqrt2) = 0.35355339)
+ L=  8 delta=1e-08: C_wap = 0.35355339   (bound 1/(2sqrt2) = 0.35355339)
+ L= 16 delta=1e-02: C_wap = 0.35230779   (bound 1/(2sqrt2) = 0.35355339)
+ L= 16 delta=1e-08: C_wap = 0.35355339   (bound 1/(2sqrt2) = 0.35355339)

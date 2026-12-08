@@ -1,0 +1,36 @@
+=== 1. P_T(|phi| <= 1/2) for V = lam/4 (|phi|^2-1)^2, lam = 4.0 (barrier lam/4 = 1.00, V(1/2) - V(1) = 9 lam/64 = 0.5625)
+  d=1: T=1.00: 2.19e-01 <= 1.99e+00 | T=0.50: 1.35e-01 <= 1.61e+00 | T=0.20: 2.22e-02 <= 4.70e-01 | T=0.10: 9.30e-04 <= 3.99e-02 | T=0.05: 2.24e-06 <= 2.03e-04
+  d=2: T=1.00: 7.14e-02 <= 4.98e-01 | T=0.50: 4.51e-02 <= 4.01e-01 | T=0.20: 8.08e-03 <= 1.17e-01 | T=0.10: 3.94e-04 <= 9.97e-03 | T=0.05: 1.05e-06 <= 5.09e-05
+  d=4: T=1.00: 8.60e-03 <= 6.23e-02 | T=0.50: 6.27e-03 <= 5.02e-02 | T=0.20: 1.34e-03 <= 1.47e-02 | T=0.10: 7.66e-05 <= 1.25e-03 | T=0.05: 2.30e-07 <= 6.36e-06
+  d=8: T=1.00: 1.16e-04 <= 1.95e-03 | T=0.50: 1.24e-04 <= 1.57e-03 | T=0.20: 4.03e-05 <= 4.59e-04 | T=0.10: 2.95e-06 <= 3.90e-05 | T=0.05: 1.08e-08 <= 1.99e-07
+
+=== 2. overdamped Langevin, d=2, from phi = 0, T = 0.1: fraction with |phi| <= 1/2 after burn-in
+  Langevin blur fraction 0.00038 (time-averaged, 4000 chains) vs Gibbs 0.00039
+  angular occupancy of 4 quadrants (Higgs only, isotropic): [0.254 0.254 0.235 0.257]  -> uniform on the circle, no modes selected
+
+=== 3. basin weights pi_k = exp(-F_k/T)/sum: E = lam/4 (r^2-1)^2 + g(theta) (radial factor cancels exactly)
+  symmetric 4-well (untrained) T=0.40: basin weights [0.25 0.25 0.25 0.25]
+  symmetric 4-well (untrained) T=0.20: basin weights [0.25 0.25 0.25 0.25]
+  symmetric 4-well (untrained) T=0.10: basin weights [0.25 0.25 0.25 0.25]
+  symmetric 4-well (untrained) T=0.05: basin weights [0.25 0.25 0.25 0.25]
+  symmetric 4-well (untrained) T=0.01: basin weights [0.25 0.25 0.25 0.25]
+  trained at T0 = 0.2          T=0.40: basin weights [0.32   0.2809 0.2293 0.1698]
+  trained at T0 = 0.2          T=0.20: basin weights [0.3933 0.3    0.2    0.1067]
+  trained at T0 = 0.2          T=0.10: basin weights [0.529  0.3014 0.134  0.0356]
+  trained at T0 = 0.2          T=0.05: basin weights [0.7219 0.2298 0.0454 0.0029]
+  trained at T0 = 0.2          T=0.01: basin weights [0.9968 0.0032 0.     0.    ]
+  Laplace weights exp(-F_k/T) at T=0.05: [0.7226 0.2293 0.0453 0.0029] (exact [0.7219 0.2298 0.0454 0.0029])
+  rapid quench from T0: deterministic flow keeps the basin labels -> weights stay [0.3933 0.3    0.2    0.1067] ; slow annealing T->0 -> (1,0,0,0)
+
+=== 4. MSE predictor and symmetric quasi-convex energies
+  weights [0.25 0.25 0.25 0.25]: MSE output sum_m pi_m u_m = (0.000, 0.000), |.| = 0.000 < 1 -> off the unit circle for every query
+  weights [0.4 0.3 0.2 0.1]: MSE output sum_m pi_m u_m = (0.200, 0.200), |.| = 0.283 < 1 -> off the unit circle for every query
+
+=== 5. effective blur barrier with mass term alpha (A = alpha I) and coupling stiffness kappa to blurred neighbours (h = 0)
+  V_eff(r) = lam/4 (r^2-1)^2 + (alpha + kappa)/2 r^2 ; barrier V_eff(0) - min V_eff = (lam - alpha - kappa)_+^2 / (4 lam)
+  alpha+kappa=0.0: barrier numeric 1.0000 formula 1.0000 | P_T(|phi|<=1/2), T=0.1, d=2: 3.94e-04
+  alpha+kappa=1.0: barrier numeric 0.5625 formula 0.5625 | P_T(|phi|<=1/2), T=0.1, d=2: 1.23e-02
+  alpha+kappa=2.0: barrier numeric 0.2500 formula 0.2500 | P_T(|phi|<=1/2), T=0.1, d=2: 1.21e-01
+  alpha+kappa=3.0: barrier numeric 0.0625 formula 0.0625 | P_T(|phi|<=1/2), T=0.1, d=2: 4.24e-01
+  alpha+kappa=4.0: barrier numeric 0.0000 formula 0.0000 | P_T(|phi|<=1/2), T=0.1, d=2: 7.36e-01
+  alpha+kappa=6.0: barrier numeric 0.0000 formula 0.0000 | P_T(|phi|<=1/2), T=0.1, d=2: 9.69e-01

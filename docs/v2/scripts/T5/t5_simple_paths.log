@@ -1,0 +1,7 @@
+[A] undirected Hamiltonian s-t path <=> Z_2^n-labelled simple path in the split graph
+  agree 400/400 (Hamiltonian instances: 167)
+[B] directed: path-through-m  <=>  Z_2-labelled simple path with label 1 (arcs leaving m labelled 1)
+  agree 600/600 (instances with a path through m: 194)
+[C] directed even simple path as a Z_2 label constraint (all arcs labelled 1, target 0)
+  agree 600/600 (instances with an even simple path: 227)
+  even walk exists but no even simple path in 27/300 random digraphs (walk and path problems differ)

@@ -1,0 +1,27 @@
+=== 1. exact unbiasedness and Var(Full) <= Var(Global) on random nonlinear Gibbs instances
+  (nb,na,M,K)=(3,2,2,1): 40 instances, max|bias| = 3.9e-16, Var(Full)/Var(Global) in [1.0000, 1.000000]
+  (nb,na,M,K)=(3,2,2,2): 40 instances, max|bias| = 6.7e-16, Var(Full)/Var(Global) in [0.3595, 0.988323]
+  (nb,na,M,K)=(3,2,2,3): 40 instances, max|bias| = 6.7e-16, Var(Full)/Var(Global) in [0.2858, 0.959809]
+  (nb,na,M,K)=(3,2,3,2): 40 instances, max|bias| = 8.9e-16, Var(Full)/Var(Global) in [0.4255, 0.959597]
+  (nb,na,M,K)=(2,3,3,2): 40 instances, max|bias| = 6.7e-16, Var(Full)/Var(Global) in [0.3800, 0.834040]
+  (nb,na,M,K)=(3,2,4,2): 40 instances, max|bias| = 1.3e-15, Var(Full)/Var(Global) in [0.4783, 0.959444]
+  total 240 instances, max |bias| = 1.33e-15 (theorem: 0) ; Var(Full)/Var(Global) <= 1 always, = 1 iff K = 1
+
+=== 2. partial symmetrisation (fixed matching, replica-averaged): unbiased but Var can exceed Var(Global)
+  random search over 400 instances (M=4, K=2): min Var(Global)/Var(Partial) = 0.3533  (< 1 means Partial is worse)
+  that instance: truth Cov = +0.327608 ; means G/F/P = +0.327608 +0.327608 +0.327608 ; Var G/F/P = 0.026914 0.025983 0.076179
+  variance-reduction factors relative to Global: Full 1.036x, Partial 0.353x
+  hand-built (L,g functions of b only): Var G/F/P = 0.324000 0.324000 0.540000 -> Global/Partial = 0.6000, Global/Full = 1.0000
+  Hoeffding: zeta1 = 0.216000, delta = 0.648000 ; predicted Var_G = 0.324000, Var_P = 0.540000, ratio (2z1+d/(M-1))/(2z1+d) = 0.6000
+
+=== 3. pooling same-sample replica pairs (not an orbit of the base kernel) is biased
+  pooled estimator (M=3,K=2), 100 instances: max |bias| = 0.5362 ; max |bias - (-(K-1)/(MK-1) Cov(E[L|B],E[g|B]))| = 8.0e-16
+
+=== 4. correlated (Markov-chain) samples break unbiasedness: X1 ~ pi, X2 ~ P(X1,.) (Metropolis)
+  lag  1: E[h(X_1, X_{1+lag})] = +0.157662 vs Cov = +0.339681 (relative bias -0.536)
+  lag  2: E[h(X_1, X_{1+lag})] = +0.226719 vs Cov = +0.339681 (relative bias -0.333)
+  lag  5: E[h(X_1, X_{1+lag})] = +0.309169 vs Cov = +0.339681 (relative bias -0.090)
+  lag 20: E[h(X_1, X_{1+lag})] = +0.339607 vs Cov = +0.339681 (relative bias -0.000)
+
+=== 5. replicas from a pi(.|b)-invariant local Markov chain started at an exact draw (not exchangeable)
+  120 instances (nb=2, na=3, M=3, K=3, random laziness): max|bias| = 1.1e-15 ; max Var(Full)/Var(Global) = 0.958817 (<= 1)

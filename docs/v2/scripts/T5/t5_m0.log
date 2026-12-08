@@ -1,0 +1,99 @@
+=== [1] certified write-noise radius delta_adm = r_in - r_out(tau)  (chapter-2 eps4 convention) ===
+  d=6 delta_inv=1e-05 tau=0.413: eps4=4.8990e-05, r_in=0.6928, r_out=0.4936, delta_adm=+0.1992 (certifiable)
+  d=6 delta_inv=1e-05 tau=0.0001: eps4=4.8990e-05, r_in=0.6928, r_out=0.0086, delta_adm=+0.6842 (certifiable)
+  d=6 delta_inv=0.01 tau=0.05: eps4=4.9482e-02, r_in=0.6561, r_out=0.2269, delta_adm=+0.4292 (certifiable)
+  d=6 delta_inv=0.05 tau=0.2: eps4=2.5743e-01, r_in=0.4718, r_out=0.5252, delta_adm=-0.0535 (NOT certifiable)
+  d=8 delta_inv=1e-05 tau=0.413: eps4=5.6569e-05, r_in=0.6928, r_out=0.4936, delta_adm=+0.1992 (certifiable)
+  d=8 delta_inv=1e-05 tau=0.0001: eps4=5.6569e-05, r_in=0.6928, r_out=0.0088, delta_adm=+0.6839 (certifiable)
+  d=8 delta_inv=0.01 tau=0.05: eps4=5.7136e-02, r_in=0.6503, r_out=0.2358, delta_adm=+0.4145 (certifiable)
+  d=8 delta_inv=0.05 tau=0.2: eps4=2.9726e-01, r_in=0.4275, r_out=0.5534, delta_adm=-0.1259 (NOT certifiable)
+  cross-check with chapter 2 (eps4 taken at d=16, valid for all d<=16): eps4=8.0001e-05, s_acc=r_in=0.692763, s_out=r_out=0.493585, delta_adm=0.199178
+
+=== [2] M0-snap (3A decode + re-embed): exact iff every single write decodes; state exact in any format ===
+  d=6 fp64      random      delta_w=0.700: exact 100000/100000, first failure None
+  d=6 fp64      adversarial delta_w=0.700: exact 100000/100000, first failure None
+  d=6 fp16-emul random      delta_w=0.700: exact 20000/20000, first failure None
+  d=6 fp16-emul adversarial delta_w=0.700: exact 20000/20000, first failure None
+  d=6 bf16-emul random      delta_w=0.700: exact 20000/20000, first failure None
+  d=6 bf16-emul adversarial delta_w=0.700: exact 20000/20000, first failure None
+  d=8 fp64      random      delta_w=0.700: exact 100000/100000, first failure None
+  d=8 fp64      adversarial delta_w=0.700: exact 100000/100000, first failure None
+  d=8 fp16-emul random      delta_w=0.700: exact 20000/20000, first failure None
+  d=8 fp16-emul adversarial delta_w=0.700: exact 20000/20000, first failure None
+  d=8 bf16-emul random      delta_w=0.700: exact 20000/20000, first failure None
+  d=8 bf16-emul adversarial delta_w=0.700: exact 20000/20000, first failure None
+  d=6 p=4 (u=2^-4, sufficient radius pi/(2 sqrt2) - sqrt2 u = 1.0223) random      delta_w=0.700: exact 20000/20000, first failure None
+  d=6 p=4 (u=2^-4, sufficient radius pi/(2 sqrt2) - sqrt2 u = 1.0223) adversarial delta_w=0.700: exact 20000/20000, first failure None
+  d=6 p=3 (u=2^-3, sufficient radius pi/(2 sqrt2) - sqrt2 u = 0.9339) random      delta_w=0.700: exact 20000/20000, first failure None
+  d=6 p=3 (u=2^-3, sufficient radius pi/(2 sqrt2) - sqrt2 u = 0.9339) adversarial delta_w=0.700: exact 20000/20000, first failure None
+  d=6 p=2 (u=2^-2, sufficient radius pi/(2 sqrt2) - sqrt2 u = 0.7572) random      delta_w=0.700: exact 20000/20000, first failure None
+  d=6 p=2 (u=2^-2, sufficient radius pi/(2 sqrt2) - sqrt2 u = 0.7572) adversarial delta_w=0.700: exact 20000/20000, first failure None
+  d=8 p=4 (u=2^-4, sufficient radius pi/(2 sqrt2) - sqrt2 u = 1.0223) random      delta_w=0.700: exact 20000/20000, first failure None
+  d=8 p=4 (u=2^-4, sufficient radius pi/(2 sqrt2) - sqrt2 u = 1.0223) adversarial delta_w=0.700: exact 20000/20000, first failure None
+  d=8 p=3 (u=2^-3, sufficient radius pi/(2 sqrt2) - sqrt2 u = 0.9339) random      delta_w=0.700: exact 20000/20000, first failure None
+  d=8 p=3 (u=2^-3, sufficient radius pi/(2 sqrt2) - sqrt2 u = 0.9339) adversarial delta_w=0.700: exact 20000/20000, first failure None
+  d=8 p=2 (u=2^-2, sufficient radius pi/(2 sqrt2) - sqrt2 u = 0.7572) random      delta_w=0.700: exact 20000/20000, first failure None
+  d=8 p=2 (u=2^-2, sufficient radius pi/(2 sqrt2) - sqrt2 u = 0.7572) adversarial delta_w=0.700: exact 20000/20000, first failure None
+  d=6 fp64      random      delta_w=1.100 (pi/(2 sqrt2) = 1.1107): exact 2000/2000, first failure None
+  d=6 fp64      adversarial delta_w=1.100 (pi/(2 sqrt2) = 1.1107): exact 2000/2000, first failure None
+  d=6 fp64      adversarial delta_w=1.120 (pi/(2 sqrt2) = 1.1107): exact 0/2000, first failure 1
+  d=8 fp64      random      delta_w=1.100 (pi/(2 sqrt2) = 1.1107): exact 2000/2000, first failure None
+  d=8 fp64      adversarial delta_w=1.100 (pi/(2 sqrt2) = 1.1107): exact 2000/2000, first failure None
+  d=8 fp64      adversarial delta_w=1.120 (pi/(2 sqrt2) = 1.1107): exact 0/2000, first failure 1
+  b0(delta_w=0.70) = min{p : sqrt2 * 2^-p < pi/(2 sqrt2) - delta_w} = 2
+  b0(delta_w=1.00) = min{p : sqrt2 * 2^-p < pi/(2 sqrt2) - delta_w} = 4
+  b0(delta_w=1.10) = min{p : sqrt2 * 2^-p < pi/(2 sqrt2) - delta_w} = 8
+  [time so far 20.7s]
+
+=== [3a] rounding floors of the T2+NS fixed point (20 starts, 40 steps of h=0.045): delta_perp and Delta4 ===
+  d=6 p=24: max delta_perp floor = 2.666e-07, max Delta4 floor = 1.192e-06
+  d=6 p=11: max delta_perp floor = 2.183e-03, max Delta4 floor = 9.758e-03
+  d=6 p= 8: max delta_perp floor = 1.744e-02, max Delta4 floor = 7.767e-02
+  d=8 p=24: max delta_perp floor = 2.666e-07, max Delta4 floor = 1.192e-06
+  d=8 p=11: max delta_perp floor = 2.583e-03, max Delta4 floor = 1.366e-02
+  d=8 p= 8: max delta_perp floor = 2.063e-02, max Delta4 floor = 1.087e-01
+  [time so far 22.3s]
+
+=== [3] M0-regen (entry gate -> T2+NS 3-shell -> exit gate), write noise at 0.95 x delta_adm ===
+  d=6 fp64  dinv=1e-05 tau=0.413 adversarial delta_w=0.1893: exact 5000/5000, first failure None, gate rejects 0, max steps/token 10, min steps/token 0, zero-step tokens 2, max Delta4 after write 0.6763, max delta_perp after write 5.2e-16
+  d=6 fp64  dinv=1e-05 tau=0.413 random      delta_w=0.1893: exact 5000/5000, first failure None, gate rejects 0, max steps/token 6, min steps/token 0, zero-step tokens 1917, max Delta4 after write 0.6698, max delta_perp after write 1.8e-15
+  [time so far 29.2s]
+  d=8 fp64  dinv=1e-05 tau=0.413 adversarial delta_w=0.1893: exact 5000/5000, first failure None, gate rejects 0, max steps/token 10, min steps/token 0, zero-step tokens 2, max Delta4 after write 0.6763, max delta_perp after write 5.1e-16
+  d=8 fp64  dinv=1e-05 tau=0.413 random      delta_w=0.1893: exact 5000/5000, first failure None, gate rejects 0, max steps/token 5, min steps/token 0, zero-step tokens 1215, max Delta4 after write 0.6581, max delta_perp after write 2.0e-15
+  [time so far 36.9s]
+  d=6 fp64  dinv=1e-05 tau=0.0001 adversarial delta_w=0.6499: exact 3000/3000, first failure None, gate rejects 0, max steps/token 30, min steps/token 30, zero-step tokens 0, max Delta4 after write 0.6409, max delta_perp after write 3.4e-16
+  d=6 fp64  dinv=1e-05 tau=0.0001 random      delta_w=0.6499: exact 3000/3000, first failure None, gate rejects 0, max steps/token 30, min steps/token 30, zero-step tokens 0, max Delta4 after write 0.7889, max delta_perp after write 1.0e-15
+  [time so far 43.6s]
+  d=8 fp64  dinv=1e-05 tau=0.0001 adversarial delta_w=0.6497: exact 3000/3000, first failure None, gate rejects 0, max steps/token 30, min steps/token 30, zero-step tokens 0, max Delta4 after write 0.6406, max delta_perp after write 3.6e-16
+  d=8 fp64  dinv=1e-05 tau=0.0001 random      delta_w=0.6497: exact 3000/3000, first failure None, gate rejects 0, max steps/token 30, min steps/token 29, zero-step tokens 0, max Delta4 after write 0.8056, max delta_perp after write 1.3e-15
+  [time so far 50.3s]
+  d=8 p=24  dinv=1e-05 tau=0.413 adversarial delta_w=0.1893: exact 600/600, first failure None, gate rejects 0, max steps/token 10, min steps/token 0, zero-step tokens 2, max Delta4 after write 0.6762, max delta_perp after write 3.9e-07
+  d=8 p=24  dinv=1e-05 tau=0.413 random      delta_w=0.1893: exact 600/600, first failure None, gate rejects 0, max steps/token 5, min steps/token 0, zero-step tokens 148, max Delta4 after write 0.6380, max delta_perp after write 9.0e-07
+  [time so far 54.0s]
+  d=8 p=24  dinv=1e-05 tau=0.0001 adversarial delta_w=0.6497: exact 300/300, first failure None, gate rejects 0, max steps/token 30, min steps/token 30, zero-step tokens 0, max Delta4 after write 0.6406, max delta_perp after write 1.5e-07
+  d=8 p=24  dinv=1e-05 tau=0.0001 random      delta_w=0.6497: exact 300/300, first failure None, gate rejects 0, max steps/token 30, min steps/token 29, zero-step tokens 0, max Delta4 after write 0.8028, max delta_perp after write 5.5e-07
+  [time so far 61.8s]
+  d=6 p=11  dinv=0.01 tau=0.05 adversarial delta_w=0.4078: exact 400/400, first failure None, gate rejects 0, max steps/token 18, min steps/token 14, zero-step tokens 0, max Delta4 after write 0.5202, max delta_perp after write 2.3e-03
+  d=6 p=11  dinv=0.01 tau=0.05 random      delta_w=0.4078: exact 400/400, first failure None, gate rejects 0, max steps/token 16, min steps/token 12, zero-step tokens 0, max Delta4 after write 0.4950, max delta_perp after write 3.5e-03
+  [time so far 66.4s]
+  d=8 p=11  dinv=0.01 tau=0.05 adversarial delta_w=0.3938: exact 300/300, first failure None, gate rejects 0, max steps/token 18, min steps/token 14, zero-step tokens 0, max Delta4 after write 0.4976, max delta_perp after write 1.8e-03
+  d=8 p=11  dinv=0.01 tau=0.05 random      delta_w=0.3938: exact 300/300, first failure None, gate rejects 0, max steps/token 15, min steps/token 12, zero-step tokens 0, max Delta4 after write 0.4600, max delta_perp after write 4.5e-03
+  [time so far 70.7s]
+
+=== [4] no correction (isometric product): adversarial bounded noise defeats column-argmax at ceil(1.1107/delta) ===
+  d=6 delta=0.05: first failure at token 23 (prediction ceil(1.1107/delta) = 23)
+  d=6 delta=0.1: first failure at token 12 (prediction ceil(1.1107/delta) = 12)
+  d=6 delta=0.19: first failure at token 6 (prediction ceil(1.1107/delta) = 6)
+  d=8 delta=0.05: first failure at token 23 (prediction ceil(1.1107/delta) = 23)
+  d=8 delta=0.1: first failure at token 12 (prediction ceil(1.1107/delta) = 12)
+  d=8 delta=0.19: first failure at token 6 (prediction ceil(1.1107/delta) = 6)
+  d=6 random noise delta=0.19: first failure at token 75; exact 79/3000
+  D_min = min_(g != e) d_F(rho_6(g), I) = 2.961922 (= 2 sqrt2 pi / 3 = 2.961922); any-readout bound ceil(D_min/(2 delta)) for delta = 0.05/0.1/0.19: [30, 15, 8]
+  [time so far 72.2s]
+
+=== [5] drift law and Haar limit for the uncorrected product (d=6) ===
+  delta=0.01: (n, RMS d_F, sqrt(n)*delta) = [(100, 0.0982, 0.1), (400, 0.2045, 0.2), (1600, 0.4045, 0.4)]
+  delta=0.03: (n, RMS d_F, sqrt(n)*delta) = [(100, 0.2962, 0.3), (400, 0.5967, 0.6), (1600, 1.1459, 1.2)]
+  Haar SO(6), 200000 samples: P(decoded signed perm valid) = 0.3359, P(decoded in B_6^+) = 0.3359
+  P(decoded = I) = 4/200000 = 2.00e-05  vs  P(in B_6^+)/|B_6^+| = 1.46e-05 (left B_6^+-invariance of Haar => equality in expectation)
+  [total time 76.6s]

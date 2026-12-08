@@ -1,0 +1,29 @@
+=== Part A: 5A cell, slaved Slot-1 ===
+reading U: max |force on children| and |torque on U^(1)| over 2000 random cells = 0.0e+00 (identically 0)
+   children amplitude 1: |m_P| = 0.70710678 (< R = 1.0); reading-U slaved |y| = |m| ; reading-S slaved |y| = |Psi^-1(m)| = 1
+   children amplitude 10: |m_P| = 0.99503719 (< R = 1.0); reading-U slaved |y| = |m| ; reading-S slaved |y| = |Psi^-1(m)| = 10
+   children amplitude 100: |m_P| = 0.99995000 (< R = 1.0); reading-U slaved |y| = |m| ; reading-S slaved |y| = |Psi^-1(m)| = 100
+   children amplitude 10000: |m_P| = 0.99999999 (< R = 1.0); reading-U slaved |y| = |m| ; reading-S slaved |y| = |Psi^-1(m)| = 10000
+
+=== Part B: dL/dt along the 5A-reduced vector field equals -(v^T Gamma v + eta |grad_U E|^2) ===
+20 random states of the 3-level toy (5A): max |dL/dt + dissipation| / dissipation = 3.85e-09
+
+=== Part C: dual-parent toy (d = 8): Slot-1 residual at joint minimisers ===
+trial 0: 5A (no Slot-1 link): |grad|=1.2e-07, residual at L-BFGS optimum 2.90e-09, after closed-form slaving 0.00e+00
+trial 0: coarse horizontal Slot-1 link ON: |grad|=2.5e-07, Slot-1 residuals [0.1818 0.1818]
+trial 1: 5A (no Slot-1 link): |grad|=1.4e-07, residual at L-BFGS optimum 3.57e-09, after closed-form slaving 0.00e+00
+trial 1: coarse horizontal Slot-1 link ON: |grad|=2.5e-07, Slot-1 residuals [0.1993 0.1993]
+trial 2: 5A (no Slot-1 link): |grad|=1.7e-07, residual at L-BFGS optimum 3.79e-09, after closed-form slaving 0.00e+00
+trial 2: coarse horizontal Slot-1 link ON: |grad|=2.5e-07, Slot-1 residuals [0.2412 0.2412]
+non-slaved Slot-1 with inertia (m=1, gamma=0.5), children driven by J(t) = 3 cos(2t) e: max_t |r(t)|:
+   driven phase max |r| = 1.1415; after the drive stops (t in [18,20]) max |r| = 1.67e-01 (slaved: 0 identically)
+
+=== Part D: equilibrium maximum principle with saturation (collinear F29 toys) ===
+Toy B (saturated), 5A: max over scan of max|phi|/r_bound = 0.999994 at (lam, r0, c2w, wc, R) = (4.0, 1.0, 0.5, 10.0, 0.5)
+Toy B (saturated), no 5A (Slot-1 dynamical, coarse Slot-1 link, alpha1=1): max over scan of max|phi|/r_bound = 1.010987 at (lam, r0, c2w, wc, R) = (4.0, 1.0, 2.0, 2.0, 3.0)
+Toy C (saturated, 3 levels), 5A: max over scan of max|phi|/r_bound = 0.999994 at (lam, r0, c2w, R) = (4.0, 1.0, 0.5, 0.5)
+Toy C (saturated, 3 levels), no 5A (upward Slot-1 coupling): max over scan of max|phi|/r_bound = 1.014372 at (lam, r0, c2w, R) = (4.0, 1.0, 8.0, 1.0)
+
+=== Part E: overdamped forward invariance in the 3-level pyramid (5A + saturation), |J| <= F_max at ports ===
+overdamped: max_t max_i |x_i(t)| / r_bound = 0.993708  (r_bound = 1.324718)
+underdamped: max_t max_i |x_i(t)| / r_bound = 3.766710  (r_bound = 1.324718)

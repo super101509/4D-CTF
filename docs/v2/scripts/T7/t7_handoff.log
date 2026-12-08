@@ -1,0 +1,22 @@
+=== H1: 6A refresh P_old -> P_new for arbitrary caches (N=64, m=16, dense SPD M0, cond(M0)=3.1) ===
+  orthonormal (Euclidean Stiefel)   : dphi_tot=dv_tot=0 (stored); reconstruct err 9.4e-17; |P^T M0 r|_rel 4.4e-16; K cross-term/K -1.2e-16; dE_tot - W_phys = +0.0e+00 (Reset: 0e+00); naive jump |dphi|/|phi| = 0.633, dE - W_phys = -68.2
+  random non-orthogonal             : dphi_tot=dv_tot=0 (stored); reconstruct err 1.9e-16; |P^T M0 r|_rel 3.7e-16; K cross-term/K -8.1e-18; dE_tot - W_phys = +0.0e+00 (Reset: 0e+00); naive jump |dphi|/|phi| = 0.932, dE - W_phys = +15.6
+  rank-deficient (dup + zero cols)  : dphi_tot=dv_tot=0 (stored); reconstruct err 8.6e-17; |P^T M0 r|_rel 4.0e-16; K cross-term/K -1.3e-16; dE_tot - W_phys = +0.0e+00 (Reset: 0e+00); naive jump |dphi|/|phi| = 0.805, dE - W_phys = +50.2
+  zero                              : dphi_tot=dv_tot=0 (stored); reconstruct err 0.0e+00; |P^T M0 r|_rel 0.0e+00; K cross-term/K +0.0e+00; dE_tot - W_phys = +0.0e+00 (Reset: 0e+00); naive jump |dphi|/|phi| = 0.616, dE - W_phys = -72
+  ill-conditioned (cond ~1e12)      : dphi_tot=dv_tot=0 (stored); reconstruct err 4.7e-17; |P^T M0 r|_rel 1.1e-05; K cross-term/K -1.4e-06; dE_tot - W_phys = +0.0e+00 (Reset: 0e+00); naive jump |dphi|/|phi| = 0.623, dE - W_phys = -72
+  huge entries (1e8)                : dphi_tot=dv_tot=0 (stored); reconstruct err 8.6e-17; |P^T M0 r|_rel 3.4e-16; K cross-term/K +3.4e-17; dE_tot - W_phys = +0.0e+00 (Reset: 0e+00); naive jump |dphi|/|phi| = 6.06e+07, dE - W_phys = +5.53e+32
+  Euclidean pinv instead of M0-weighted (random P): totals exact, K cross-term/K = -0.004
+=== H2: P only enters the preconditioner: implicit midpoint + PCG(tol 1e-13), 40 steps, h = 0.2 ===
+  orthonormal (Euclidean Stiefel)   : PCG iterations  1039; |phi_40 - phi_40(ref)| = 0.0e+00; max per-step change of quadratic L = -1.2e+00
+  random non-orthogonal             : PCG iterations  1040; |phi_40 - phi_40(ref)| = 2.5e-12; max per-step change of quadratic L = -1.2e+00
+  rank-deficient (dup + zero cols)  : PCG iterations   974; |phi_40 - phi_40(ref)| = 2.9e-12; max per-step change of quadratic L = -1.2e+00
+  zero                              : PCG iterations   840; |phi_40 - phi_40(ref)| = 3.3e-12; max per-step change of quadratic L = -1.2e+00
+  ill-conditioned (cond ~1e12)      : PCG iterations  1031; |phi_40 - phi_40(ref)| = 3.0e-12; max per-step change of quadratic L = -1.2e+00
+  huge entries (1e8)                : PCG iterations  1040; |phi_40 - phi_40(ref)| = 2.4e-12; max per-step change of quadratic L = -1.2e+00
+=== H3: two-level telescoping refresh ===
+  reconstruct |P1(P2 c2 + r1) + r0 - phi|_inf = 2.2e-16 (stored totals: exactly 0)
+=== H4: 6B Schur-complement statement ===
+  pullback A^T M0 A                             : ||S||_2 = 7.67e-15, ||MM ker A|| = 4.28e-15, max |coordinate work of a re-split| = 2.84e-14
+  block-diag diag(M_c, M0) (Formulation-B-like) : ||S||_2 = 1.50e+00, ||MM ker A|| = 1.30e+01, max |coordinate work of a re-split| = 1.10e+02
+  block-diag: M_eff^-1 = M0^-1 + P Mc^-1 P^T; ||M_eff(P) - M_eff(PQ)|| = 1.335 (same range!), ||M_eff(P) - M0|| = 3.932; pullback: M_eff = M0 for every P
+  dynamic redundant coordinates, block-diag metric: |phi_tot(T=5; P) - phi_tot(T=5; PQ)| = 0.852, |phi_tot(P) - fine-only physics| = 3.617 (|phi| ~ 3.42)

@@ -1,0 +1,89 @@
+=== lock constants ===
+phi_crit = 40.0194251721 deg, s_crit = 0.9877867850
+phi_opt  = 21.6285904229 deg, s_opt  = 0.5338516409, eps_prov = 0.4896049605
+slope s_opt/eps_prov = 1.0903722063;  Gamma(sqrt2 pi/8) = 0.4885344925
+
+=== gate constants (delta_inv = 1e-5) ===
+eps4(16) = 8.000080e-05, eps4(8) = 5.656911e-05, eps4(6) = 4.899028e-05
+s_in = 0.9683391833; s_out = 0.4935847935; s_out(no eps4) = 0.4935273490
+s_exit = 0.4543786962; s_acc = 0.6927625850; d_min = 2.2214414691; r_vor = 1.1107207345
+theta_max at exit <= s_out/sqrt2 = 19.997210 deg (no eps4: 19.994883)
+v2.0 0.493649 <-> Delta4 = 0.41316942
+delta_adm = s_acc - s_out = 0.19917779  (8.0695 deg single plane)
+delta_safe = d_min - s_in - s_out = 0.75951749
+fail-safe threshold d_min - s_in = 1.25310229; undetectable d_min - sfwd(0.96-eps4) = 1.25324656; gap = 1.4427e-04
+3A bound 2 sqrt2 pi/3 - s_in = 1.99358278;  r_vor - 0 = 1.110721
+gamma(s_in) = 0.02835652, R_cp(s_in) = 0.13856406
+Gamma(s_exit) = 0.47542364; Gamma(s_in) = 0.04010218; Gamma(s_acc) = 0.42964672
+Gamma(0.454379) = 0.47542375; Gamma(0.968339) = 0.04010255
+
+=== continuous times (eta = 1, mu = 8) ===
+s_in -> s_exit    : T_cert = 0.345429  (eta mu T = 2.7634); coordinate plane = 0.234826
+s_in -> s_out     : T_cert = 0.331027  (eta mu T = 2.6482); coordinate plane = 0.220581
+s_in -> s_opt     : T_cert = 0.316451  (eta mu T = 2.5316); coordinate plane = 0.206238
+0.9 -> s_exit     : T_cert = 0.212809  (eta mu T = 1.7025); coordinate plane = 0.183750
+s_acc -> s_exit   : T_cert = 0.088870  (eta mu T = 0.7110); coordinate plane = 0.086048
+s_exit -> 1e-3    : T_cert = 0.784268  (eta mu T = 6.2741); coordinate plane = 0.783950
+share of T_cert(s_in -> s_exit) spent in s > 0.9: 0.3839
+1-plane Delta4 0.96 -> 0.413 time: 0.220602 = 88.241 steps of 0.0025
+K(0.493585) = 1.206435
+K(0.692763) = 1.559574
+K(0.968339) = 8.688448
+K(0.980000) = 16.018830
+kappa(0.100000) = gamma/s = 0.98670328
+kappa(0.010000) = gamma/s = 0.99986667
+kappa(0.001000) = gamma/s = 0.99999867
+kappa(0.968339) = gamma/s = 0.02928367
+kappa(0.692763) = gamma/s = 0.43854290
+
+=== loaded roots s_-(eps), s_+(eps) ===
+eps = 0.0125: s_- = 0.008840 (eps/sqrt2 = 0.008839, slope bound 0.013630); s_+ = 0.981802
+eps = 0.1000: s_- = 0.071191 (eps/sqrt2 = 0.070711, slope bound 0.109037); s_+ = 0.937805
+eps = 0.2500: s_- = 0.185162 (eps/sqrt2 = 0.176777, slope bound 0.272593); s_+ = 0.850051
+eps = 0.4000: s_- = 0.328889 (eps/sqrt2 = 0.282843, slope bound 0.436149); s_+ = 0.727740
+eps = 0.4500: s_- = 0.399677 (eps/sqrt2 = 0.318198, slope bound 0.490667); s_+ = 0.663270
+eps = 0.4800: s_- = 0.468605 (eps/sqrt2 = 0.339411, slope bound 0.523379); s_+ = 0.597964
+
+=== write-ready threshold table ===
+D_w = 0.4130: r <= 0.493585; delta_adm = 0.199178 (8.070 deg)
+D_w = 0.2000: r <= 0.327919; delta_adm = 0.364844 (14.781 deg)
+D_w = 0.1000: r <= 0.227606; delta_adm = 0.465156 (18.845 deg)
+D_w = 0.0500: r <= 0.159592; delta_adm = 0.533171 (21.601 deg)
+D_w = 0.0373: r <= 0.137578; delta_adm = 0.555185 (22.493 deg)
+D_w = 0.0100: r <= 0.071113; delta_adm = 0.621650 (25.186 deg)
+D_w = 0.0010: r <= 0.023242; delta_adm = 0.669520 (27.125 deg)
+D_w needed for delta_adm >= sqrt2 pi/8 = 0.555360: D_w + eps4 <= 0.037286
+
+=== Cor 2.9 regeneration times (eta = 1, mu = 8) ===
+(r*, delta) = (0.1, 0.3): T_cert = 0.18705; tan-law (conj.) = 0.18688
+(r*, delta) = (0.3, 0.5): T_cert = 0.20260; tan-law (conj.) = 0.19370
+(r*, delta) = (0.4936, 0.1992): T_cert = 0.07448; tan-law (conj.) = 0.07181
+(r*, delta) = (0.2, 0.7): T_cert = 0.33138; tan-law (conj.) = 0.30201
+(r*, delta) = (0.4, 0.55): T_cert = 0.30876; tan-law (conj.) = 0.23980
+
+=== directed roundings of every bound quoted in chapter_final (ru = rounded up, rd = rounded down) ===
+thresholds on eps (rd): Gamma(s_exit) 0.475423, Gamma(s_in) 0.040102, Gamma(s_acc) 0.429646
+T_cert s_in -> s_exit   (ru) 0.345430;  eta mu T (ru) 2.7635;  coordinate plane (nearest) 0.234826
+T_cert s_in -> s_out    (ru) 0.331027;  eta mu T (ru) 2.6483;  coordinate plane (nearest) 0.220581
+T_cert s_in -> s_opt    (ru) 0.316452;  eta mu T (ru) 2.5317;  coordinate plane (nearest) 0.206238
+T_cert s_acc -> s_exit  (ru) 0.088870;  eta mu T (ru) 0.7110;  coordinate plane (nearest) 0.086048
+T_cert s_exit -> 1e-3   (ru) 0.784268;  eta mu T (ru) 6.2742;  coordinate plane (nearest) 0.783950
+K(0.493585) (ru) = 1.2065
+K(0.692763) (ru) = 1.5596
+K(0.968339) (ru) = 8.6885
+K(0.980000) (ru) = 16.0189
+D_w = 0.413: r (ru) 0.493585; delta_adm (rd) 0.199177
+D_w = 0.2: r (ru) 0.327920; delta_adm (rd) 0.364843
+D_w = 0.1: r (ru) 0.227607; delta_adm (rd) 0.465156
+D_w = 0.05: r (ru) 0.159592; delta_adm (rd) 0.533170
+D_w = 0.01: r (ru) 0.071113; delta_adm (rd) 0.621649
+D_w = 0.001: r (ru) 0.023243; delta_adm (rd) 0.669520
+(r*, delta) = (0.1, 0.3): T_cert (ru) 0.18706; tan-law (ru) 0.18688
+(r*, delta) = (0.3, 0.5): T_cert (ru) 0.20261; tan-law (ru) 0.19370
+(r*, delta) = (0.4936, 0.1992): T_cert (ru) 0.07448; tan-law (ru) 0.07182
+(r*, delta) = (0.2, 0.7): T_cert (ru) 0.33139; tan-law (ru) 0.30202
+(r*, delta) = (0.4, 0.55): T_cert (ru) 0.30877; tan-law (ru) 0.23980
+s_-(0.0125) (ru) 0.008840, s_+(0.0125) (rd) 0.981801
+theta_max at exit (ru, deg) 19.9973; delta_adm (rd) 0.199177; delta_safe (rd) 0.759517; fail-safe (rd) 1.253102; undetectable (ru) 1.253247; 3A (rd) 1.993582
+Stage Ib: sqrt2 pi/8 = 0.5553604; ||R - I||_F at pi/8 = 2 sqrt2 sin(pi/16) = 0.5517988; 2 sin(pi/8) = 0.7653669 (single-plane angle 31.400 deg)
+r + delta for r = s_out, delta = sqrt2 pi/8: 1.048945 (< fail-safe 1.253102)

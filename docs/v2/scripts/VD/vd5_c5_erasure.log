@@ -1,0 +1,35 @@
+=== Toy A: single link, E = (mu/4)(6 - S4) + (N_p beta)(6 - tr U), mu = 1 ===
+ N_p*beta = 0.200: erased = False; final nearest crystal = C5; ||U - C5||_F = 0.3332; |grad| = 4.1e-12
+ N_p*beta = 0.300: erased = False; final nearest crystal = C5; ||U - C5||_F = 0.5495; |grad| = 4.2e-13
+ N_p*beta = 0.320: erased = False; final nearest crystal = C5; ||U - C5||_F = 0.6056; |grad| = 4.0e-13
+ N_p*beta = 0.360: erased = False; final nearest crystal = C5; ||U - C5||_F = 0.7571; |grad| = 2.1e-11
+ N_p*beta = 0.380: erased = True; final nearest crystal = I; ||U - C5||_F = 3.1623; |grad| = 1.6e-12
+ N_p*beta = 0.400: erased = True; final nearest crystal = I; ||U - C5||_F = 3.1623; |grad| = 2.2e-12
+ gradient-flow erasure threshold: N_p*beta/mu = 0.379886  ->  beta/mu = 0.094971 for N_p = 4 (v1.1 cubic edge)
+ bias at beta/mu = 0.08 (N_p = 4): ||U - C5||_F = 0.6056  (v1.1: 0.606)
+ saddle-node (local minimum near C5 ceases to exist): N_p*beta/mu ~= 0.37988 (beta/mu = 0.09497 at N_p = 4); there d_F(U*, C5) = 0.9690, min Hessian eig = 3.11e-03
+   N_p = 2: erasure threshold beta/mu = 0.1899 (gradient flow), 0.1899 (saddle-node)
+   N_p = 3: erasure threshold beta/mu = 0.1266 (gradient flow), 0.1266 (saddle-node)
+   N_p = 4: erasure threshold beta/mu = 0.0950 (gradient flow), 0.0950 (saddle-node)
+   N_p = 5: erasure threshold beta/mu = 0.0760 (gradient flow), 0.0760 (saddle-node)
+
+=== Toy B: pentagon of 5 mem links, Wilson term on the 5-gon holonomy, E_disc on every link ===
+ init=single beta/mu=0.10: erased=False, rounded holonomy = C5, ||H - C5||_F = 0.8270
+ init=single beta/mu=0.20: erased=False, rounded holonomy = C5, ||H - C5||_F = 1.6568
+ init=single beta/mu=0.30: erased=False, rounded holonomy = C5, ||H - C5||_F = 2.1475
+ init=single beta/mu=0.40: erased=False, rounded holonomy = C5, ||H - C5||_F = 2.4136
+ init=single: not erased up to beta/mu = 1.0
+ init=spread beta/mu=0.10: erased=False, rounded holonomy = C5, ||H - C5||_F = 0.8270
+ init=spread beta/mu=0.20: erased=False, rounded holonomy = C5, ||H - C5||_F = 1.6568
+ init=spread beta/mu=0.30: erased=False, rounded holonomy = C5, ||H - C5||_F = 2.1475
+ init=spread beta/mu=0.40: erased=False, rounded holonomy = C5, ||H - C5||_F = 2.4136
+ init=spread: not erased up to beta/mu = 1.0
+
+=== plaquettes per edge in the v2.0 quadtree complex (squares, sibling triangles, trapezoids) ===
+ horizontal z=0     N_p = 2: 60 edges
+ horizontal z=0     N_p = 3: 420 edges
+ horizontal z=>0    N_p = 4: 44 edges
+ horizontal z=>0    N_p = 5: 96 edges
+ vertical           N_p = 2: 16 edges
+ vertical           N_p = 3: 88 edges
+ vertical           N_p = 4: 236 edges

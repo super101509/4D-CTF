@@ -1,0 +1,20 @@
+=== (b) Langer unstable rate at a 2-D saddle diag(-a, c) ===
+ underdamped, 20000 random (a, c, gamma, b): max lambda_+(b)/lambda_+(0) = 1.000000  (< 1: Lorentz force slows escape)
+ a=1 c=1 gamma=1: underdamped Lorentz ratio (b=0,.5,1,2,5) = [1.     0.9667 0.8797 0.6614 0.3147]; overdamped Lorentz = [1.     0.8944 0.7071 0.4472 0.1961]; overdamped position-circulation (j=0,.5,1,2,5) = [1.     1.118  1.4142 2.2361 5.099 ]
+ a=1 c=4 gamma=0.2: underdamped Lorentz ratio (b=0,.5,1,2,5) = [1.     0.9781 0.9188 0.7511 0.4037]; overdamped Lorentz = [1.     0.5642 0.3388 0.1847 0.0776]; overdamped position-circulation (j=0,.5,1,2,5) = [1.     1.1926 1.7016 3.217  8.8078]
+ a=2 c=1 gamma=5: underdamped Lorentz ratio (b=0,.5,1,2,5) = [1.     0.9946 0.979  0.9219 0.6749]; overdamped Lorentz = [1.     0.9934 0.9742 0.9065 0.6404]; overdamped position-circulation (j=0,.5,1,2,5) = [1.     1.0792 1.2808 1.8508 3.8642]
+
+=== (c) Langevin MFPT, E = h (x^2-1)^2 + (k/2) y^2, h = 1, k = 2, T = 0.25 (barrier/T = 4), m = 1, gamma = 1 ===
+ b = 0.0: MFPT =   171.75 (fraction escaped 1.000)
+ b = 1.0: MFPT =   180.69 (fraction escaped 1.000)
+ b = 3.0: MFPT =   288.18 (fraction escaped 1.000)
+   Langer prediction ratio lambda_+(b)/lambda_+(0) with saddle diag(-4, 2), gamma=1: 1.0000
+   Langer prediction ratio lambda_+(b)/lambda_+(0) with saddle diag(-4, 2), gamma=1: 0.9391
+   Langer prediction ratio lambda_+(b)/lambda_+(0) with saddle diag(-4, 2), gamma=1: 0.6127
+
+=== (d) volume-matched scaling laws ===
+ gamma~(z) = gamma/m = gamma0*exp(-z*(alpha_gamma + 2*alpha_tau))/tau0**2
+ damping ratio zeta(z) = gamma/(2 sqrt(m k)) = gamma0*exp(-z*(alpha_gamma + alpha_tau))/(2*sqrt(k0)*tau0)
+ natural frequency omega(z) = sqrt(k/m) = sqrt(k0)*exp(-alpha_tau*z)/tau0
+ Pe_gyro(z) := kappa(z)/gamma(z) with kappa(z) = 4^z kappa0: kappa0*exp(alpha_gamma*z)/gamma0
+ homogeneous gamma~ AND level-independent damping ratio  <=> [{alpha_gamma: 0, alpha_tau: 0}]

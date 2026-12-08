@@ -1,0 +1,19 @@
+[A] random permutations: mean total L1 distance vs N (n^2-1)/n
+  n= 4 N=   64: Monte Carlo      239.5   formula      240.0   N^(4/3) =     256.0
+  n= 6 N=  216: Monte Carlo     1259.4   formula     1260.0   N^(4/3) =    1296.0
+  n= 8 N=  512: Monte Carlo     4036.1   formula     4032.0   N^(4/3) =    4096.0
+  n=10 N= 1000: Monte Carlo     9903.3   formula     9900.0   N^(4/3) =   10000.0
+[B] antipodal permutation
+  n= 4 N=    64: sum dist = 384 (1.5 N n = 384); diameter bound T >= 9; packets crossing x = n/2: 32 = N/2; bisection bound T >= N/(2 n^2) = 2.0
+  n= 8 N=   512: sum dist = 6144 (1.5 N n = 6144); diameter bound T >= 21; packets crossing x = n/2: 256 = N/2; bisection bound T >= N/(2 n^2) = 4.0
+  n=16 N=  4096: sum dist = 98304 (1.5 N n = 98304); diameter bound T >= 45; packets crossing x = n/2: 2048 = N/2; bisection bound T >= N/(2 n^2) = 8.0
+  n=32 N= 32768: sum dist = 1572864 (1.5 N n = 1572864); diameter bound T >= 93; packets crossing x = n/2: 16384 = N/2; bisection bound T >= N/(2 n^2) = 16.0
+[C] greedy dimension-order routing (capacity 1 per directed edge per step)
+  n= 4 random   : makespan T =   9 (lower bound   9; T/n = 2.25);  work W = 246 (= sum of distances 246); W / N^(4/3) = 0.961
+  n= 4 antipodal: makespan T =   9 (lower bound   9; T/n = 2.25);  work W = 384 (= sum of distances 384); W / N^(4/3) = 1.500
+  n= 6 random   : makespan T =  12 (lower bound  12; T/n = 2.00);  work W = 1280 (= sum of distances 1280); W / N^(4/3) = 0.988
+  n= 6 antipodal: makespan T =  15 (lower bound  15; T/n = 2.50);  work W = 1944 (= sum of distances 1944); W / N^(4/3) = 1.500
+  n= 8 random   : makespan T =  20 (lower bound  20; T/n = 2.50);  work W = 4064 (= sum of distances 4064); W / N^(4/3) = 0.992
+  n= 8 antipodal: makespan T =  21 (lower bound  21; T/n = 2.62);  work W = 6144 (= sum of distances 6144); W / N^(4/3) = 1.500
+  n=12 random   : makespan T =  29 (lower bound  29; T/n = 2.42);  work W = 20742 (= sum of distances 20742); W / N^(4/3) = 1.000
+  n=12 antipodal: makespan T =  33 (lower bound  33; T/n = 2.75);  work W = 31104 (= sum of distances 31104); W / N^(4/3) = 1.500

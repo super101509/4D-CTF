@@ -1,0 +1,2 @@
+random: samples with Delta4<1: 19029 ; violations: 0 ; max d_F(Q,P0) = 1.110456 (bound 1.110721)
+adversarial: max d_F(Q,P0) over Delta4<1 = 1.110721 (must be < 1.110721)

@@ -1,0 +1,56 @@
+==============================================================================
+(a) kernel of C_skew
+   identity (R-R^T)^T(R-R^T) = 2I - R^2 - R^2^T : max err 2.7e-15
+   rep 1+ + 1- + 4+       (dim of 1-dim isotypic part = 2)
+      uniform                                |supp|=120  |<g^2>|= 60  dim ker=2 (predicted 2)  ker == 1-dim isotypic: True   largest null eigenvalue 5.8e-16  smallest nonzero 1.500
+      random positive tilt                   |supp|=120  |<g^2>|= 60  dim ker=2 (predicted 2)  ker == 1-dim isotypic: True   largest null eigenvalue 2.1e-14  smallest nonzero 87.411
+      Zipf s=1.2 (random order)              |supp|=120  |<g^2>|= 60  dim ker=2 (predicted 2)  ker == 1-dim isotypic: True   largest null eigenvalue 4.4e-16  smallest nonzero 1.250
+      support = involutions (+e)             |supp|= 26  |<g^2>|=  1  dim ker=6 (predicted 6)  ker == 1-dim isotypic: False  largest null eigenvalue 9.2e-31  smallest nonzero nan
+      support = single 3-cycle               |supp|=  1  |<g^2>|=  3  dim ker=4 (predicted 4)  ker == 1-dim isotypic: False  largest null eigenvalue 9.7e-16  smallest nonzero 3.000
+      support = {g: g^2 fixes 5} (48 elts)   |supp|= 48  |<g^2>|= 12  dim ker=3 (predicted 3)  ker == 1-dim isotypic: False  largest null eigenvalue 6.7e-15  smallest nonzero 48.000
+   rep 1+ + 1- + 4-       (dim of 1-dim isotypic part = 2)
+      uniform                                |supp|=120  |<g^2>|= 60  dim ker=2 (predicted 2)  ker == 1-dim isotypic: True   largest null eigenvalue 3.9e-16  smallest nonzero 1.500
+      random positive tilt                   |supp|=120  |<g^2>|= 60  dim ker=2 (predicted 2)  ker == 1-dim isotypic: True   largest null eigenvalue 2.0e-14  smallest nonzero 86.381
+      Zipf s=1.2 (random order)              |supp|=120  |<g^2>|= 60  dim ker=2 (predicted 2)  ker == 1-dim isotypic: True   largest null eigenvalue 1.3e-15  smallest nonzero 0.907
+      support = involutions (+e)             |supp|= 26  |<g^2>|=  1  dim ker=6 (predicted 6)  ker == 1-dim isotypic: False  largest null eigenvalue 7.7e-31  smallest nonzero nan
+      support = single 3-cycle               |supp|=  1  |<g^2>|=  3  dim ker=4 (predicted 4)  ker == 1-dim isotypic: False  largest null eigenvalue 7.4e-16  smallest nonzero 3.000
+      support = {g: g^2 fixes 5} (48 elts)   |supp|= 48  |<g^2>|= 12  dim ker=3 (predicted 3)  ker == 1-dim isotypic: False  largest null eigenvalue 1.0e-14  smallest nonzero 48.000
+   rep 1+ + 1+ + 1+ + 1- + 4+ (dim of 1-dim isotypic part = 4)
+      uniform                                |supp|=120  |<g^2>|= 60  dim ker=4 (predicted 4)  ker == 1-dim isotypic: True   largest null eigenvalue 4.3e-16  smallest nonzero 1.500
+      random positive tilt                   |supp|=120  |<g^2>|= 60  dim ker=4 (predicted 4)  ker == 1-dim isotypic: True   largest null eigenvalue 5.1e-14  smallest nonzero 79.288
+      Zipf s=1.2 (random order)              |supp|=120  |<g^2>|= 60  dim ker=4 (predicted 4)  ker == 1-dim isotypic: True   largest null eigenvalue 1.0e-15  smallest nonzero 1.010
+      support = involutions (+e)             |supp|= 26  |<g^2>|=  1  dim ker=8 (predicted 8)  ker == 1-dim isotypic: False  largest null eigenvalue 9.8e-31  smallest nonzero nan
+      support = single 3-cycle               |supp|=  1  |<g^2>|=  3  dim ker=6 (predicted 6)  ker == 1-dim isotypic: False  largest null eigenvalue 9.1e-16  smallest nonzero 3.000
+      support = {g: g^2 fixes 5} (48 elts)   |supp|= 48  |<g^2>|= 12  dim ker=5 (predicted 5)  ker == 1-dim isotypic: False  largest null eigenvalue 1.2e-14  smallest nonzero 48.000
+   random partial coverage (support = k random elements, positive weights), 20000 trials each:
+      k=  2 : fraction with kernel larger than 1-dim isotypic part = 0.5014
+      k=  3 : fraction with kernel larger than 1-dim isotypic part = 0.2537
+      k=  4 : fraction with kernel larger than 1-dim isotypic part = 0.1153
+      k=  5 : fraction with kernel larger than 1-dim isotypic part = 0.0456
+      k=  8 : fraction with kernel larger than 1-dim isotypic part = 0.0022
+      k= 12 : fraction with kernel larger than 1-dim isotypic part = 0.0001
+      k= 20 : fraction with kernel larger than 1-dim isotypic part = 0.0000
+      k= 40 : fraction with kernel larger than 1-dim isotypic part = 0.0000
+   adversarial: the 48 elements g with g^2(5) = 5 all have squares in Stab_A5(5) = A4; any weights supported there leave e_5-centroid direction of 4+ in the kernel.
+==============================================================================
+(b) det(M^-) M^- = M^+
+   max |det(M^-)M^- - M^+| and |det M^pm - sgn| over 120 elements: 2.2e-15
+   (general fact: for any rep rho with det rho = sgn, det(rho) rho = rho (x) sgn)
+==============================================================================
+(c) cubic moment F3(x) = mean_n (x^T M_n x)^3
+   Sym^3(4+) = 1+ + 2*4+ + 5+ + 6  -> contains 1- ? False
+   4+ : uniform weights  max|F3| over 2000 unit x = 1.851e-01 ;  Zipf(1.2) weights max|F3| = 4.425e-01
+   4- : uniform weights  max|F3| over 2000 unit x = 5.291e-17 ;  Zipf(1.2) weights max|F3| = 2.795e-01
+   two-branch: max |sgn(det M^-_n) M^-_n - M^+_n| = 0.0e+00
+   4+ uniform: max F3 = 0.1875000000, F3 at simplex vertices = 0.1875000000 ; all 40 maximisers within 2.7e-05 of +-vertices
+==============================================================================
+(d) odd-parity Reynolds splitting D_odd
+   1+ + 1- + 4+       det(M_n)<0 <=> g_n odd: True ; eig(D_odd) = [-1.  1.]
+        noise 2 deg (max rotation angle per element): C_skew null eigs [0.00097 0.00115], gap to next 1.495; parity by det sign correct: True; eig(D_odd) = [-0.9997  0.9998]
+        noise 8 deg (max rotation angle per element): C_skew null eigs [0.01547 0.0172 ], gap to next 1.496; parity by det sign correct: True; eig(D_odd) = [-0.996   0.9956]
+   1+ + 1- + 4-       det(M_n)<0 <=> g_n odd: True ; eig(D_odd) = [-1.  1.]
+        noise 2 deg (max rotation angle per element): C_skew null eigs [0.00113 0.00114], gap to next 1.498; parity by det sign correct: True; eig(D_odd) = [-0.9997  0.9997]
+        noise 8 deg (max rotation angle per element): C_skew null eigs [0.01549 0.01895], gap to next 1.484; parity by det sign correct: True; eig(D_odd) = [-0.9958  0.9959]
+   1+ + 1+ + 1+ + 1- + 4+ det(M_n)<0 <=> g_n odd: True ; eig(D_odd) = [-1.  1.  1.  1.]
+        noise 2 deg (max rotation angle per element): C_skew null eigs [0.00092 0.00116 0.00118 0.00135], gap to next 1.495; parity by det sign correct: True; eig(D_odd) = [-0.9998  0.9997  0.9998  0.9998]
+        noise 8 deg (max rotation angle per element): C_skew null eigs [0.01579 0.01829 0.02063 0.02324], gap to next 1.496; parity by det sign correct: True; eig(D_odd) = [-0.9959  0.9953  0.9959  0.9963]

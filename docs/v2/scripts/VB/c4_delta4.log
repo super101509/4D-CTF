@@ -1,0 +1,84 @@
+=== (c) forward bound: min Delta4(exp A) on the sphere ||A||_F = sqrt2*phi vs sin^2(2 phi) ===
+d= 3 phi=0.100000 ( 5.730 deg): min Delta4 = 0.039469502999, sin^2(2phi) = 0.039469502999, margin = -4.51e-16; minimiser angles(deg) [5.7296 5.7296 0.    ]; entries>|0.01| per row max 2
+d= 3 phi=0.300000 (17.189 deg): min Delta4 = 0.318821122762, sin^2(2phi) = 0.318821122762, margin = +5.00e-16; minimiser angles(deg) [17.1887 17.1887  0.    ]; entries>|0.01| per row max 2
+d= 3 phi=0.450000 (25.783 deg): min Delta4 = 0.613601047347, sin^2(2phi) = 0.613601047347, margin = -3.33e-16; minimiser angles(deg) [25.7831 25.7831  0.    ]; entries>|0.01| per row max 2
+d= 3 phi=0.600000 (34.377 deg): min Delta4 = 0.868696857771, sin^2(2phi) = 0.868696857771, margin = -2.22e-16; minimiser angles(deg) [34.3775 34.3775  0.    ]; entries>|0.01| per row max 2
+d= 3 phi=0.684719 (39.232 deg): min Delta4 = 0.959999840879, sin^2(2phi) = 0.959999840879, margin = +1.11e-16; minimiser angles(deg) [39.2315 39.2315  0.    ]; entries>|0.01| per row max 2
+d= 3 phi=0.750000 (42.972 deg): min Delta4 = 0.994996248300, sin^2(2phi) = 0.994996248300, margin = -1.11e-16; minimiser angles(deg) [42.9718 42.9718  0.    ]; entries>|0.01| per row max 2
+d= 3 phi=0.785398 (45.000 deg): min Delta4 = 1.000000000000, sin^2(2phi) = 1.000000000000, margin = +0.00e+00; minimiser angles(deg) [45. 45.  0.]; entries>|0.01| per row max 2
+d= 4 phi=0.100000 ( 5.730 deg): min Delta4 = 0.039469502999, sin^2(2phi) = 0.039469502999, margin = -4.51e-16; minimiser angles(deg) [5.7296 5.7296 0.     0.    ]; entries>|0.01| per row max 2
+d= 4 phi=0.300000 (17.189 deg): min Delta4 = 0.318821122762, sin^2(2phi) = 0.318821122762, margin = +5.55e-17; minimiser angles(deg) [17.1887 17.1887  0.      0.    ]; entries>|0.01| per row max 2
+d= 4 phi=0.450000 (25.783 deg): min Delta4 = 0.613601047347, sin^2(2phi) = 0.613601047347, margin = +1.11e-16; minimiser angles(deg) [25.7831 25.7831  0.      0.    ]; entries>|0.01| per row max 2
+d= 4 phi=0.600000 (34.377 deg): min Delta4 = 0.868696857771, sin^2(2phi) = 0.868696857771, margin = -2.22e-16; minimiser angles(deg) [34.3775 34.3775  0.      0.    ]; entries>|0.01| per row max 2
+d= 4 phi=0.684719 (39.232 deg): min Delta4 = 0.959999840879, sin^2(2phi) = 0.959999840879, margin = +1.11e-16; minimiser angles(deg) [39.2315 39.2315  0.      0.    ]; entries>|0.01| per row max 2
+d= 4 phi=0.750000 (42.972 deg): min Delta4 = 0.994996248300, sin^2(2phi) = 0.994996248300, margin = +3.33e-16; minimiser angles(deg) [42.9718 42.9718  0.      0.    ]; entries>|0.01| per row max 2
+d= 4 phi=0.785398 (45.000 deg): min Delta4 = 1.000000000000, sin^2(2phi) = 1.000000000000, margin = +0.00e+00; minimiser angles(deg) [45. 45.  0.  0.]; entries>|0.01| per row max 2
+d= 5 phi=0.100000 ( 5.730 deg): min Delta4 = 0.039469502999, sin^2(2phi) = 0.039469502999, margin = -4.51e-16; minimiser angles(deg) [5.7296 5.7296 0.     0.    ]; entries>|0.01| per row max 2
+d= 5 phi=0.300000 (17.189 deg): min Delta4 = 0.318821122762, sin^2(2phi) = 0.318821122762, margin = +5.00e-16; minimiser angles(deg) [17.1887 17.1887  0.      0.    ]; entries>|0.01| per row max 2
+d= 5 phi=0.450000 (25.783 deg): min Delta4 = 0.613601047347, sin^2(2phi) = 0.613601047347, margin = +1.11e-16; minimiser angles(deg) [25.7831 25.7831  0.      0.    ]; entries>|0.01| per row max 2
+d= 5 phi=0.600000 (34.377 deg): min Delta4 = 0.868696857771, sin^2(2phi) = 0.868696857771, margin = -2.22e-16; minimiser angles(deg) [34.3775 34.3775  0.      0.    ]; entries>|0.01| per row max 2
+d= 5 phi=0.684719 (39.232 deg): min Delta4 = 0.959999840879, sin^2(2phi) = 0.959999840879, margin = -7.77e-16; minimiser angles(deg) [39.2315 39.2315  0.      0.    ]; entries>|0.01| per row max 2
+d= 5 phi=0.750000 (42.972 deg): min Delta4 = 0.994996248300, sin^2(2phi) = 0.994996248300, margin = -1.11e-16; minimiser angles(deg) [42.9718 42.9718  0.      0.    ]; entries>|0.01| per row max 2
+d= 5 phi=0.785398 (45.000 deg): min Delta4 = 1.000000000000, sin^2(2phi) = 1.000000000000, margin = +0.00e+00; minimiser angles(deg) [45. 45.  0.  0.]; entries>|0.01| per row max 2
+d= 6 phi=0.100000 ( 5.730 deg): min Delta4 = 0.039469502999, sin^2(2phi) = 0.039469502999, margin = -4.51e-16; minimiser angles(deg) [5.7296 5.7296 0.     0.    ]; entries>|0.01| per row max 2
+d= 6 phi=0.300000 (17.189 deg): min Delta4 = 0.318821122762, sin^2(2phi) = 0.318821122762, margin = +5.00e-16; minimiser angles(deg) [17.1887 17.1887  0.      0.    ]; entries>|0.01| per row max 2
+d= 6 phi=0.450000 (25.783 deg): min Delta4 = 0.613601047347, sin^2(2phi) = 0.613601047347, margin = +1.11e-16; minimiser angles(deg) [25.7831 25.7831  0.      0.    ]; entries>|0.01| per row max 2
+d= 6 phi=0.600000 (34.377 deg): min Delta4 = 0.868696857771, sin^2(2phi) = 0.868696857771, margin = -2.22e-16; minimiser angles(deg) [34.3775 34.3775  0.      0.    ]; entries>|0.01| per row max 2
+d= 6 phi=0.684719 (39.232 deg): min Delta4 = 0.959999840879, sin^2(2phi) = 0.959999840879, margin = -7.77e-16; minimiser angles(deg) [39.2315 39.2315  0.      0.    ]; entries>|0.01| per row max 2
+d= 6 phi=0.750000 (42.972 deg): min Delta4 = 0.994996248300, sin^2(2phi) = 0.994996248300, margin = -1.11e-16; minimiser angles(deg) [42.9718 42.9718  0.      0.    ]; entries>|0.01| per row max 2
+d= 6 phi=0.785398 (45.000 deg): min Delta4 = 1.000000000000, sin^2(2phi) = 1.000000000000, margin = +0.00e+00; minimiser angles(deg) [45. 45.  0.  0.]; entries>|0.01| per row max 2
+d= 8 phi=0.100000 ( 5.730 deg): min Delta4 = 0.039469502999, sin^2(2phi) = 0.039469502999, margin = -4.51e-16; minimiser angles(deg) [5.7296 5.7296 0.     0.    ]; entries>|0.01| per row max 2
+d= 8 phi=0.300000 (17.189 deg): min Delta4 = 0.318821122762, sin^2(2phi) = 0.318821122762, margin = +5.00e-16; minimiser angles(deg) [17.1887 17.1887  0.      0.    ]; entries>|0.01| per row max 2
+d= 8 phi=0.450000 (25.783 deg): min Delta4 = 0.613601047347, sin^2(2phi) = 0.613601047347, margin = +1.11e-16; minimiser angles(deg) [25.7831 25.7831  0.      0.    ]; entries>|0.01| per row max 2
+d= 8 phi=0.600000 (34.377 deg): min Delta4 = 0.868696857771, sin^2(2phi) = 0.868696857771, margin = -2.22e-16; minimiser angles(deg) [34.3775 34.3775  0.      0.    ]; entries>|0.01| per row max 2
+d= 8 phi=0.684719 (39.232 deg): min Delta4 = 0.959999840879, sin^2(2phi) = 0.959999840879, margin = +1.11e-16; minimiser angles(deg) [39.2315 39.2315  0.      0.    ]; entries>|0.01| per row max 2
+d= 8 phi=0.750000 (42.972 deg): min Delta4 = 0.994996248300, sin^2(2phi) = 0.994996248300, margin = +7.77e-16; minimiser angles(deg) [42.9718 42.9718  0.      0.    ]; entries>|0.01| per row max 2
+d= 8 phi=0.785398 (45.000 deg): min Delta4 = 1.000000000000, sin^2(2phi) = 1.000000000000, margin = +0.00e+00; minimiser angles(deg) [45. 45.  0.  0.]; entries>|0.01| per row max 2
+d=12 phi=0.100000 ( 5.730 deg): min Delta4 = 0.039469502999, sin^2(2phi) = 0.039469502999, margin = -4.51e-16; minimiser angles(deg) [5.7296 5.7296 0.     0.    ]; entries>|0.01| per row max 2
+d=12 phi=0.300000 (17.189 deg): min Delta4 = 0.318821122762, sin^2(2phi) = 0.318821122762, margin = -1.28e-15; minimiser angles(deg) [17.1887 17.1887  0.      0.    ]; entries>|0.01| per row max 2
+d=12 phi=0.450000 (25.783 deg): min Delta4 = 0.613601047347, sin^2(2phi) = 0.613601047347, margin = -1.67e-15; minimiser angles(deg) [25.7831 25.7831  0.      0.    ]; entries>|0.01| per row max 2
+d=12 phi=0.600000 (34.377 deg): min Delta4 = 0.868696857771, sin^2(2phi) = 0.868696857771, margin = -2.22e-16; minimiser angles(deg) [34.3775 34.3775  0.      0.    ]; entries>|0.01| per row max 2
+d=12 phi=0.684719 (39.232 deg): min Delta4 = 0.959999840879, sin^2(2phi) = 0.959999840879, margin = +9.99e-16; minimiser angles(deg) [39.2315 39.2315  0.      0.    ]; entries>|0.01| per row max 2
+d=12 phi=0.750000 (42.972 deg): min Delta4 = 0.994996248300, sin^2(2phi) = 0.994996248300, margin = -9.99e-16; minimiser angles(deg) [42.9718 42.9718  0.      0.    ]; entries>|0.01| per row max 2
+d=12 phi=0.785398 (45.000 deg): min Delta4 = 1.000000000000, sin^2(2phi) = 1.000000000000, margin = +0.00e+00; minimiser angles(deg) [45. 45.  0.  0.]; entries>|0.01| per row max 2
+d=16 phi=0.100000 ( 5.730 deg): min Delta4 = 0.039469502999, sin^2(2phi) = 0.039469502999, margin = -4.51e-16; minimiser angles(deg) [5.7296 5.7296 0.     0.    ]; entries>|0.01| per row max 2
+d=16 phi=0.300000 (17.189 deg): min Delta4 = 0.318821122762, sin^2(2phi) = 0.318821122762, margin = -1.28e-15; minimiser angles(deg) [17.1887 17.1887  0.      0.    ]; entries>|0.01| per row max 2
+d=16 phi=0.450000 (25.783 deg): min Delta4 = 0.613601047347, sin^2(2phi) = 0.613601047347, margin = +1.11e-16; minimiser angles(deg) [25.7831 25.7831  0.      0.    ]; entries>|0.01| per row max 2
+d=16 phi=0.600000 (34.377 deg): min Delta4 = 0.868696857771, sin^2(2phi) = 0.868696857771, margin = -2.22e-16; minimiser angles(deg) [34.3775 34.3775  0.      0.    ]; entries>|0.01| per row max 2
+d=16 phi=0.684719 (39.232 deg): min Delta4 = 0.959999840879, sin^2(2phi) = 0.959999840879, margin = +9.99e-16; minimiser angles(deg) [39.2315 39.2315  0.      0.    ]; entries>|0.01| per row max 2
+d=16 phi=0.750000 (42.972 deg): min Delta4 = 0.994996248300, sin^2(2phi) = 0.994996248300, margin = -9.99e-16; minimiser angles(deg) [42.9718 42.9718  0.      0.    ]; entries>|0.01| per row max 2
+d=16 phi=0.785398 (45.000 deg): min Delta4 = 1.000000000000, sin^2(2phi) = 1.000000000000, margin = +0.00e+00; minimiser angles(deg) [45. 45.  0.  0.]; entries>|0.01| per row max 2
+overall min margin (c): -1.665e-15   [1s]
+=== (a)/(b): minimise Delta4 subject to phi(Q, chordal-nearest B^+) >= pi/4 ===
+d=3: min Delta4 found with phi_c >= pi/4: 1.000000000 (phi_c = 45.0000 deg; angles of P0^T Q (deg) [45. 45.  0.])
+d=4: min Delta4 found with phi_c >= pi/4: 1.000000000 (phi_c = 45.0000 deg; angles of P0^T Q (deg) [45. 45.  0.  0.])
+d=5: min Delta4 found with phi_c >= pi/4: 1.000000000 (phi_c = 45.0000 deg; angles of P0^T Q (deg) [45. 45.  0.  0.])
+d=6: min Delta4 found with phi_c >= pi/4: 1.000000000 (phi_c = 45.0000 deg; angles of P0^T Q (deg) [45. 45.  0.  0.])
+d=8: min Delta4 found with phi_c >= pi/4: 1.000000000 (phi_c = 45.0000 deg; angles of P0^T Q (deg) [45. 45.  0.  0.])
+exact value at 45-deg coordinate plane: Delta4 = 1.000000000000000   [62s]
+=== (a) random/structured sampling: Delta4<1 => P0 in B^+ and phi<pi/4; forward/reverse bounds ===
+samples 13800 (Delta4<1: 4170); violations: {'a_det': 0, 'a_phi': 0, 'c': 0, 'cmulti': 0, 'e1': 0, 'e2': 0}
+min [Delta4 - sin^2(2phi)] over Delta4<1 samples: -1.887e-15; max Delta4/(2||Q-P||^2) = 0.999999948; max Delta4/d_F^2 = 1.999999896   [64s]
+=== (e) adversarial sup of Delta4/(2||Q-P||_F^2) and Delta4/d_F^2 (P = I, Q = exp A) ===
+d=3 ||A||_F=0.001: max Delta4/(2||Q-I||^2) = 0.999999667, Delta4/d_F^2 at that point = 1.999999251
+d=3 ||A||_F=0.01: max Delta4/(2||Q-I||^2) = 0.999966667, Delta4/d_F^2 at that point = 1.999925001
+d=3 ||A||_F=0.1: max Delta4/(2||Q-I||^2) = 0.996670831, Delta4/d_F^2 at that point = 1.992511241
+d=3 ||A||_F=0.5: max Delta4/(2||Q-I||^2) = 0.919231393, Delta4/d_F^2 at that point = 1.819391748
+d=6 ||A||_F=0.001: max Delta4/(2||Q-I||^2) = 0.999999858, Delta4/d_F^2 at that point = 1.999999677
+d=6 ||A||_F=0.01: max Delta4/(2||Q-I||^2) = 0.999985678, Delta4/d_F^2 at that point = 1.999967581
+d=6 ||A||_F=0.1: max Delta4/(2||Q-I||^2) = 0.998582953, Delta4/d_F^2 at that point = 1.996683993
+d=6 ||A||_F=0.5: max Delta4/(2||Q-I||^2) = 0.965198846, Delta4/d_F^2 at that point = 1.921563090
+d=8 ||A||_F=0.001: max Delta4/(2||Q-I||^2) = 0.999999895, Delta4/d_F^2 at that point = 1.999999753
+d=8 ||A||_F=0.01: max Delta4/(2||Q-I||^2) = 0.999989562, Delta4/d_F^2 at that point = 1.999975858
+d=8 ||A||_F=0.1: max Delta4/(2||Q-I||^2) = 0.998971861, Delta4/d_F^2 at that point = 1.997603869
+d=8 ||A||_F=0.5: max Delta4/(2||Q-I||^2) = 0.974666096, Delta4/d_F^2 at that point = 1.942550216
+coordinate plane theta=0.001: Delta4/d_F^2 = 1.999997333
+coordinate plane theta=0.00357: Delta4/d_F^2 = 1.999966014
+coordinate plane theta=0.01: Delta4/d_F^2 = 1.999733348
+coordinate plane theta=0.1: Delta4/d_F^2 = 1.973475150
+=== (d) numeric consequences ===
+Delta4<=0.960: phi <= 0.684719203 rad = 39.231520 deg, d_F <= 0.968339183; s_crit = sqrt2*phi_crit = 0.987786785 (phi_crit = 40.019425 deg); margin s_crit - d_F = 0.019448
+Delta4<=0.413: phi <= 0.348976535 rad = 19.994883 deg, d_F <= 0.493527349 vs stated 0.493649 = sqrt2*20deg = 0.493653660; theta_max <= phi
+s_opt = 0.533852 -> 0.413 exit implies d_F <= 0.493527 < s_opt: True
+Delta4 = 1 boundary: d_F = sqrt2*pi/4 = 1.110721 = pi/(2 sqrt2)
+[65s]

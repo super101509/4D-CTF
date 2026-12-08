@@ -1,0 +1,49 @@
+==============================================================================
+R1. Haar-sign census, eps=(-1)^(alpha+beta): parents by #children -> [count, #unbalanced]
+  6x6: 1 children: [1, 1], 2 children: [2, 0], 4 children: [11, 0]
+  6x4: 2 children: [2, 0], 4 children: [7, 0]
+  5x7: 1 children: [1, 1], 2 children: [7, 0], 4 children: [9, 0]
+  10x6: 1 children: [1, 1], 2 children: [5, 0], 4 children: [18, 0]
+  12x12: 1 children: [1, 1], 2 children: [2, 0], 4 children: [47, 0]
+  15x15: 1 children: [1, 1], 2 children: [14, 0], 4 children: [70, 0]
+  257x257: 1 children: [8, 8], 2 children: [510, 0], 4 children: [21846, 0]
+  1024x1: 2 children: [1023, 0]
+==============================================================================
+R2. null dimension of the linearised strain operator, T2, +-1 signs vs zero-mean signs
+  6x4 (single-child parents: 0) signs=pm: null dim = 6 (d0 = 6); next singular value 7.22e-01
+  6x4 (single-child parents: 0) signs=zm: null dim = 6 (d0 = 6); next singular value 7.22e-01
+  12x8 (single-child parents: 0) signs=pm: null dim = 6 (d0 = 6); next singular value 4.16e-01
+  12x8 (single-child parents: 0) signs=zm: null dim = 6 (d0 = 6); next singular value 4.16e-01
+  6x6 (single-child parents: 1) signs=pm: null dim = 2 (d0 = 6); next singular value 2.68e-02
+  6x6 (single-child parents: 1) signs=zm: null dim = 6 (d0 = 6); next singular value 7.19e-01
+  10x6 (single-child parents: 1) signs=pm: null dim = 2 (d0 = 6); next singular value 2.12e-02
+  10x6 (single-child parents: 1) signs=zm: null dim = 6 (d0 = 6); next singular value 4.91e-01
+==============================================================================
+R3. Higgs readings on the flat configuration (8x8, K0=(1,2,2), dims 3; lambda = 1)
+  T1: head-literal 7.0000 | head-chain 7.3e-30 | slot-block 2.7e-30 | sector-vertex 2.7e-30
+  T2: head-literal 3.5000 | head-chain 6.9e-30 | slot-block 3.3e-30 | sector-vertex 3.3e-30
+  T3: head-literal 3.5000 | head-chain 7.9e-30 | slot-block 4.2e-30 | sector-vertex 4.2e-30
+==============================================================================
+R4. Betti numbers of the head complexes (open boundary)
+  T1 comp 4x4: V=28, E=80, 2-cells=75: b0=1 (root heads 1), b1=0
+  T1 comp 8x8: V=120, E=400, 2-cells=423: b0=1 (root heads 1), b1=0
+  T1 comp 6x6: V=78, E=240, 2-cells=237: b0=1 (root heads 1), b1=0
+  T1 mem  4x4: V=28, E=68, 2-cells=58: b0=3 (root heads 1), b1=0
+  T1 mem  8x8: V=120, E=320, 2-cells=292: b0=10 (root heads 1), b1=0
+  T1 mem  6x6: V=78, E=186, 2-cells=161: b0=10 (root heads 1), b1=0
+  T2 comp 4x4: V=28, E=80, 2-cells=75: b0=1 (root heads 1), b1=0
+  T2 comp 8x8: V=120, E=400, 2-cells=423: b0=1 (root heads 1), b1=0
+  T2 comp 6x6: V=78, E=240, 2-cells=237: b0=1 (root heads 1), b1=0
+  T2 mem  4x4: V=26, E=68, 2-cells=58: b0=1 (root heads 1), b1=0
+  T2 mem  8x8: V=106, E=308, 2-cells=283: b0=1 (root heads 1), b1=0
+  T2 mem  6x6: V=64, E=174, 2-cells=152: b0=1 (root heads 1), b1=0
+==============================================================================
+R5. exact minimum balanced bisection (MILP, HiGHS), open boundary; |side 1| = floor(V/2).
+    V is odd, so the apex is placed on the larger side (a) and on the smaller side (b) in two
+    separate solves; the balanced optimum is min(a, b).
+  T-A (d0=1, two-slot vertical) L= 4: V=21, MILP (a) 16.000000 [status 0, 0.0s], (b) 19.000000 [status 0, 0.0s], min 16.000000; mid-plane (p+2)L = 16; v1.1 pL = 8
+  T-A (d0=1, two-slot vertical) L= 8: V=85, MILP (a) 40.000000 [status 0, 0.9s], (b) 43.000000 [status 0, 1.4s], min 40.000000; mid-plane (p+2)L = 40; v1.1 pL = 24
+  T-A (d0=1, two-slot vertical) L=16: V=341, MILP (a) 96.000000 [status 0, 5.3s], (b) 99.000000 [status 0, 15.8s], min 96.000000; mid-plane (p+2)L = 96; v1.1 pL = 64
+  T2 (dims 8, K0=(1,2,2)) L=4: MILP (a) 544.000000 [status 0, 0.1s], (b) 664.000000 [status 0, 0.1s], min 544.000000; mid-plane formula (p+2)LD+(2L+2)D_m = 544
+  T2 (dims 8, K0=(1,2,2)) L=8: MILP (a) 1248.000000 [status 0, 0.7s], (b) 1368.000000 [status 0, 1.9s], min 1248.000000; mid-plane formula (p+2)LD+(2L+2)D_m = 1248
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();

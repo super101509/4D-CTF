@@ -1,0 +1,15 @@
+5+ frame, a/c = 1 + sqrt6:
+   1+ + 5+ (5+ block): distinct Delta4 values ['0 = 0.000000000000', '40872/15625 - 4992*sqrt(6)/15625 = 1.833225421058'] with multiplicities [20, 100]
+    mean Delta4 = 6812/3125 - 832*sqrt(6)/3125 = 1.527687850881 ;  floor = mean/4 = 1703/3125 - 208*sqrt(6)/3125 = 0.381921962720
+5+ frame, a/c = 1 - sqrt6:
+   1+ + 5+ (5+ block): distinct Delta4 values ['0 = 0.000000000000', '4992*sqrt(6)/15625 + 40872/15625 = 3.398390578942'] with multiplicities [20, 100]
+    mean Delta4 = 832*sqrt(6)/3125 + 6812/3125 = 2.831992149119 ;  floor = mean/4 = 208*sqrt(6)/3125 + 1703/3125 = 0.707998037280
+4+ frame, a/c = -4 + sqrt5:
+   4+ block: distinct Delta4 values ['0 = 0.000000000000', '3*sqrt(5)/32 + 57/32 = 1.990881372891'] with multiplicities [24, 96]
+    mean Delta4 = 3*sqrt(5)/40 + 57/40 = 1.592705098312 ;  floor = mean/4 = 3*sqrt(5)/160 + 57/160 = 0.398176274578
+    => 4+ (+) 4+ with this frame in both blocks: floor = 3*sqrt(5)/80 + 57/80 = 0.796352549156
+4+ frame, a/c = -4 - sqrt5:
+   4+ block: distinct Delta4 values ['0 = 0.000000000000', '57/32 - 3*sqrt(5)/32 = 1.571618627109'] with multiplicities [24, 96]
+    mean Delta4 = 57/40 - 3*sqrt(5)/40 = 1.257294901688 ;  floor = mean/4 = 57/160 - 3*sqrt(5)/160 = 0.314323725422
+    => 4+ (+) 4+ with this frame in both blocks: floor = 57/80 - 3*sqrt(5)/80 = 0.628647450844
+reference: (3 - sqrt5)/2 = 0.381966011250 ; outline 0.381922 / 0.628647 / 0.600000

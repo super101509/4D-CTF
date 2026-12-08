@@ -1,0 +1,56 @@
+======================================================================================
+A. correctness theorems, independent implementation, randomised frontier/neighbour order
+======================================================================================
+[rho(S5)<B6+ tau=0.75  G(10,14) unif H=8] runs 720: unsound 0, false UNSAT 0, overflow-characterisation violations 0, no-overflow inexact 0, non-shortest 0, latched-set/hop mismatches 0; refined SAT<=>pre-image violations 0; v1.1 rule: pre-image latched 163, of which NOT SAT (t jammed) 47; SAT with overflow 102
+[rho(S5)<B6+ tau=0.75  G(10,14) trans H=8] runs 600: unsound 0, false UNSAT 0, overflow-characterisation violations 0, no-overflow inexact 0, non-shortest 0, latched-set/hop mismatches 0; refined SAT<=>pre-image violations 0; v1.1 rule: pre-image latched 110, of which NOT SAT (t jammed) 24; SAT with overflow 45
+[rho(S5)<B6+ tau=0.75  grid 3x4 unif H=8] runs 320: unsound 0, false UNSAT 0, overflow-characterisation violations 0, no-overflow inexact 0, non-shortest 0, latched-set/hop mismatches 0; refined SAT<=>pre-image violations 0; v1.1 rule: pre-image latched 75, of which NOT SAT (t jammed) 7; SAT with overflow 72
+[rho8(S5)<B8+ tau=0.875 G(9,12) unif H=7] runs 320: unsound 0, false UNSAT 0, overflow-characterisation violations 0, no-overflow inexact 0, non-shortest 0, latched-set/hop mismatches 0; refined SAT<=>pre-image violations 0; v1.1 rule: pre-image latched 62, of which NOT SAT (t jammed) 10; SAT with overflow 37
+[rho(S7)<B8+ tau=0.875  G(8,11) unif H=6] runs 320: unsound 0, false UNSAT 0, overflow-characterisation violations 0, no-overflow inexact 0, non-shortest 0, latched-set/hop mismatches 0; refined SAT<=>pre-image violations 0; v1.1 rule: pre-image latched 80, of which NOT SAT (t jammed) 8; SAT with overflow 43
+TOTAL runs 2280: unsound 0, false UNSAT 0, overflow-char 0, inexact 0, non-shortest 0, latched-set 0, refined-char 0; v1.1-rule masking 96/490
+elapsed 1.6 s
+
+======================================================================================
+B. pendant reduction for switched-off flags (rho(S5) in B6+, K_m = 120, G(8,11), H = 6)
+======================================================================================
+configurations tested 240; reach-set mismatches (semantics BFS vs augmented flags-on BFS): {'both off': 0, 's-return allowed': 0, 't-pass allowed': 0}
+Protocol 1B (K_m=120, refined) on augmented instances vs flag-off semantics, mismatches: {'both off': 0, 's-return allowed': 0, 't-pass allowed': 0}
+instances whose unrestricted reach set at t strictly exceeds the in-domain one: 69/80
+
+======================================================================================
+C. degenerate query s = t (v2.0 D does not exclude it)
+======================================================================================
+  s = t = 0, g_target = I: verdict SAT, chain length 0; in-domain walks (L >= 1, no s-return) ending at t = s: none exist
+  s = t = 0, g_target = (01): verdict UNSAT_IN_DOMAIN, chain length None; in-domain walks (L >= 1, no s-return) ending at t = s: none exist
+
+======================================================================================
+D. readings of the v1.1 K_hom; v1.1 Thm 4.3(3) and Prop 4.4(i)
+======================================================================================
+example (6b), K=4: K_hom(D)=5, K'_hom(D)=1; v1.1 K_hom with t included=5, with t excluded=1
+  v1.1 rule with K_m = (t-excluded v1.1 K_hom) = 1: verdict OVERFLOW_INCOMPLETE, overflow True -> v1.1 Thm 4.3(3) ('K_m >= K_hom => no overflow, exact') fails under the t-excluded reading
+random G(10,14), H=8: K_hom(D) <= v1.1 K_hom (t included) in 120/120; K_hom(D) > v1.1 K_hom (t excluded) in 35/120, and the v1.1 rule with K_m = t-excluded value overflows in 35/35 of them
+v1.1 Prop 4.4(i) 'certifies ABSTAIN/OVERFLOW whenever K_hom > K_m' (K_hom = v1.1, t included): 569 runs with K_m < K_hom; output SAT in 114 (overflow flag set in 88 of them), UNSAT_IN_DOMAIN in 17; no overflow at all in 43
+
+======================================================================================
+E. pigeonhole per instance, T = 1 (rho(S5) in B6+, G(8,11), H = 6, all targets in R_D(t))
+======================================================================================
+(instance, K_m, rule) runs 432; complete (every target of R_D(t) answered SAT) 139; complete although K_m < K_hom(D): 71; although K_m < K'_hom(D): 34
+violations of the per-instance necessary condition |R_D(t)| <= K_m deg(t) (refined): 0; of |R_D(t)| <= K_m (v1.1 rule): 0
+example (6b): K_hom(D) = 5, |R_D(t)| = 5, deg(t) = 5; refined rule with K_m = T = 1 answers 5/5 targets SAT (complete, no overflow)
+
+======================================================================================
+F. hop-asynchronous processing (random global order; hop counters kept for the H bound)
+======================================================================================
+reachable targets, K_m = 120 (no overflow possible): runs 897; async false UNSAT_IN_DOMAIN 33; async SAT 864 of which non-shortest 20; synchronous (hop-by-hop) failures 0
+
+======================================================================================
+G. IF4: explicit UNSAT flip inside Rel
+======================================================================================
+  instance 0: snapshot UNSAT_IN_DOMAIN (no overflow); add edge {s,t} with U_ts = g_target -> live in-domain SAT: True; edge in Rel (s in X, t != s): True; rule verdict: UNSAT_STALE
+
+======================================================================================
+H. R1 base-edge gate readout (v1.1 line 20) on non-simple chains
+======================================================================================
+single-loop lollipops (loop holonomy != I): 296; R1 polar readout == g_target: 0; == shortcut product: 296; involutive holonomy 69 (shortcut read out in 69); middle polar factor symmetric in 296/296
+random G(10,14), H=9, K_m=120: simple chains 114 (R1 exact 114); non-simple chains 134, polar factor alone equal to g_target in 0
+
+elapsed 7.2 s

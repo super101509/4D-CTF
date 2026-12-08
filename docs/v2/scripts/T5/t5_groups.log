@@ -1,0 +1,13 @@
+[A] undirected, inverse labels, no-s-return + absorbed-t: coset method vs BFS on V x S_k
+  k=4: agree 120/120 (SAT instances: 57)
+  k=5: agree 120/120 (SAT instances: 54)
+  k=6: agree 60/60 (SAT instances: 20)
+[B] large k: polynomial coset method (BFS on V x S_k is infeasible)
+  k=20: genuine walk labels accepted 10/10; random S_k targets rejected 10/10; |H_C| = 720000 (6 digits; |S_k| has 19 digits); time 0.12s
+  k=40: genuine walk labels accepted 10/10; random S_k targets rejected 10/10; |H_C| = 1316818944000000 (16 digits; |S_k| has 48 digits); time 0.39s
+  k=64: genuine walk labels accepted 10/10; random S_k targets rejected 10/10; |H_C| = 28016840748633283362816000000 (29 digits; |S_k| has 90 digits); time 4.12s
+[C] directed: SCC coset lemma and the product-of-cosets certificate
+  strongly connected digraphs: walk-label set L(0,w) == t_w H_0 for 397/397 (vertex) pairs
+  general digraphs: product-of-cosets DP over the SCC DAG == BFS label sets for 355/355 vertices
+[D] NP-hardness on layered DAGs: subset-sum -> walk reachability with S_k labels
+  k=129, |<c>| = 6469693230 > max sum: DAG walk reachability == subset-sum on 150/150 instances

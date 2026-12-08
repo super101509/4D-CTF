@@ -1,0 +1,21 @@
+s_crit = 0.987787
+k=1 planes, threshold 0.960            : theta_max/plane = 39.23152 deg; d_F = sqrt(2k)theta = 0.968339; oracle s_crit per plane = 40.01943 deg (ratio 0.9803)
+k=1 planes, threshold 0.960-eps4(d=8)  : theta_max/plane = 39.22739 deg; d_F = sqrt(2k)theta = 0.968237; oracle s_crit per plane = 40.01943 deg (ratio 0.9802)
+k=1 planes, threshold 0.960-eps4(d=16) : theta_max/plane = 39.22568 deg; d_F = sqrt(2k)theta = 0.968195; oracle s_crit per plane = 40.01943 deg (ratio 0.9802)
+k=2 planes, threshold 0.960            : theta_max/plane = 21.92689 deg; d_F = sqrt(2k)theta = 0.765393; oracle s_crit per plane = 28.29801 deg (ratio 0.7749)
+k=2 planes, threshold 0.960-eps4(d=8)  : theta_max/plane = 21.92608 deg; d_F = sqrt(2k)theta = 0.765365; oracle s_crit per plane = 28.29801 deg (ratio 0.7748)
+k=2 planes, threshold 0.960-eps4(d=16) : theta_max/plane = 21.92574 deg; d_F = sqrt(2k)theta = 0.765353; oracle s_crit per plane = 28.29801 deg (ratio 0.7748)
+k=3 planes, threshold 0.960            : theta_max/plane = 17.22495 deg; d_F = sqrt(2k)theta = 0.736395; oracle s_crit per plane = 23.10523 deg (ratio 0.7455)
+k=3 planes, threshold 0.960-eps4(d=8)  : theta_max/plane = 17.22437 deg; d_F = sqrt(2k)theta = 0.736371; oracle s_crit per plane = 23.10523 deg (ratio 0.7455)
+k=3 planes, threshold 0.960-eps4(d=16) : theta_max/plane = 17.22413 deg; d_F = sqrt(2k)theta = 0.736360; oracle s_crit per plane = 23.10523 deg (ratio 0.7455)
+k=4 planes, threshold 0.960            : theta_max/plane = 14.66694 deg; d_F = sqrt(2k)theta = 0.724039; oracle s_crit per plane = 20.00971 deg (ratio 0.7330)
+k=4 planes, threshold 0.960-eps4(d=8)  : theta_max/plane = 14.66646 deg; d_F = sqrt(2k)theta = 0.724015; oracle s_crit per plane = 20.00971 deg (ratio 0.7330)
+k=4 planes, threshold 0.960-eps4(d=16) : theta_max/plane = 14.66627 deg; d_F = sqrt(2k)theta = 0.724006; oracle s_crit per plane = 20.00971 deg (ratio 0.7330)
+k=8 planes, threshold 0.960            : theta_max/plane = 10.13395 deg; d_F = sqrt(2k)theta = 0.707483; oracle s_crit per plane = 14.14900 deg (ratio 0.7162)
+k=8 planes, threshold 0.960-eps4(d=8)  : theta_max/plane = 10.13364 deg; d_F = sqrt(2k)theta = 0.707461; oracle s_crit per plane = 14.14900 deg (ratio 0.7162)
+k=8 planes, threshold 0.960-eps4(d=16) : theta_max/plane = 10.13351 deg; d_F = sqrt(2k)theta = 0.707452; oracle s_crit per plane = 14.14900 deg (ratio 0.7162)
+=== is the coordinate frame the most permissive? min over frames of Delta4(V blockdiag(R(t)^k) V^T) vs k sin^2(2t) ===
+d=6 k=3 t=17.2250 deg: min over frames Delta4 = 0.9600000000; coordinate value k sin^2(2t) = 0.9600000000
+d=8 k=3 t=17.2250 deg: min over frames Delta4 = 0.9600000000; coordinate value k sin^2(2t) = 0.9600000000
+d=8 k=4 t=14.6669 deg: min over frames Delta4 = 0.9600000000; coordinate value k sin^2(2t) = 0.9600000000
+Proof: Delta4(Q) >= sum_j sin^2(2 theta_j) whenever theta_max <= arccos(1/sqrt6) (65.9 deg) -> equality iff coordinate planes.

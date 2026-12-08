@@ -1,0 +1,40 @@
+=== A. Lemma 6.3 reading (R-c): child vector = child's full field (slot 0 (+) slot 1), head doubling
+  300 random configurations (Z = 1..4, base dim 2-3, half with Jensen-aligned rotations): min (4R + H)/S1 = 1.4816 (lemma: >= 1)
+  extremal configuration Z=1: (4R + H)/S1 = 2.000000 (predicted (Z+1)/Z = 2.000000)
+  extremal configuration Z=2: (4R + H)/S1 = 1.500000 (predicted (Z+1)/Z = 1.500000)
+  extremal configuration Z=3: (4R + H)/S1 = 1.333333 (predicted (Z+1)/Z = 1.333333)
+  extremal configuration Z=4: (4R + H)/S1 = 1.250000 (predicted (Z+1)/Z = 1.250000)
+
+=== B. Prop 6.9(iv): unfilled 4-ring, mu_U = 0, lam = 1, alpha = 0 (r0 = 1), c^2 w = 1; L = tr H_gamma
+  d=3: flat curve U_01 = exp(tA): max|E(t)-E(x*)| = 0.0e+00, max|tr H(t) - (d-2+2cos t)| = 4.4e-15 ; |grad L(x*)| = 0.0e+00 ; d^2/dt^2 (E + beta L) at t=0 = -2.0000 * beta
+    beta=+0.10: nudged minimiser tr H_gamma = -1.0000 (x*: 3) ; E(x_beta)-E(x*) = +1.13e-15 ; max strain 8.4e-09 ; max |phi| dev 1.7e-08 ; |grad| 1.7e-08
+    beta=+0.03: nudged minimiser tr H_gamma = -1.0000 (x*: 3) ; E(x_beta)-E(x*) = +1.32e-15 ; max strain 2.0e-08 ; max |phi| dev 1.3e-08 ; |grad| 3.4e-08
+    beta=+0.01: nudged minimiser tr H_gamma = -1.0000 (x*: 3) ; E(x_beta)-E(x*) = +1.03e-15 ; max strain 7.8e-09 ; max |phi| dev 1.6e-08 ; |grad| 3.9e-08
+    beta=-0.10: nudged minimiser tr H_gamma = +3.0000 (x*: 3) ; E(x_beta)-E(x*) = +9.09e-16 ; max strain 6.7e-09 ; max |phi| dev 1.5e-08 ; |grad| 4.9e-08
+  d=4: flat curve U_01 = exp(tA): max|E(t)-E(x*)| = 0.0e+00, max|tr H(t) - (d-2+2cos t)| = 4.2e-15 ; |grad L(x*)| = 0.0e+00 ; d^2/dt^2 (E + beta L) at t=0 = -2.0000 * beta
+    beta=+0.10: nudged minimiser tr H_gamma = -0.0000 (x*: 4) ; E(x_beta)-E(x*) = +4.11e-15 ; max strain 4.2e-08 ; max |phi| dev 2.0e-08 ; |grad| 6.0e-08
+    beta=+0.03: nudged minimiser tr H_gamma = -0.0000 (x*: 4) ; E(x_beta)-E(x*) = +1.18e-15 ; max strain 1.9e-08 ; max |phi| dev 1.9e-08 ; |grad| 6.7e-08
+    beta=+0.01: nudged minimiser tr H_gamma = -0.0000 (x*: 4) ; E(x_beta)-E(x*) = +1.44e-15 ; max strain 2.0e-08 ; max |phi| dev 1.9e-08 ; |grad| 6.8e-08
+    beta=-0.10: nudged minimiser tr H_gamma = +4.0000 (x*: 4) ; E(x_beta)-E(x*) = +6.55e-16 ; max strain 5.4e-09 ; max |phi| dev 1.3e-08 ; |grad| 5.4e-08
+  (for small beta > 0 the minimiser stays on the flat set (E = E(x*), zero strain) but carries a pi-rotation holonomy in the stabiliser SO(d-1):
+   tr H = d-4 for d = 3, 4, independent of beta; for beta < 0 it stays at tr H = d. x* is a critical point of E + beta L with grad L(x*) = 0,
+   but a saddle for every beta > 0; for beta = O(1) the minimiser may also leave the flat set)
+
+=== C. Thm 6.10(b): tightness of the lambda_g/(1+r0^2) term (d = 2 => radial + one tangential block)
+  r0=0.50: lambda_tan = 0.947981 | lower bound 0.800000 | exact-test upper bound 2.250000 | ratio 1.184976 <= (1+r0^2)(1+r0^2 w_max/(2 lam_g)) = 2.812500
+  r0=0.20: lambda_tan = 0.991267 | lower bound 0.961538 | exact-test upper bound 1.200000 | ratio 1.030918 <= (1+r0^2)(1+r0^2 w_max/(2 lam_g)) = 1.248000
+  r0=0.10: lambda_tan = 0.997801 | lower bound 0.990099 | exact-test upper bound 1.050000 | ratio 1.007779 <= (1+r0^2)(1+r0^2 w_max/(2 lam_g)) = 1.060500
+  r0=0.05: lambda_tan = 0.999449 | lower bound 0.997506 | exact-test upper bound 1.012500 | ratio 1.001948 <= (1+r0^2)(1+r0^2 w_max/(2 lam_g)) = 1.015031
+  r0=0.02: lambda_tan = 0.999912 | lower bound 0.999600 | exact-test upper bound 1.002000 | ratio 1.000312 <= (1+r0^2)(1+r0^2 w_max/(2 lam_g)) = 1.002401
+
+=== D. A07: generic non-convex energy without Higgs term, E(y) = -s^2 ln sum_m p_m exp(-|y-u_m|^2/(2 s^2)), modes on S^1
+  p = [0.25 0.25 0.25 0.25]: E(0) - min E = 0.3302 ; E is not quasi-convex (E(0) > E(u_1))
+    T=0.1000: Gibbs P(|y| <= 1/2) = 3.85e-02 ; mode occupancy [0.2498 0.2498 0.2498 0.2498]
+    T=0.0500: Gibbs P(|y| <= 1/2) = 1.17e-02 ; mode occupancy [0.2499 0.2499 0.2499 0.2499]
+    T=0.0200: Gibbs P(|y| <= 1/2) = 2.23e-04 ; mode occupancy [0.25 0.25 0.25 0.25]
+  p = [0.4 0.3 0.2 0.1]: E(0) - min E = 0.3878 ; E is not quasi-convex (E(0) > E(u_1))
+    T=0.1225 (= s^2): Gibbs P(|y| <= 1/2) = 4.61e-02 ; mode occupancy [0.3911 0.2996 0.1999 0.1084]
+    T=0.1000: Gibbs P(|y| <= 1/2) = 3.82e-02 ; mode occupancy [0.4232 0.3041 0.1852 0.0866]
+    T=0.0500: Gibbs P(|y| <= 1/2) = 1.09e-02 ; mode occupancy [0.5791 0.2911 0.1079 0.0217]
+    T=0.0200: Gibbs P(|y| <= 1/2) = 1.83e-04 ; mode occupancy [8.421e-01 1.456e-01 1.220e-02 2.000e-04]
+  Langevin (2000 chains from y = 0, T = 0.05, equal weights): time-averaged blur fraction 0.01142 ; final mode occupancy [0.26  0.25  0.241 0.249] ; MSE predictor = mean of the modes = (0, 0) (100% blurred by construction)

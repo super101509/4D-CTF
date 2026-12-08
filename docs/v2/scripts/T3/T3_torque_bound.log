@@ -1,0 +1,42 @@
+=== Part A: skew identity and Riemannian gradient (finite differences) ===
+max relative error of ||skew(ab^T)||_F^2 = (|a|^2|b|^2-(a.b)^2)/2 over 20000 draws: 4.30e-16
+max relative FD error of <grad_U E, UA> (300 random cases): 1.00e-10
+
+=== Part B: random sampling of torque / ceiling, ceiling = kappa R^2/sqrt2 ===
+100000 draws (d=2..16, |phi| up to 1e6 x R): max torque/ceiling = 0.999999999715, 1 - max = 2.851e-10, max [torque - |Psi_i||Psi_j|/sqrt2] = 2.71e-20
+
+=== Part C: adversarial maximisation of torque/ceiling (L-BFGS over x, y, U = exp(A)) ===
+d=2: best ratio found 0.999999957 (<1) at |x|=5.78e+03, |y|=4.21e+03
+d=3: best ratio found 0.999996882 (<1) at |x|=606, |y|=533
+d=4: best ratio found 0.999997466 (<1) at |x|=712, |y|=569
+d=8: best ratio found 0.999996763 (<1) at |x|=635, |y|=501
+explicit maximising family x = t e1, y = t e2, U = I: ratio = t^2/(R^2+t^2):
+   t=1: ratio=0.5000000000, t^2/(1+t^2)=0.5000000000
+   t=10: ratio=0.9900990099, t^2/(1+t^2)=0.9900990099
+   t=100: ratio=0.9999000100, t^2/(1+t^2)=0.9999000100
+   t=10000: ratio=0.9999999900, t^2/(1+t^2)=0.9999999900
+
+=== Part D: ceilings per level (c^2=1, w0=0.1, R0=1, mu=8; outline calibration 0.0125) ===
+z=0: horizontal eps_max=0.012500 (outline formula 0.012500); vertical slot-0 (w_perp(z_P)/4, R_zc) 0.012500; with w_perp(z_c)/4: 0.003125; with R_zP on both: 0.003125
+z=1: horizontal eps_max=0.012500 (outline formula 0.012500); vertical slot-0 (w_perp(z_P)/4, R_zc) 0.012500; with w_perp(z_c)/4: 0.003125; with R_zP on both: 0.003125
+z=2: horizontal eps_max=0.012500 (outline formula 0.012500); vertical slot-0 (w_perp(z_P)/4, R_zc) 0.012500; with w_perp(z_c)/4: 0.003125; with R_zP on both: 0.003125
+z=3: horizontal eps_max=0.012500 (outline formula 0.012500); vertical slot-0 (w_perp(z_P)/4, R_zc) 0.012500; with w_perp(z_c)/4: 0.003125; with R_zP on both: 0.003125
+z=4: horizontal eps_max=0.012500 (outline formula 0.012500); vertical slot-0 (w_perp(z_P)/4, R_zc) 0.012500; with w_perp(z_c)/4: 0.003125; with R_zP on both: 0.003125
+z=5: horizontal eps_max=0.012500 (outline formula 0.012500); vertical slot-0 (w_perp(z_P)/4, R_zc) 0.012500; with w_perp(z_c)/4: 0.003125; with R_zP on both: 0.003125
+z=6: horizontal eps_max=0.012500 (outline formula 0.012500); vertical slot-0 (w_perp(z_P)/4, R_zc) 0.012500; with w_perp(z_c)/4: 0.003125; with R_zP on both: 0.003125
+
+=== Part E: Slot-1 links WITHOUT 5A ===
+reading S (parent slot-1 saturated, dynamical), d=2: sup torque/slot0-ceiling found = 1.749999 (theory sup 7/4 = 1.75, not attained)
+reading S (parent slot-1 saturated, dynamical), d=3: sup torque/slot0-ceiling found = 1.749975 (theory sup 7/4 = 1.75, not attained)
+reading S (parent slot-1 saturated, dynamical), d=4: sup torque/slot0-ceiling found = 1.749967 (theory sup 7/4 = 1.75, not attained)
+reading U (parent slot-1 unsaturated, dynamical), |y_P|=1: torque/slot0-ceiling = 0.2500 (unbounded, ~|y_P|/R)
+reading U (parent slot-1 unsaturated, dynamical), |y_P|=10: torque/slot0-ceiling = 9.2500 (unbounded, ~|y_P|/R)
+reading U (parent slot-1 unsaturated, dynamical), |y_P|=100: torque/slot0-ceiling = 99.2500 (unbounded, ~|y_P|/R)
+reading U (parent slot-1 unsaturated, dynamical), |y_P|=1000: torque/slot0-ceiling = 999.2500 (unbounded, ~|y_P|/R)
+
+=== Part F: several heads ===
+whole-vector saturation, K=2..4 heads: max per-head torque/ceiling = 0.944476, max SUM over heads of torque/ceiling = 0.999873 (joint budget < 1)
+per-head saturation: max per-head torque/ceiling = 0.999999695321, 1 - max = 3.047e-07
+
+=== Part G: a link in several terms; double counting of an undirected edge ===
+directional derivative, single term 0.2797548377; both orientations 0.5595096755; ratio 2.00000000

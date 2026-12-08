@@ -1,0 +1,9 @@
+(1) U^(n) == R_1...R_n : violations 0/2000
+(2) reverse edge, left update R_n^T U_uv keeps U_uv == U_vu^T : violations 0/2000; look-alike right update U_uv R_n^T : violations 1966/2000
+    example R1=(01), R2=(12): (R1 R2)^T == R2^T R1^T: True; == R1^T R2^T (look-alike): False
+(3) slot frame == product along its pointer chain: violations 0/52115; two-hop s->u->t equals B A: True, equals A B: False; reversed walk == transpose: True
+(4) path product B A == R3R4R1R2: True; == R1R2R3R4: False; == R4R3R2R1: False
+(5) holonomy: conjugation under base change, inversion under reversal, base-point-free M(I,hol): violations 0/500
+(6) gauge with root fixed at I and g_target -> g_t g_target g_s^T: violations 0; if the root is also transformed: target-test violations 3651
+    rho(S5)-valued gauge keeps labels in rho(S5): 300/300; B6+ sign-flip gauge diag(-1,-1,1,1,1,1) maps 120/120 labels out of rho(S5)
+(7) right-action product != left-action product in 964/1000 random S5 words (lengths 2-5)

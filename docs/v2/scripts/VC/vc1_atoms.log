@@ -1,0 +1,37 @@
+number of subgroups of S5: 156
+number of conjugacy classes of subgroups: 19
+orders of class representatives: [120, 60, 24, 20, 12, 12, 10, 8, 6, 6, 6, 5, 4, 4, 4, 3, 2, 2, 1]
+
+All Ind_H^G chi (chi : H -> {+-1}) with [G:H] <= 16:
+  |H|=120  [G:H]= 1  chi=trivial  Ind = 1+                (explicit matrices: err 0.0e+00)
+  |H|=120  [G:H]= 1  chi=sign-like  Ind = 1-                (explicit matrices: err 0.0e+00)
+  |H|= 60  [G:H]= 2  chi=trivial  Ind = 1+ + 1-           (explicit matrices: err 0.0e+00)
+  |H|= 24  [G:H]= 5  chi=trivial  Ind = 1+ + 4+           (explicit matrices: err 0.0e+00)
+  |H|= 24  [G:H]= 5  chi=sign-like  Ind = 1- + 4-           (explicit matrices: err 0.0e+00)
+  |H|= 20  [G:H]= 6  chi=trivial  Ind = 1+ + 5-           (explicit matrices: err 0.0e+00)
+  |H|= 20  [G:H]= 6  chi=sign-like  Ind = 1- + 5+           (explicit matrices: err 0.0e+00)
+  |H|= 12  [G:H]=10  chi=trivial  Ind = 1+ + 4+ + 5+      (explicit matrices: err 0.0e+00)
+  |H|= 12  [G:H]=10  chi=sign-like  Ind = 4- + 6            (explicit matrices: err 0.0e+00)
+  |H|= 12  [G:H]=10  chi=sign-like  Ind = 4+ + 6            (explicit matrices: err 0.0e+00)
+  |H|= 12  [G:H]=10  chi=sign-like  Ind = 1- + 4- + 5-      (explicit matrices: err 0.0e+00)
+  |H|= 12  [G:H]=10  chi=trivial  Ind = 1+ + 1- + 4+ + 4-  (explicit matrices: err 0.0e+00)
+  |H|= 10  [G:H]=12  chi=trivial  Ind = 1+ + 1- + 5+ + 5-  (explicit matrices: err 0.0e+00)
+  |H|= 10  [G:H]=12  chi=sign-like  Ind = 2*6               (explicit matrices: err 0.0e+00)
+  |H|=  8  [G:H]=15  chi=trivial  Ind = 1+ + 4+ + 5+ + 5-  (explicit matrices: err 0.0e+00)
+  |H|=  8  [G:H]=15  chi=sign-like  Ind = 4- + 5- + 6       (explicit matrices: err 0.0e+00)
+  |H|=  8  [G:H]=15  chi=sign-like  Ind = 4+ + 5+ + 6       (explicit matrices: err 0.0e+00)
+  |H|=  8  [G:H]=15  chi=sign-like  Ind = 1- + 4- + 5+ + 5-  (explicit matrices: err 0.0e+00)
+
+Atoms of degree <= 8 (distinct isomorphism classes): 7
+   degree 1 : 1+           (|H| = 120)
+   degree 1 : 1-           (|H| = 120)
+   degree 2 : 1+ + 1-      (|H| = 60)
+   degree 5 : 1+ + 4+      (|H| = 24)
+   degree 5 : 1- + 4-      (|H| = 24)
+   degree 6 : 1+ + 5-      (|H| = 20)
+   degree 6 : 1- + 5+      (|H| = 20)
+outline list matches: True
+
+Sylow-5 action character on classes ['e', '(12)', '(12)(34)', '(123)', '(123)(45)', '(1234)', '(12345)'] = [np.float64(6.0), np.float64(0.0), np.float64(2.0), np.float64(0.0), np.float64(0.0), np.float64(2.0), np.float64(1.0)] -> 1+ + 5-
+5+ (our label) has character 1 on a transposition; 5- has -1
+Ind_{F20}(sgn|F20) = 1- + 5+

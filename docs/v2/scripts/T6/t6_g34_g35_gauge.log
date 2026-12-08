@@ -1,0 +1,52 @@
+=== A. block decomposition at the flat vacuum (pyramid L=4, all z=0 soft-pinned, d=4)
+  full Hessian dim 372 ; union of blocks dim 372 ; max |sorted eigenvalue difference| = 1.07e-13
+  lam_min: full 0.4345076780 | radial 2.710947 | tangential 0.4345076780 | so(d-1) 0.5714285714 (lam_g = 0.5714285714)
+
+=== B. dim ker Hess (mu_U = 0, beta > 0 on all listed plaquettes) vs (6.5) + b1*C(d-1,2)
+  complex                                  d   V  |E|  |P|  b1  nullity  (6.5)+b1*C(d-1,2)
+  chain V=6 (tree)                         3    6    5    0   0      17       17
+  chain V=6 (tree)                         4    6    5    0   0      33       33
+  4-ring unfilled (b1=1)                   3    4    4    0   1      12       12
+  4-ring unfilled (b1=1)                   4    4    4    0   1      24       24
+  4-ring filled                            3    4    4    1   0      11       11
+  4-ring filled                            4    4    4    1   0      21       21
+  open 3x3 grid filled                     3    9   12    4   0      26       26
+  open 3x3 grid filled                     4    9   12    4   0      51       51
+  periodic 3x3 torus filled                3    9   18    9   2      28       28
+  periodic 3x3 torus filled                4    9   18    9   2      57       57
+  periodic 4x4 torus filled                3   16   32   16   2      49       49
+  periodic 4x4 torus filled                4   16   32   16   2      99       99
+  periodic pyramid [6, 3]                  3   45  126  117   2     136      136
+  periodic pyramid [6, 3]                  4   45  126  117   2     273      273
+  periodic pyramid [6, 3] + apex cone      3   46  135  135   0     137      137
+  periodic pyramid [6, 3] + apex cone      4   46  135  135   0     273      273
+  4x4 torus, d=4, mu_U=2.4: #zero eigenvalues = 3 (expected d-1 = 3 global rotations), smallest nonzero = 0.433189, #eigenvalues equal to lam_g (+-1e-9) = 51
+  periodic pyramid L=12 layers [12, 6, 3]: b1 = 2 ; with apex cone: b1 = 0
+  periodic pyramid L=24 layers [24, 12, 6, 3]: b1 = 2 ; with apex cone: b1 = 0
+  open pyramid (v1.1 Def 3.1) L=4: b1 = 0
+  open pyramid (v1.1 Def 3.1) L=8: b1 = 0
+  open pyramid (v1.1 Def 3.1) L=16: b1 = 0
+
+=== C. test-vector upper bound  lam_min <= lam_g*mu1/(r0^2/2 + mu1), mu1 = Dirichlet eigenvalue of the graph Laplacian
+  chain, d=3, one end hard-pinned (mu1 = 2-2cos(pi/(2V-1)))
+    V=  2: lam_min = 3.277062e-01  <=  bound 3.809524e-01   (ratio 0.860)  V^2*lam_min = 1.3108
+    V=  4: lam_min = 9.648590e-02  <=  bound 1.621323e-01   (ratio 0.595)  V^2*lam_min = 1.5438
+    V=  8: lam_min = 2.286449e-02  <=  bound 4.593333e-02   (ratio 0.498)  V^2*lam_min = 1.4633
+    V= 16: lam_min = 5.448247e-03  <=  bound 1.149143e-02   (ratio 0.474)  V^2*lam_min = 1.3948
+    V= 32: lam_min = 1.324515e-03  <=  bound 2.827265e-03   (ratio 0.468)  V^2*lam_min = 1.3563
+    V= 64: lam_min = 3.262520e-04  <=  bound 6.984430e-04   (ratio 0.467)  V^2*lam_min = 1.3363
+  b_rg=2 pyramid (v1.1 Def 3.1, w=beta=4^z), one z=0 site soft-pinned (kappa=1): tangential block lam_min vs bounds
+    L=  4 V=    21: lam_min = 2.640e-02 <= Dirichlet bound 9.805e-02 <= constant-test bound 1.319e-01 ;  V*lam_min = 0.554
+    L=  8 V=    85: lam_min = 5.898e-03 <= Dirichlet bound 2.157e-02 <= constant-test bound 3.810e-02 ;  V*lam_min = 0.501
+    L= 16 V=   341: lam_min = 1.380e-03 <= Dirichlet bound 4.684e-03 <= constant-test bound 9.909e-03 ;  V*lam_min = 0.471
+    L= 32 V=  1365: lam_min = 3.302e-04 <= Dirichlet bound 1.048e-03 <= constant-test bound 2.503e-03 ;  V*lam_min = 0.451
+    L= 64 V=  5461: lam_min = 7.990e-05 <= Dirichlet bound 2.405e-04 <= constant-test bound 6.273e-04 ;  V*lam_min = 0.436
+
+=== D. full quadtree pyramid, all z=0 sites soft-pinned: lam_min vs  min(kappa/2, c2 w_perp_min/2, lam_g/(1+r0^2))
+  kappa=1.00: bound 0.2857 ; lam_min(L=4..64) = 0.4345 0.4123 0.4006 0.3940 0.3900
+  kappa=0.05: bound 0.0250 ; lam_min(L=4..64) = 0.0379 0.0374 0.0373 0.0372 0.0372
+  unit weights w=beta=1, kappa=1: bound 0.2857 ; lam_min = 0.4293 0.4001 0.3821 0.3702 0.3618
+  200 random weightings (L=8, w_perp>=1, kappa=1, lam_g'>=lam_g): min lam_min/bound = 1.2450 (>= 1 required)
+
+=== E. 4x4 torus: connection with all plaquette holonomies = I but non-trivial x-cycle holonomy
+  max_p |H_p - I| = 2.95e-17 ; |holonomy(x-cycle) - I| = 0.9699  (pure gauge would give 0)

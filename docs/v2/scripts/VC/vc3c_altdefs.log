@@ -1,0 +1,3 @@
+1+ + 5+      d=6 : (i) mean D4 = 1.527688  (ii) mean D4/d = 0.254615  (iii) min_Q max_g D4/4 ~ 0.458306 (best of 12 starts)  (iv) mean_{g!=e} D4/4 = 0.385131   [outline: mean_g D4/4 = 0.381922]
+1+ + 1- + 6  d=8 : (i) mean D4 = 2.400000  (ii) mean D4/d = 0.300000  (iii) min_Q max_g D4/4 ~ 0.742161 (best of 6 starts)  (iv) mean_{g!=e} D4/4 = 0.605042   [outline: mean_g D4/4 = 0.600000]
+2*4+         d=8 : (i) mean D4 = 2.514590  (ii) mean D4/d = 0.314324  (iii) min_Q max_g D4/4 ~ 0.785840 (best of 6 starts)  (iv) mean_{g!=e} D4/4 = 0.633930   [outline: mean_g D4/4 = 0.628647]

@@ -1,0 +1,31 @@
+=== D1: skew-symmetry of G(U) and the dissipation identity along the vector field ===
+  gyro scale s=   0.0: max ||G+G^T|| = 0.0e+00; max rel.err |dL/dt(FD) - formula| = 5.80e-11 over 5 random states (formula independent of s)
+  gyro scale s=   1.0: max ||G+G^T|| = 0.0e+00; max rel.err |dL/dt(FD) - formula| = 3.66e-11 over 5 random states (formula independent of s)
+  gyro scale s=  10.0: max ||G+G^T|| = 0.0e+00; max rel.err |dL/dt(FD) - formula| = 3.66e-11 over 5 random states (formula independent of s)
+  gyro scale s= 100.0: max ||G+G^T|| = 0.0e+00; max rel.err |dL/dt(FD) - formula| = 5.80e-11 over 5 random states (formula independent of s)
+=== D2: equilibrium (local minimum of E) ===
+  Armijo descent: 712 iterations, |grad E| = 9.87e-08; after Newton polish |grad E| = 1.06e-15; E* = 3.4800000000
+  s=   0.0: |vector field at x*| = 8.34e-16  (equilibria independent of G)
+  s=   1.0: |vector field at x*| = 8.34e-16  (equilibria independent of G)
+  s= 100.0: |vector field at x*| = 8.34e-16  (equilibria independent of G)
+=== D3: linearisation at the minimum and at the saddle (phi=0, q=logit p0=0, U=I) ===
+ gyro scale s=0.0: |field at saddle| = 0.0e+00
+  minimum: dim 416, |lambda|max 2.68; zero eigenvalues 51; nonzero: max Re -3.7500e-02, min|Re| 3.7500e-02, #Re>0 0, #(|Re|<1e-6 scale) 0; max|Im| 2.68; Lyapunov-identity rel. residual 1.4e-11
+  saddle : dim 416, |lambda|max 2.19; zero eigenvalues 51; nonzero: max Re +7.5692e-01, min|Re| 3.7500e-02, #Re>0 6, #(|Re|<1e-6 scale) 0; max|Im| 2.19; Lyapunov-identity rel. residual 0.0e+00
+ gyro scale s=1.0: |field at saddle| = 0.0e+00
+  minimum: dim 416, |lambda|max 5.76; zero eigenvalues 51; nonzero: max Re -1.1066e-02, min|Re| 1.1066e-02, #Re>0 0, #(|Re|<1e-6 scale) 0; max|Im| 5.76; Lyapunov-identity rel. residual 1.4e-11
+  saddle : dim 416, |lambda|max 5.54; zero eigenvalues 51; nonzero: max Re +4.2064e-01, min|Re| 6.2177e-03, #Re>0 6, #(|Re|<1e-6 scale) 0; max|Im| 5.54; Lyapunov-identity rel. residual 0.0e+00
+ gyro scale s=10.0: |field at saddle| = 0.0e+00
+  minimum: dim 416, |lambda|max 52; zero eigenvalues 51; nonzero: max Re -1.4702e-04, min|Re| 1.4702e-04, #Re>0 0, #(|Re|<1e-6 scale) 0; max|Im| 52; Lyapunov-identity rel. residual 1.4e-11
+  saddle : dim 416, |lambda|max 51.7; zero eigenvalues 51; nonzero: max Re +5.2092e-02, min|Re| 7.4227e-05, #Re>0 6, #(|Re|<1e-6 scale) 0; max|Im| 51.7; Lyapunov-identity rel. residual 0.0e+00
+ gyro scale s=100.0: |field at saddle| = 0.0e+00
+  minimum: dim 416, |lambda|max 519; zero eigenvalues 53; nonzero: max Re -1.4752e-06, min|Re| 1.4752e-06, #Re>0 0, #(|Re|<1e-6 scale) 42; max|Im| 519; Lyapunov-identity rel. residual 1.4e-11
+  saddle : dim 416, |lambda|max 516; zero eigenvalues 51; nonzero: max Re +5.2585e-03, min|Re| 7.4374e-07, #Re>0 6, #(|Re|<1e-6 scale) 78; max|Im| 516; Lyapunov-identity rel. residual 0.0e+00
+=== D4: J != 0 (q, U frozen at the minimum; RK4, h = 0.01) ===
+  constant J (|J| = 4.589): max per-step change of L_J = L - J.phi = -2.29e-04 (< 0: L_J decreases at every step); L itself increases in 2188 of 6000 steps, max increase 3.840e-02
+  periodic J = 0.05 J0 cos(1.3 t): stroboscopic |x(t+T)-x(t)| after 10/60/119 periods = 1.24e+00 / 4.72e-02 / 5.03e-03; over the last period L ranges in [3.539820, 3.547867]
+  periodic J = 1.0 J0 cos(1.3 t): stroboscopic |x(t+T)-x(t)| after 10/60/119 periods = 2.56e+00 / 1.77e+00 / 1.16e+00; over the last period L ranges in [22.126329, 24.966118]
+  feedback J = k v on all velocity components: first crossing at k_c = 0.200005; crossing eigenvalue +1.04e-14 +0.0033 i
+  feedback J = k v on one comp site (3 components): first crossing at k_c = 1.119116; crossing eigenvalue +3.00e-15 +4.3685 i
+  feedback J = k v on one mem site (3 components): first crossing at k_c = 0.992892; crossing eigenvalue +1.11e-15 +2.0458 i
+runtime 98.3 s

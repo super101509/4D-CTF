@@ -1,0 +1,37 @@
+=== Part A: one-endpoint and pair Hessians at aligned equilibria vs closed forms ===
+max |eig(FD one-endpoint Hessian) - closed form| / k_ang over 150 cases: 4.870e-08
+max |FD Hessian - Gauss-Newton c^2 w DPsi^2| / k_ang (aligned): 3.988e-08
+max |eig(FD pair Hessian) - {0, 2k_ang, 2k_rad}| / k_ang: 4.983e-08
+max relative error of the angle stiffness k_ang r^2: 8.347e-10
+max relative error of the U-side Hessian c^2 w |A Psi|^2: 4.231e-10
+off-equilibrium example: |FD Hessian - GN| / |GN| = 0.330 (nonzero)
+
+=== Part B: level scaling, w(z)=4^z w0, R_z=2^-z R0 (per c^2; w0=0.1, R0=1) ===
+r = |phi| = 0.1
+  z=0: k_ang=9.900990e-02 (outline form 9.900990e-02, limit w0R0^2/r^2=1.0000e+01)  k_rad=9.705901e-02 (outline form 9.705901e-02, 16^-z w0R0^6/r^6=1.0000e+05)  unsaturated 4^z w0=1.0000e-01  omega_ang=sqrt(k_ang/m)=3.1466e-01  omega_rad=3.1154e-01
+  z=1: k_ang=3.846154e-01 (outline form 3.846154e-01, limit w0R0^2/r^2=1.0000e+01)  k_rad=3.555985e-01 (outline form 3.555985e-01, 16^-z w0R0^6/r^6=6.2500e+03)  unsaturated 4^z w0=4.0000e-01  omega_ang=sqrt(k_ang/m)=3.1009e-01  omega_rad=2.9816e-01
+  z=2: k_ang=1.379310e+00 (outline form 1.379310e+00, limit w0R0^2/r^2=1.0000e+01)  k_rad=1.025052e+00 (outline form 1.025052e+00, 16^-z w0R0^6/r^6=3.9062e+02)  unsaturated 4^z w0=1.6000e+00  omega_ang=sqrt(k_ang/m)=2.9361e-01  omega_rad=2.5311e-01
+  z=3: k_ang=3.902439e+00 (outline form 3.902439e+00, limit w0R0^2/r^2=1.0000e+01)  k_rad=1.450937e+00 (outline form 1.450937e+00, 16^-z w0R0^6/r^6=2.4414e+01)  unsaturated 4^z w0=6.4000e+00  omega_ang=sqrt(k_ang/m)=2.4693e-01  omega_rad=1.5057e-01
+  z=4: k_ang=7.191011e+00 (outline form 7.191011e+00, limit w0R0^2/r^2=1.0000e+01)  k_rad=5.674008e-01 (outline form 5.674008e-01, 16^-z w0R0^6/r^6=1.5259e+00)  unsaturated 4^z w0=2.5600e+01  omega_ang=sqrt(k_ang/m)=1.6760e-01  omega_rad=4.7079e-02
+  z=5: k_ang=9.110320e+00 (outline form 9.110320e+00, limit w0R0^2/r^2=1.0000e+01)  k_rad=7.211092e-02 (outline form 7.211092e-02, 16^-z w0R0^6/r^6=9.5367e-02)  unsaturated 4^z w0=1.0240e+02  omega_ang=sqrt(k_ang/m)=9.4323e-02  omega_rad=8.3917e-03
+  z=6: k_ang=9.761678e+00 (outline form 9.761678e+00, limit w0R0^2/r^2=1.0000e+01)  k_rad=5.544387e-03 (outline form 5.544387e-03, 16^-z w0R0^6/r^6=5.9605e-03)  unsaturated 4^z w0=4.0960e+02  omega_ang=sqrt(k_ang/m)=4.8818e-02  omega_rad=1.1634e-03
+r = |phi| = 1.0
+  z=0: k_ang=5.000000e-02 (outline form 5.000000e-02, limit w0R0^2/r^2=1.0000e-01)  k_rad=1.250000e-02 (outline form 1.250000e-02, 16^-z w0R0^6/r^6=1.0000e-01)  unsaturated 4^z w0=1.0000e-01  omega_ang=sqrt(k_ang/m)=2.2361e-01  omega_rad=1.1180e-01
+  z=1: k_ang=8.000000e-02 (outline form 8.000000e-02, limit w0R0^2/r^2=1.0000e-01)  k_rad=3.200000e-03 (outline form 3.200000e-03, 16^-z w0R0^6/r^6=6.2500e-03)  unsaturated 4^z w0=4.0000e-01  omega_ang=sqrt(k_ang/m)=1.4142e-01  omega_rad=2.8284e-02
+  z=2: k_ang=9.411765e-02 (outline form 9.411765e-02, limit w0R0^2/r^2=1.0000e-01)  k_rad=3.256666e-04 (outline form 3.256666e-04, 16^-z w0R0^6/r^6=3.9063e-04)  unsaturated 4^z w0=1.6000e+00  omega_ang=sqrt(k_ang/m)=7.6696e-02  omega_rad=4.5116e-03
+  z=3: k_ang=9.846154e-02 (outline form 9.846154e-02, limit w0R0^2/r^2=1.0000e-01)  k_rad=2.330451e-05 (outline form 2.330451e-05, 16^-z w0R0^6/r^6=2.4414e-05)  unsaturated 4^z w0=6.4000e+00  omega_ang=sqrt(k_ang/m)=3.9223e-02  omega_rad=6.0343e-04
+  z=4: k_ang=9.961089e-02 (outline form 9.961089e-02, limit w0R0^2/r^2=1.0000e-01)  k_rad=1.508136e-06 (outline form 1.508136e-06, 16^-z w0R0^6/r^6=1.5259e-06)  unsaturated 4^z w0=2.5600e+01  omega_ang=sqrt(k_ang/m)=1.9726e-02  omega_rad=7.6754e-05
+  z=5: k_ang=9.990244e-02 (outline form 9.990244e-02, limit w0R0^2/r^2=1.0000e-01)  k_rad=9.508858e-08 (outline form 9.508858e-08, 16^-z w0R0^6/r^6=9.5367e-08)  unsaturated 4^z w0=1.0240e+02  omega_ang=sqrt(k_ang/m)=9.8773e-03  omega_rad=9.6364e-06
+  z=6: k_ang=9.997559e-02 (outline form 9.997559e-02, limit w0R0^2/r^2=1.0000e-01)  k_rad=5.956101e-09 (outline form 5.956101e-09, 16^-z w0R0^6/r^6=5.9605e-09)  unsaturated 4^z w0=4.0960e+02  omega_ang=sqrt(k_ang/m)=4.9405e-03  omega_rad=1.2059e-06
+
+=== Part C: arithmetic of v2.0 numbers (D.3, §7, IF5) ===
+eps_prov = 0.48960496; s_-(0.0125) = 0.00883976; pi/sqrt2 = 2.221441
+eps_prov / 0.0125 = 39.1684;  eps_prov / 0.0166 = 29.4943;  eps_prov / 14.83 = 0.033014;  eps_prov / 29.49 = 0.016602
+0.5 / 0.0166 = 30.1205;  0.5/14.83 = 0.033715
+lambda=1.0, r0=1.0, F_max=1.0: r_bound=1.324718; linear region r_bound <= R_z holds for z <= log2(R0/r_bound) = -0.406 (R0=1), 2.594 (R0=8), 5.594 (R0=64)
+lambda=1.0, r0=1.0, F_max=0.1: r_bound=1.046681; linear region r_bound <= R_z holds for z <= log2(R0/r_bound) = -0.066 (R0=1), 2.934 (R0=8), 5.934 (R0=64)
+lambda=4.0, r0=1.0, F_max=1.0: r_bound=1.107160; linear region r_bound <= R_z holds for z <= log2(R0/r_bound) = -0.147 (R0=1), 2.853 (R0=8), 5.853 (R0=64)
+apex level Z=3 (N=4^Z=64): linear region at the apex needs R0 >= 2^Z r = 8; then eps_max = c^2 w0 R0^2/mu >= 0.8 (c^2 w0 = 0.1, mu = 8)
+apex level Z=5 (N=4^Z=1024): linear region at the apex needs R0 >= 2^Z r = 32; then eps_max = c^2 w0 R0^2/mu >= 12.8 (c^2 w0 = 0.1, mu = 8)
+apex level Z=8 (N=4^Z=65536): linear region at the apex needs R0 >= 2^Z r = 256; then eps_max = c^2 w0 R0^2/mu >= 819.2 (c^2 w0 = 0.1, mu = 8)
+apex level Z=10 (N=4^Z=1048576): linear region at the apex needs R0 >= 2^Z r = 1024; then eps_max = c^2 w0 R0^2/mu >= 1.311e+04 (c^2 w0 = 0.1, mu = 8)

@@ -1,0 +1,26 @@
+=== Part A: equivariance Psi_R(Q x) = Q Psi_R(x) for Q in O(d) (including det -1) ===
+max |Psi(Qx) - Q Psi(x)| / R over 20000 draws: 7.10e-16
+inverse Psi_R^-1(y) = R y / sqrt(R^2 - |y|^2): max relative |Psi^-1(Psi(a)) - a| = 4.1e-10
+
+=== Part B: flat configurations of the 3-level toy (pure gauge links, x_i = g_i xbar, Slot-1 slaved) ===
+|xbar|=  0.1: E(common R_zc)=4.78e-33  E(common R_zP)=4.68e-33  E(parent R_zP, child R_zc)=2.339053e-05
+|xbar|=  0.5: E(common R_zc)=1.05e-31  E(common R_zP)=8.19e-32  E(parent R_zP, child R_zc)=2.052668e-02
+|xbar|=    1: E(common R_zc)=1.82e-31  E(common R_zP)=1.38e-31  E(parent R_zP, child R_zc)=8.755003e-02
+|xbar|=    3: E(common R_zc)=2.96e-31  E(common R_zP)=1.95e-31  E(parent R_zP, child R_zc)=2.136267e-01
+|xbar|=   30: E(common R_zc)=2.89e-31  E(common R_zP)=2.11e-31  E(parent R_zP, child R_zc)=2.495874e-01
+
+=== Part C: one vertical pair with Higgs, child at the vacuum |x_c| = 1: inf over the parent of the cell energy ===
+parent radius 0.5, child radius 0.5, lambda=0.0: inf_p E = 6.750089e-18   (|Psi_child| = 0.4472 vs parent range R_a = 0.5)
+parent radius 0.5, child radius 0.5, lambda=1.0: inf_p E = 3.356194e-17   (|Psi_child| = 0.4472 vs parent range R_a = 0.5)
+parent radius 1.0, child radius 1.0, lambda=0.0: inf_p E = 9.913818e-18   (|Psi_child| = 0.7071 vs parent range R_a = 1.0)
+parent radius 1.0, child radius 1.0, lambda=1.0: inf_p E = 4.268027e-17   (|Psi_child| = 0.7071 vs parent range R_a = 1.0)
+parent radius 0.5, child radius 1.0, lambda=0.0: inf_p E = 8.578644e-03   (|Psi_child| = 0.7071 vs parent range R_a = 0.5)
+parent radius 0.5, child radius 1.0, lambda=1.0: inf_p E = 1.348765e-02   (|Psi_child| = 0.7071 vs parent range R_a = 0.5)
+parent radius 1.0, child radius 0.5, lambda=0.0: inf_p E = 1.785318e-17   (|Psi_child| = 0.4472 vs parent range R_a = 1.0)
+parent radius 1.0, child radius 0.5, lambda=1.0: inf_p E = 1.316397e-02   (|Psi_child| = 0.4472 vs parent range R_a = 1.0)
+parent radius 0.25, child radius 1.0, lambda=0.0: inf_p E = 4.178933e-02   (|Psi_child| = 0.7071 vs parent range R_a = 0.25)
+parent radius 0.25, child radius 1.0, lambda=1.0: inf_p E = 4.316352e-02   (|Psi_child| = 0.7071 vs parent range R_a = 0.25)
+
+=== Part D: maximum-principle sign with mismatched radii (outward force at the larger-norm node) ===
+R_i=1.0, R_j=1.0: |x_i|=1 > |x_j|=0.9, d/dr E at x_i = +0.013485 (inward (>= 0))
+R_i=0.5, R_j=4.0: |x_i|=1 > |x_j|=0.9, d/dr E at x_i = -0.038535 (OUTWARD force (< 0))

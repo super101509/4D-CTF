@@ -1,0 +1,1 @@
+38400 (Q,h) trials: max [s(Q_{k+1}) - psi_h(s_k)] = -1.316e-04 (must be <= 0); max [second-order remainder - ||V||^2/(2(s-||V||))] = -3.981e-06 (must be <= 0)

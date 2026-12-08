@@ -1,0 +1,13 @@
+h=0.0025: psi_h nondecreasing on [0.05,1]: True; contraction psi(s)<s on [0.4544,0.9683]: True; min progress s-psi on that range = +1.668e-04
+h=0.02: psi_h nondecreasing on [0.05,1]: True; contraction psi(s)<s on [0.4544,0.9683]: False; min progress s-psi on that range = -2.867e-02
+h=0.035: psi_h nondecreasing on [0.05,1]: True; contraction psi(s)<s on [0.4544,0.9683]: False; min progress s-psi on that range = -1.266e-01
+h=0.045: psi_h nondecreasing on [0.05,1]: True; contraction psi(s)<s on [0.4544,0.9683]: False; min progress s-psi on that range = -2.716e-01
+h1 = 0.0025 only                             : certified exit after 183 steps  (shell usage {0.0025: 183})
+h2 = 0.020 only                              : certified exit NOT reached
+h3 = 0.045 only                              : certified exit NOT reached
+greedy over {0.0025,0.020,0.045}             : certified exit after 137 steps  (shell usage {0.0025: 117, 0.02: 20})
+outline schedule 241 x h1, 58 x h2, 10 x h3  : certified exit after 183 steps  (shell usage {0.0025: 183})
+outline schedule 241 x h1, 58 x h2, 9 x 0.035: certified exit after 183 steps  (shell usage {0.0025: 183})
+certified s after 241 steps of h1: 0.166004  (s_exit = 0.454379, s_opt = 0.533852)
+best constant h for the certified recursion: h = 0.0029 -> 174 steps
+S0 = 0.968339, SEXIT = 0.454379, EPS4 = 8.000e-05

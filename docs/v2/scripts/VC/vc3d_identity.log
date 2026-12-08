@@ -1,0 +1,6 @@
+   1+ + 5+          max |mean Delta4 - (d - ||Pi T||^2)|, |... - ||(1-Pi)T||^2| over 5 random Q: 8.4e-15
+   1+ + 1- + 4+     max |mean Delta4 - (d - ||Pi T||^2)|, |... - ||(1-Pi)T||^2| over 5 random Q: 3.6e-15
+   dim Sym^4(4+)^S5 = 2
+   dim Sym^4(5+)^S5 = 2
+   dim Sym^4(5-)^S5 = 2
+   dim Sym^4(6)^S5 = 4
